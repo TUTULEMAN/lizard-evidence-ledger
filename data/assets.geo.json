@@ -1778,6 +1778,39 @@
           "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
         }
       ]
+    },
+    {
+      "id": "vetropack-boffalora-glassworks",
+      "company_id": "vetropack",
+      "name": "Boffalora sopra Ticino glassworks",
+      "location": "Boffalora sopra Ticino (Milan), Italy",
+      "asset_type": "Glass container production plant",
+      "source": "https://www.vetropack.com/en/about-us/locations/boffalora",
+      "source_note": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": []
+    },
+    {
+      "id": "vetropack-hum-na-sutli-glassworks",
+      "company_id": "vetropack",
+      "name": "Hum na Sutli glassworks",
+      "location": "Hum na Sutli, Croatia",
+      "asset_type": "Glass container production plant",
+      "source": "https://www.vetropack.com/en/about-us/locations/hum-na-sutli",
+      "source_note": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": []
+    },
+    {
+      "id": "vetropack-kremsmuenster-glassworks",
+      "company_id": "vetropack",
+      "name": "Kremsmünster glassworks",
+      "location": "Kremsmünster, Austria",
+      "asset_type": "Glass container production plant",
+      "source": "https://www.vetropack.com/en/about-us/locations/kremsmuenster",
+      "source_note": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": []
     }
   ]
 }

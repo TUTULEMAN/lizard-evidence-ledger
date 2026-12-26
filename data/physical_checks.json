@@ -760,6 +760,18 @@
     "beta-glass-ughelli-delta-plant": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives Ughelli and Delta State but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "vetropack-boffalora-glassworks": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "vetropack-hum-na-sutli-glassworks": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "vetropack-kremsmuenster-glassworks": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
 }

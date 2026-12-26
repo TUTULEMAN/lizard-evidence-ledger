@@ -181,6 +181,27 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -1158,6 +1179,27 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -1519,6 +1561,27 @@
         "64.69%"
       ],
       "text": "Annual return: Government promoter shareholding 64.69%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[92].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "404.6",
+        "4.8",
+        "19.1",
+        "3,392"
+      ],
+      "text": "H1 2026 results: net sales CHF 404.6m, net profit CHF 4.8m, capex CHF 19.1m, employees 3,392"
     },
     {
       "view": "dec-Hold",
@@ -2085,6 +2148,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[93].event_type",
+      "tokens": [
+        "2025",
+        "778.9",
+        "3.8",
+        "53.2"
+      ],
+      "text": "FY2025 results and plants: net sales CHF 778.9m, net profit CHF 3.8m, capex CHF 53.2m; eight glassworks and seven own cullet plants"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[26].ticker",
       "tokens": [
         "4"
@@ -2503,6 +2585,13 @@
       "field": "companies[36].ticker",
       "tokens": [],
       "text": "BETAGLAS"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
     },
     {
       "view": "dec-Hold",
@@ -3917,6 +4006,194 @@
         "26"
       ],
       "text": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].exchange",
+      "tokens": [],
+      "text": "SIX Swiss Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].title_original",
+      "tokens": [
+        "23",
+        "2026",
+        "2025"
+      ],
+      "text": "Vetropack Holding AG - SIX closing-price file for 23 December 2026 and Annual report 2025 (share capital and significant shareholders)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].summary_en",
+      "tokens": [
+        "23",
+        "2026",
+        "0530235594",
+        "19.84",
+        "11,651",
+        "24",
+        "2026",
+        "25",
+        "2026,",
+        "26",
+        "2026",
+        "23",
+        "2026",
+        "26",
+        "2026",
+        "31",
+        "2025",
+        "13,774,000",
+        "1.00",
+        "30,250,000",
+        "0.20",
+        "44,024,000",
+        "19,824,000",
+        "13,774,000",
+        "1.00",
+        "30,250,000",
+        "0.20",
+        "19.84",
+        "19,824,000",
+        "19.84",
+        "393.31",
+        "1,276,110",
+        "30,250,000",
+        "31,526,110",
+        "71.6%",
+        "12,497,890",
+        "28.39%",
+        "44,024,000",
+        "63.04%",
+        "19,824,000",
+        "31,526,110",
+        "71.61%",
+        "12,497,890",
+        "31,526,110",
+        "44,024,000",
+        "28.39%",
+        "71.61%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Vetropack Holding AG (SIX: VETN) is listed on the SIX Swiss Exchange. The SIX official daily closing-price file for 23 December 2026 lists VETROPACK N registered shares A (ISIN CH0530235594) with a closing price of CHF 19.84 per registered share A and 11,651 shares traded. SIX had no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. No suspension, delisting notice or active takeover offer was found in the records checked. Share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00, listed) and 30,250,000 registered shares B (nominal CHF 0.20, unlisted), total 44,024,000 shares. The company's market-capitalisation convention uses 19,824,000 nominal-equivalent units (13,774,000 A x CHF 1.00 plus 30,250,000 B x CHF 0.20); at the SIX closing price of CHF 19.84, 19,824,000 units x CHF 19.84 = CHF 393.31 million. The Cornaz shareholder group holds 1,276,110 A shares and 30,250,000 B shares = 31,526,110 shares = 71.6% of voting rights. Free float is the residual 12,497,890 A shares = 28.39% of 44,024,000 shares (63.04% of 19,824,000 nominal-equivalent units); non-public block 31,526,110 shares = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].magnitude_text",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "13,774,000",
+        "30,250,000",
+        "393.31",
+        "19,824,000",
+        "31,526,110",
+        "71.61%",
+        "12,497,890",
+        "28.39%"
+      ],
+      "text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].confidence_note",
+      "tokens": [
+        "23",
+        "2026",
+        "24",
+        "25",
+        "2026",
+        "26",
+        "2026",
+        "2025",
+        "110",
+        "12",
+        "156",
+        "26",
+        "2026",
+        "30,250,000"
+      ],
+      "text": "SIX official daily closing-price file for 23 December 2026 and reference-data file read; SIX trading calendar shows closures on 24 and 25 December 2026 and 26 December 2026 is a Saturday. Vetropack Annual report 2025 read: corporate governance report (PDF p.110) for Cornaz and note 12 (PDF p.156) for the two share classes, nominal values and company market-capitalisation convention. Vetropack ad hoc publications list checked through 26 December 2026; no takeover, delisting or suspension notice found. The 30,250,000 B shares are unlisted and have one-fifth nominal/economic entitlement of A; no B market price exists."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "SIX official daily closing-price CSV with Vetropack Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[0].label",
+      "tokens": [],
+      "text": "SIX reference data for Swiss shares (CSV)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[1].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[2].label",
+      "tokens": [],
+      "text": "Vetropack ad hoc publications list"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[91].source_url",
+      "tokens": [
+        "1",
+        "2026-12-23"
+      ],
+      "text": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_2026-12-23.csv"
     },
     {
       "view": "ledger",
@@ -7663,6 +7940,145 @@
         "26"
       ],
       "text": "https://backend.moil.nic.in/getFiles/public/document/69c3c544f0-annual-return-2025-26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].date",
+      "tokens": [
+        "2026-08-21"
+      ],
+      "text": "2026-08-21"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].exchange",
+      "tokens": [],
+      "text": "SIX Swiss Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "404.6",
+        "4.8",
+        "19.1",
+        "3,392"
+      ],
+      "text": "H1 2026 results: net sales CHF 404.6m, net profit CHF 4.8m, capex CHF 19.1m, employees 3,392"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].title_original",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Vetropack Holding AG - Semi-annual report 2026 (unaudited)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "404.6",
+        "412.7",
+        "1",
+        "2025",
+        "2.0%",
+        "11.8",
+        "20.5",
+        "4.8",
+        "9.8",
+        "51.0%",
+        "19.1",
+        "22.8",
+        "3,392",
+        "3,683",
+        "30",
+        "2025",
+        "1",
+        "2026",
+        "4.8"
+      ],
+      "text": "Vetropack's unaudited semi-annual report for the six months ended 30 June 2026 reports net sales of CHF 404.6 million versus CHF 412.7 million in H1 2025 (down 2.0%), EBIT of CHF 11.8 million versus CHF 20.5 million, net profit of CHF 4.8 million versus CHF 9.8 million (down 51.0%), investments in tangible fixed assets of CHF 19.1 million versus CHF 22.8 million, and 3,392 employees versus 3,683 at 30 June 2025. The report states that revenue was supported by higher sales volume while margin pressure persisted, and that H1 2026 adjustments were CHF 4.8 million."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "404.6",
+        "412.7",
+        "-2.0%",
+        "11.8",
+        "20.5",
+        "4.8",
+        "9.8",
+        "-51.0%",
+        "19.1",
+        "22.8",
+        "3,392",
+        "3,683"
+      ],
+      "text": "H1 2026 (six months ended 30 June 2026): net sales CHF 404.6m vs CHF 412.7m (-2.0%); EBIT CHF 11.8m vs CHF 20.5m; net profit CHF 4.8m vs CHF 9.8m (-51.0%); capex CHF 19.1m vs CHF 22.8m; employees 3,392 vs 3,683."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].confidence_note",
+      "tokens": [
+        "2026",
+        "5"
+      ],
+      "text": "Vetropack semi-annual report 2026 read: management report key figures (PDF p.5) for net sales, operating result, net profit, investments in tangible fixed assets and employees; report states figures are unaudited. Amounts are CHF unless stated."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].source_type",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Vetropack semi-annual report 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].extra_sources[0].label",
+      "tokens": [
+        "1",
+        "2026"
+      ],
+      "text": "Vetropack H1 2026 ad hoc release"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[92].source_url",
+      "tokens": [
+        "04",
+        "2026",
+        "2026"
+      ],
+      "text": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf"
     },
     {
       "view": "ledger",
@@ -12169,6 +12585,128 @@
         "11011"
       ],
       "text": "https://kind.krx.co.kr/external/2026/03/13/000713/20260313002050/11011.htm"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].date",
+      "tokens": [
+        "2026-03-11"
+      ],
+      "text": "2026-03-11"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[37].exchange",
+      "tokens": [],
+      "text": "SIX Swiss Exchange"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].event_type",
+      "tokens": [
+        "2025",
+        "778.9",
+        "3.8",
+        "53.2"
+      ],
+      "text": "FY2025 results and plants: net sales CHF 778.9m, net profit CHF 3.8m, capex CHF 53.2m; eight glassworks and seven own cullet plants"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack Holding AG - Annual report 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].summary_en",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "778.9",
+        "842.1",
+        "2024",
+        "7.5%",
+        "21.6",
+        "34.3",
+        "3.8",
+        "13.7",
+        "72.3%",
+        "53.2",
+        "85.5",
+        "3,532",
+        "3,622"
+      ],
+      "text": "Vetropack's 2025 annual report for the year ended 31 December 2025 reports net sales of CHF 778.9 million versus CHF 842.1 million in 2024 (down 7.5%), EBIT of CHF 21.6 million versus CHF 34.3 million, net profit of CHF 3.8 million versus CHF 13.7 million (down 72.3%), and investments in tangible fixed assets of CHF 53.2 million versus CHF 85.5 million. Headcount was 3,532 versus 3,622. The report describes eight glassworks and seven cullet processing plants of its own; named glassworks include Boffalora, Hum na Sutli and Kremsmünster."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "778.9",
+        "842.1",
+        "-7.5%",
+        "21.6",
+        "34.3",
+        "3.8",
+        "13.7",
+        "-72.3%",
+        "53.2",
+        "85.5",
+        "3,532",
+        "3,622"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): net sales CHF 778.9m vs CHF 842.1m (-7.5%); EBIT CHF 21.6m vs CHF 34.3m; net profit CHF 3.8m vs CHF 13.7m (-72.3%); capex CHF 53.2m vs CHF 85.5m; employees 3,532 vs 3,622; eight glassworks and seven cullet processing plants."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].confidence_note",
+      "tokens": [
+        "2025",
+        "7",
+        "13",
+        "36"
+      ],
+      "text": "Vetropack Annual report 2025 read: key figures (PDF p.7) for net sales, operating result, net profit, capex and employees; operational description (PDF p.13) for eight glassworks; value-chain section (PDF p.36) for seven cullet processing plants. Plant names and furnace counts are from the company location pages cited on the asset cards."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[93].source_url",
+      "tokens": [
+        "2025",
+        "2025"
+      ],
+      "text": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf"
     },
     {
       "view": "ledger",
@@ -23522,6 +24060,380 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].exchange",
+      "tokens": [],
+      "text": "SIX Swiss Exchange"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].thesis",
+      "tokens": [
+        "1",
+        "2026",
+        "2.0%",
+        "404.6",
+        "51.0%",
+        "4.8",
+        "71.61%",
+        "28.39%",
+        "63.04%"
+      ],
+      "text": "Vetropack is a European glass container maker with eight glassworks and seven own cullet processing plants. H1 2026 net sales fell 2.0% to CHF 404.6 million and net profit fell 51.0% to CHF 4.8 million on margin pressure; the Cornaz shareholder group holds 71.61% of voting rights and free float is 28.39% of shares (63.04% of nominal-equivalent capital), so energy cost, furnace reliability and the small float are the main checks."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].kill_criteria[0]",
+      "tokens": [
+        "2026,",
+        "1",
+        "2026",
+        "4.8",
+        "0.50",
+        "0.10"
+      ],
+      "text": "Energy costs or weak beverage-container demand keep margin pressure into FY2026, with net profit below the H1 2026 CHF 4.8 million run rate or a dividend cut beyond the proposed CHF 0.50 per A share and CHF 0.10 per B share."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].kill_criteria[1]",
+      "tokens": [],
+      "text": "A furnace or cullet-processing disruption at a major site reduces output or raises costs materially, or one of the seven own cullet processing plants fails to supply enough cullet."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].kill_criteria[2]",
+      "tokens": [
+        "71.61%"
+      ],
+      "text": "The Cornaz shareholder group changes its 71.61% stake on unattractive terms, governance or related-party decisions leak value from minorities, or a takeover or delisting offer emerges at a price below the company's own capitalisation convention."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].magnitude_text",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "13,774,000",
+        "30,250,000",
+        "393.31",
+        "19,824,000",
+        "31,526,110",
+        "71.61%",
+        "12,497,890",
+        "28.39%"
+      ],
+      "text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[0].label",
+      "tokens": [],
+      "text": "SIX reference data for Swiss shares (CSV)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[1].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack annual report 2025 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[2].label",
+      "tokens": [],
+      "text": "Vetropack ad hoc publications list"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[92].date",
+      "tokens": [
+        "2026-08-21"
+      ],
+      "text": "2026-08-21"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[92].event_type",
+      "tokens": [
+        "1",
+        "2026",
+        "404.6",
+        "4.8",
+        "19.1",
+        "3,392"
+      ],
+      "text": "H1 2026 results: net sales CHF 404.6m, net profit CHF 4.8m, capex CHF 19.1m, employees 3,392"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[92].magnitude_text",
+      "tokens": [
+        "1",
+        "2026",
+        "30",
+        "2026",
+        "404.6",
+        "412.7",
+        "-2.0%",
+        "11.8",
+        "20.5",
+        "4.8",
+        "9.8",
+        "-51.0%",
+        "19.1",
+        "22.8",
+        "3,392",
+        "3,683"
+      ],
+      "text": "H1 2026 (six months ended 30 June 2026): net sales CHF 404.6m vs CHF 412.7m (-2.0%); EBIT CHF 11.8m vs CHF 20.5m; net profit CHF 4.8m vs CHF 9.8m (-51.0%); capex CHF 19.1m vs CHF 22.8m; employees 3,392 vs 3,683."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[92].extra_sources[0].label",
+      "tokens": [
+        "1",
+        "2026"
+      ],
+      "text": "Vetropack H1 2026 ad hoc release"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[93].date",
+      "tokens": [
+        "2026-03-11"
+      ],
+      "text": "2026-03-11"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[93].event_type",
+      "tokens": [
+        "2025",
+        "778.9",
+        "3.8",
+        "53.2"
+      ],
+      "text": "FY2025 results and plants: net sales CHF 778.9m, net profit CHF 3.8m, capex CHF 53.2m; eight glassworks and seven own cullet plants"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[93].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "778.9",
+        "842.1",
+        "-7.5%",
+        "21.6",
+        "34.3",
+        "3.8",
+        "13.7",
+        "-72.3%",
+        "53.2",
+        "85.5",
+        "3,532",
+        "3,622"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): net sales CHF 778.9m vs CHF 842.1m (-7.5%); EBIT CHF 21.6m vs CHF 34.3m; net profit CHF 3.8m vs CHF 13.7m (-72.3%); capex CHF 53.2m vs CHF 85.5m; employees 3,532 vs 3,622; eight glassworks and seven cullet processing plants."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].market_cap.value",
+      "tokens": [
+        "393.31"
+      ],
+      "text": "393.31"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].market_cap.unit",
+      "tokens": [],
+      "text": "CHF m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].market_cap.as_of",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].market_cap.note",
+      "tokens": [
+        "23",
+        "2026",
+        "0530235594,",
+        "53023559",
+        "19.84",
+        "11,651",
+        "13,774,000",
+        "24",
+        "2026",
+        "25",
+        "2026,",
+        "26",
+        "2026",
+        "23",
+        "2026",
+        "26",
+        "2026",
+        "2025",
+        "12",
+        "156",
+        "19,824,000",
+        "13,774,000",
+        "1.00",
+        "30,250,000",
+        "0.20",
+        "19.824",
+        "19,824,000",
+        "1",
+        "22.00",
+        "31",
+        "2025",
+        "436.1",
+        "19,824,000",
+        "22.00",
+        "436.128",
+        "19.84",
+        "19,824,000",
+        "19.84",
+        "393,308,160",
+        "393.31",
+        "30,250,000"
+      ],
+      "text": "SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].free_float.value",
+      "tokens": [
+        "28.39%"
+      ],
+      "text": "28.39%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[37].free_float.note",
+      "tokens": [
+        "2025",
+        "12",
+        "156",
+        "44,024,000",
+        "31,526,110",
+        "12,497,890",
+        "28.39%",
+        "31,526,110",
+        "44,024,000",
+        "71.61%",
+        "12,497,890",
+        "31,526,110",
+        "44,024,000",
+        "28.39%",
+        "71.61%",
+        "100.00%",
+        "19,824,000",
+        "63.04%",
+        "7",
+        "2021",
+        "63.1%",
+        "36.9%",
+        "71.6%",
+        "2025"
+      ],
+      "text": "Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].name",
+      "tokens": [],
+      "text": "Boffalora sopra Ticino glassworks"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[95].name",
+      "tokens": [],
+      "text": "Hum na Sutli glassworks"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[96].name",
+      "tokens": [],
+      "text": "Kremsmünster glassworks"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -23703,6 +24615,27 @@
         "2026"
       ],
       "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
     },
     {
       "view": "monday",
@@ -25298,6 +26231,165 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].event_type",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "71.61%",
+        "28.39%"
+      ],
+      "text": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].summary_en",
+      "tokens": [
+        "23",
+        "2026",
+        "0530235594",
+        "19.84",
+        "11,651",
+        "24",
+        "2026",
+        "25",
+        "2026,",
+        "26",
+        "2026",
+        "23",
+        "2026",
+        "26",
+        "2026",
+        "31",
+        "2025",
+        "13,774,000",
+        "1.00",
+        "30,250,000",
+        "0.20",
+        "44,024,000",
+        "19,824,000",
+        "13,774,000",
+        "1.00",
+        "30,250,000",
+        "0.20",
+        "19.84",
+        "19,824,000",
+        "19.84",
+        "393.31",
+        "1,276,110",
+        "30,250,000",
+        "31,526,110",
+        "71.6%",
+        "12,497,890",
+        "28.39%",
+        "44,024,000",
+        "63.04%",
+        "19,824,000",
+        "31,526,110",
+        "71.61%",
+        "12,497,890",
+        "31,526,110",
+        "44,024,000",
+        "28.39%",
+        "71.61%",
+        "100.00%"
+      ],
+      "text": "Listing check first: Vetropack Holding AG (SIX: VETN) is listed on the SIX Swiss Exchange. The SIX official daily closing-price file for 23 December 2026 lists VETROPACK N registered shares A (ISIN CH0530235594) with a closing price of CHF 19.84 per registered share A and 11,651 shares traded. SIX had no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. No suspension, delisting notice or active takeover offer was found in the records checked. Share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00, listed) and 30,250,000 registered shares B (nominal CHF 0.20, unlisted), total 44,024,000 shares. The company's market-capitalisation convention uses 19,824,000 nominal-equivalent units (13,774,000 A x CHF 1.00 plus 30,250,000 B x CHF 0.20); at the SIX closing price of CHF 19.84, 19,824,000 units x CHF 19.84 = CHF 393.31 million. The Cornaz shareholder group holds 1,276,110 A shares and 30,250,000 B shares = 31,526,110 shares = 71.6% of voting rights. Free float is the residual 12,497,890 A shares = 28.39% of 44,024,000 shares (63.04% of 19,824,000 nominal-equivalent units); non-public block 31,526,110 shares = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].magnitude_text",
+      "tokens": [
+        "19.84",
+        "23",
+        "2026",
+        "44,024,000",
+        "13,774,000",
+        "30,250,000",
+        "393.31",
+        "19,824,000",
+        "31,526,110",
+        "71.61%",
+        "12,497,890",
+        "28.39%"
+      ],
+      "text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].date",
+      "tokens": [
+        "2026-12-23"
+      ],
+      "text": "2026-12-23"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].date_as_of",
+      "tokens": [
+        "2026-12-23",
+        "2025",
+        "12",
+        "156",
+        "110",
+        "2026-12-26"
+      ],
+      "text": "SIX daily closing-price file for 2026-12-23; Vetropack Annual report 2025 note 12 (PDF p.156) and corporate governance report (PDF p.110); checked through 2026-12-26"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "SIX official daily closing-price CSV with Vetropack Annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[0].label",
+      "tokens": [],
+      "text": "SIX reference data for Swiss shares (CSV)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[1].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack annual report 2025 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[91].extra_sources[2].label",
+      "tokens": [],
+      "text": "Vetropack ad hoc publications list"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -25616,140 +26708,6 @@
         "2025"
       ],
       "text": "Cognor Group 2025 Annual Report share capital table (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[34].ticker",
-      "tokens": [
-        "3002"
-      ],
-      "text": "3002"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[34].country",
-      "tokens": [],
-      "text": "Saudi Arabia"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].event_type",
-      "tokens": [
-        "9.18%",
-        "5,240,000",
-        "3.08%",
-        "164,760,000",
-        "96.92%"
-      ],
-      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].summary_en",
-      "tokens": [
-        "3002",
-        "24",
-        "2026",
-        "26",
-        "2026",
-        "27",
-        "2026",
-        "4.51",
-        "66,337",
-        "24",
-        "2026",
-        "9",
-        "2026",
-        "5%",
-        "9.18%",
-        "30",
-        "2026,",
-        "4",
-        "2026",
-        "5,240,000",
-        "3.08%",
-        "164,760,000",
-        "96.92%",
-        "170,000,000"
-      ],
-      "text": "Listing check first: Najran Cement Company (Tadawul: 3002) is listed and trading. The Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 (next session 27 December 2026) and shows NAJRAN CEMENT closing at SAR 4.51 per ordinary share with 66,337 shares traded. The issuer announcement page shows a board decision on 24 November 2026 to sign a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete, a target acquisition rather than an offer for Najran. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%: Khalid Mohammed Abdullah Al-Barak (خالد محمد عبدالله البراك) with 9.18%; no controlling shareholder is reported. The share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury ordinary shares (3.08%), leaving free float of 164,760,000 ordinary shares (96.92%) out of 170,000,000 ordinary shares."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].magnitude_text",
-      "tokens": [
-        "4.51",
-        "24",
-        "2026",
-        "9.18%",
-        "5,240,000",
-        "3.08%",
-        "164,760,000",
-        "96.92%"
-      ],
-      "text": "Listed and trading; close SAR 4.51 per ordinary share on 24 December 2026; largest holder 9.18%; treasury shares 5,240,000 (3.08%); free float 164,760,000 ordinary shares (96.92%)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].date",
-      "tokens": [
-        "2026-12-09"
-      ],
-      "text": "2026-12-09"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].date_as_of",
-      "tokens": [
-        "2026-12-09",
-        "2026-12-24",
-        "2026-12-26"
-      ],
-      "text": "Saudi Exchange major shareholders page last updated 2026-12-09; Detailed Daily report for 2026-12-24 and issuer announcement page read 2026-12-26"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].source_type",
-      "tokens": [],
-      "text": "Saudi Exchange major shareholders page (HTML) with share buy-back page, Detailed Daily report and issuer announcement"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].extra_sources[0].label",
-      "tokens": [
-        "24",
-        "2026"
-      ],
-      "text": "Saudi Exchange Detailed Daily report for 24 December 2026 (HTML)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].extra_sources[1].label",
-      "tokens": [
-        "30",
-        "2026"
-      ],
-      "text": "Saudi Exchange share buy-back page, last update 30 September 2026 (HTML)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[82].extra_sources[2].label",
-      "tokens": [
-        "24",
-        "2026"
-      ],
-      "text": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)"
     },
     {
       "view": "exceptions",
@@ -32784,6 +33742,178 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].name",
+      "tokens": [],
+      "text": "Boffalora sopra Ticino glassworks"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].name",
+      "tokens": [],
+      "text": "Vetropack Holding AG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].location",
+      "tokens": [],
+      "text": "Boffalora sopra Ticino (Milan), Italy"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-boffalora-glassworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[94].source_note",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Vetropack official location page for Boffalora lists the Vetropack Italia glassworks at Boffalora sopra Ticino (Milan), Italy, with two furnaces and eight production lines. The 2025 Annual Report names Boffalora among the group's glassworks. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[95].name",
+      "tokens": [],
+      "text": "Hum na Sutli glassworks"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].name",
+      "tokens": [],
+      "text": "Vetropack Holding AG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[95].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[95].location",
+      "tokens": [],
+      "text": "Hum na Sutli, Croatia"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-hum-na-sutli-glassworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[95].source_note",
+      "tokens": [],
+      "text": "Vetropack official location page for Hum na Sutli lists the Vetropack Straža glassworks in Hum na Sutli, Croatia, with three furnaces and twelve production lines. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[96].name",
+      "tokens": [],
+      "text": "Kremsmünster glassworks"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].name",
+      "tokens": [],
+      "text": "Vetropack Holding AG"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].ticker",
+      "tokens": [],
+      "text": "VETN"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[37].country",
+      "tokens": [],
+      "text": "Switzerland"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[96].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[96].location",
+      "tokens": [],
+      "text": "Kremsmünster, Austria"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.vetropack-kremsmuenster-glassworks.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[96].source_note",
+      "tokens": [
+        "2026"
+      ],
+      "text": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -37338,7 +38468,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -37361,7 +38491,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -37382,7 +38512,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -37404,7 +38534,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -37426,7 +38556,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -37447,7 +38577,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -37466,7 +38596,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 30b7eee544279d27ef5c541a601f120998023246524ac48f09b8170bbae0514c · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -37736,6 +38866,15 @@
       "freeFloat": "Free float: 23.54% (Beta Glass Q3 2026 interim financial statements, shareholding structure and free float declaration (PDF p.40): free float 141,246,085 ordinary shares = 23.54% at 30 September 2026 (31 December 2025: 152,987,545 = 25.50%). Non-public block = 599,966,400 - 141,246,085 = 458,720,315 shares = 76.46%, equal to Packaging Industries (Nigeria) Limited 371,269,358 (61.88%) + Emerald 60,741,217 (10.12%) + Delta State Ministry of Finance 26,709,740 (4.45%). Check: 141,246,085 + 458,720,315 = 599,966,400; 23.54% + 76.46% = 100.00%. The declaration says Beta Glass remains compliant with the NGX Main Board free-float requirement. The NGX X-Compliance Report dated 24 December 2026 does not list Beta Glass in Schedule 7's ten free-float-deficient companies, nor in its delisting or suspension schedules.)",
       "physicalAssets": "Physical assets: Agbara (Guinea) glass plant: asset registered, no free image check yet; Ughelli (Delta) glass plant: asset registered, no free image check yet",
       "derivedLabels": []
+    },
+    {
+      "name": "Vetropack Holding AG",
+      "marketCap": "Market cap: 393.31 CHF m at 2026-12-23 (SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count.)",
+      "freeFloat": "Free float: 28.39% derived (Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used.)",
+      "physicalAssets": "Physical assets: Boffalora sopra Ticino glassworks: asset registered, no free image check yet; Hum na Sutli glassworks: asset registered, no free image check yet; Kremsmünster glassworks: asset registered, no free image check yet",
+      "derivedLabels": [
+        "derived"
+      ]
     }
   ]
 }

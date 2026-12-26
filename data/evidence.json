@@ -4542,6 +4542,280 @@
           "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
         }
       ]
+    },
+    {
+      "id": "E92",
+      "company_id": "vetropack",
+      "event_type": "Listing status, share classes, market price and control: VETN listed on SIX at CHF 19.84 on 23 December 2026; 44,024,000 shares in two classes; Cornaz 71.61% of votes; free float 28.39%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-23",
+      "date_as_of": "SIX daily closing-price file for 2026-12-23; Vetropack Annual report 2025 note 12 (PDF p.156) and corporate governance report (PDF p.110); checked through 2026-12-26",
+      "filing_date": "2026-12-23",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Vetropack Holding AG - SIX closing-price file for 23 December 2026 and Annual report 2025 (share capital and significant shareholders)",
+      "summary_en": "Listing check first: Vetropack Holding AG (SIX: VETN) is listed on the SIX Swiss Exchange. The SIX official daily closing-price file for 23 December 2026 lists VETROPACK N registered shares A (ISIN CH0530235594) with a closing price of CHF 19.84 per registered share A and 11,651 shares traded. SIX had no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. No suspension, delisting notice or active takeover offer was found in the records checked. Share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00, listed) and 30,250,000 registered shares B (nominal CHF 0.20, unlisted), total 44,024,000 shares. The company's market-capitalisation convention uses 19,824,000 nominal-equivalent units (13,774,000 A x CHF 1.00 plus 30,250,000 B x CHF 0.20); at the SIX closing price of CHF 19.84, 19,824,000 units x CHF 19.84 = CHF 393.31 million. The Cornaz shareholder group holds 1,276,110 A shares and 30,250,000 B shares = 31,526,110 shares = 71.6% of voting rights. Free float is the residual 12,497,890 A shares = 28.39% of 44,024,000 shares (63.04% of 19,824,000 nominal-equivalent units); non-public block 31,526,110 shares = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%.",
+      "magnitude_text": "Listed on SIX at CHF 19.84 per registered share A on 23 December 2026; 44,024,000 shares (13,774,000 A and 30,250,000 B); market cap CHF 393.31m on 19,824,000 nominal-equivalent units; Cornaz 31,526,110 shares = 71.61%; free float 12,497,890 shares = 28.39%.",
+      "magnitude_pct": 71.61,
+      "magnitude_basis": "Cornaz shareholder group 31,526,110 of 44,024,000 shares = 71.61%; free float 12,497,890 = 28.39% of shares and 63.04% of 19,824,000 nominal-equivalent units",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "SIX official daily closing-price file for 23 December 2026 and reference-data file read; SIX trading calendar shows closures on 24 and 25 December 2026 and 26 December 2026 is a Saturday. Vetropack Annual report 2025 read: corporate governance report (PDF p.110) for Cornaz and note 12 (PDF p.156) for the two share classes, nominal values and company market-capitalisation convention. Vetropack ad hoc publications list checked through 26 December 2026; no takeover, delisting or suspension notice found. The 30,250,000 B shares are unlisted and have one-fifth nominal/economic entitlement of A; no B market price exists.",
+      "thesis_effect": "confirms",
+      "source_url": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_2026-12-23.csv",
+      "source_type": "SIX official daily closing-price CSV with Vetropack Annual report 2025 (PDF)",
+      "extra_sources": [
+        {
+          "label": "SIX reference data for Swiss shares (CSV)",
+          "url": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_reference_data.csv",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "Vetropack annual report 2025 (PDF)",
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "date": "2026-03-11"
+        },
+        {
+          "label": "Vetropack ad hoc publications list",
+          "url": "https://www.vetropack.com/en/investor-relations/ad-hoc-publications",
+          "date": "2026-12-26"
+        }
+      ],
+      "structured_fields": {
+        "closing_price_chf": 19.84,
+        "price_date": "2026-12-23",
+        "shares_traded": 11651,
+        "shares_class_a": 13774000,
+        "nominal_a_chf": 1.0,
+        "shares_class_b": 30250000,
+        "nominal_b_chf": 0.2,
+        "shares_total": 44024000,
+        "nominal_equivalent_units": 19824000,
+        "cornaz_a": 1276110,
+        "cornaz_b": 30250000,
+        "cornaz_shares": 31526110,
+        "cornaz_voting_pct": 71.6,
+        "free_float_shares": 12497890,
+        "free_float_pct": 28.39,
+        "free_float_nominal_pct": 63.04,
+        "non_public_pct": 71.61,
+        "market_cap_chf_m": 393.31,
+        "session_24_date": "2026-12-24",
+        "session_25_date": "2026-12-25",
+        "saturday_date": "2026-12-26",
+        "ownership_sum_pct": 100.0
+      },
+      "pdf_citations": [
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "13 774 000 registered shares A (2024: 13 774 000) nominal value CHF 1.00"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "30 250 000 registered shares B (2024: 30 250 000) nominal value CHF 0.20"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "The registered shares A (Security no. 622 761) are listed on the SIX Swiss Exchange"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "total market capitalisation is CHF 436.1 million"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 110,
+          "pdf_page": 110,
+          "snippet": "Cornaz shareholder group according to latest SIX notification 1 276 110 30 250 000 71.6"
+        }
+      ]
+    },
+    {
+      "id": "E93",
+      "company_id": "vetropack",
+      "event_type": "H1 2026 results: net sales CHF 404.6m, net profit CHF 4.8m, capex CHF 19.1m, employees 3,392",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-08-21",
+      "date_as_of": "H1 2026 report published 2026-08-21 for six months ended 2026-06-30",
+      "filing_date": "2026-08-21",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-06-30",
+      "title_original": "Vetropack Holding AG - Semi-annual report 2026 (unaudited)",
+      "summary_en": "Vetropack's unaudited semi-annual report for the six months ended 30 June 2026 reports net sales of CHF 404.6 million versus CHF 412.7 million in H1 2025 (down 2.0%), EBIT of CHF 11.8 million versus CHF 20.5 million, net profit of CHF 4.8 million versus CHF 9.8 million (down 51.0%), investments in tangible fixed assets of CHF 19.1 million versus CHF 22.8 million, and 3,392 employees versus 3,683 at 30 June 2025. The report states that revenue was supported by higher sales volume while margin pressure persisted, and that H1 2026 adjustments were CHF 4.8 million.",
+      "magnitude_text": "H1 2026 (six months ended 30 June 2026): net sales CHF 404.6m vs CHF 412.7m (-2.0%); EBIT CHF 11.8m vs CHF 20.5m; net profit CHF 4.8m vs CHF 9.8m (-51.0%); capex CHF 19.1m vs CHF 22.8m; employees 3,392 vs 3,683.",
+      "magnitude_pct": -51.0,
+      "magnitude_basis": "Net profit CHF 4.8m vs CHF 9.8m = -51.0%; net sales CHF 404.6m vs CHF 412.7m = -2.0%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Vetropack semi-annual report 2026 read: management report key figures (PDF p.5) for net sales, operating result, net profit, investments in tangible fixed assets and employees; report states figures are unaudited. Amounts are CHF unless stated.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+      "source_type": "Vetropack semi-annual report 2026 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Vetropack H1 2026 ad hoc release",
+          "url": "https://www.vetropack.com/en/about-us/media-news/news/ad-hoc-announcement-pursuant-to-art-53-lr-stabilisation-of-net-sales-alongside-increased-sales-volume-in-the-first-half-of-2026_pub-4003",
+          "date": "2026-08-21"
+        }
+      ],
+      "structured_fields": {
+        "net_sales_h1_chf_m": 404.6,
+        "prior_net_sales_h1_chf_m": 412.7,
+        "sales_change_pct": -2.0,
+        "operating_result_h1_chf_m": 11.8,
+        "prior_operating_result_h1_chf_m": 20.5,
+        "net_profit_h1_chf_m": 4.8,
+        "prior_net_profit_h1_chf_m": 9.8,
+        "net_profit_change_pct": -51.0,
+        "capex_h1_chf_m": 19.1,
+        "prior_capex_h1_chf_m": 22.8,
+        "employees_h1": 3392,
+        "prior_employees_h1": 3683,
+        "operating_adjustments_h1_chf_m": 4.8,
+        "prior_period_end_date": "2025-06-30"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "In the first half of 2026, Vetropack achieved net sales of CHF 404.6 mil- lion."
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Net sales CHF millions 404.6 412.7 – 2.0%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Operating result CHF millions 11.8 20.5 – 42.4%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Net profit CHF millions 4.8 9.8 – 51.0%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Investments in tangible fixed assets CHF millions 19.1 22.8 – 16.2%"
+        },
+        {
+          "url": "https://www.vetropack.com/fileadmin/doc/04_Vetropack/Financial_reports/2026/Vetropack_Semi-annual-report_2026_EN.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "Employees Headcount 3 392 3 683 – 7.9%"
+        }
+      ]
+    },
+    {
+      "id": "E94",
+      "company_id": "vetropack",
+      "event_type": "FY2025 results and plants: net sales CHF 778.9m, net profit CHF 3.8m, capex CHF 53.2m; eight glassworks and seven own cullet plants",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-11",
+      "date_as_of": "Annual report 2025 published 2026-03-11 for year ended 2025-12-31",
+      "filing_date": "2026-03-11",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Vetropack Holding AG - Annual report 2025",
+      "summary_en": "Vetropack's 2025 annual report for the year ended 31 December 2025 reports net sales of CHF 778.9 million versus CHF 842.1 million in 2024 (down 7.5%), EBIT of CHF 21.6 million versus CHF 34.3 million, net profit of CHF 3.8 million versus CHF 13.7 million (down 72.3%), and investments in tangible fixed assets of CHF 53.2 million versus CHF 85.5 million. Headcount was 3,532 versus 3,622. The report describes eight glassworks and seven cullet processing plants of its own; named glassworks include Boffalora, Hum na Sutli and Kremsmünster.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): net sales CHF 778.9m vs CHF 842.1m (-7.5%); EBIT CHF 21.6m vs CHF 34.3m; net profit CHF 3.8m vs CHF 13.7m (-72.3%); capex CHF 53.2m vs CHF 85.5m; employees 3,532 vs 3,622; eight glassworks and seven cullet processing plants.",
+      "magnitude_pct": -72.3,
+      "magnitude_basis": "Net profit CHF 3.8m vs CHF 13.7m = -72.3%; net sales CHF 778.9m vs CHF 842.1m = -7.5%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Vetropack Annual report 2025 read: key figures (PDF p.7) for net sales, operating result, net profit, capex and employees; operational description (PDF p.13) for eight glassworks; value-chain section (PDF p.36) for seven cullet processing plants. Plant names and furnace counts are from the company location pages cited on the asset cards.",
+      "thesis_effect": "watch",
+      "source_url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+      "source_type": "Vetropack Annual report 2025 (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "net_sales_fy_chf_m": 778.9,
+        "prior_net_sales_fy_chf_m": 842.1,
+        "sales_change_pct": -7.5,
+        "operating_result_fy_chf_m": 21.6,
+        "prior_operating_result_fy_chf_m": 34.3,
+        "net_profit_fy_chf_m": 3.8,
+        "prior_net_profit_fy_chf_m": 13.7,
+        "net_profit_change_pct": -72.3,
+        "capex_fy_chf_m": 53.2,
+        "prior_capex_fy_chf_m": 85.5,
+        "employees_fy": 3532,
+        "prior_employees_fy": 3622,
+        "glassworks": 8,
+        "cullet_plants": 7,
+        "prior_fiscal_year_end_date": "2024-12-31"
+      },
+      "pdf_citations": [
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Net sales CHF millions 778.9 842.1 – 7.5%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Operating result CHF millions 21.6 34.3 – 37.0%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Net profit CHF millions 3.8 13.7 – 72.3%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Investments in tangible fixed assets CHF millions 53.2 85.5 – 37.8%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "Employees Headcount 3 532 3 622 – 2.5%"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 13,
+          "pdf_page": 13,
+          "snippet": "We have eight glassworks, as well as sales and distribution loca- tions"
+        },
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 36,
+          "pdf_page": 36,
+          "snippet": "We operate seven cullet processing plants of our own."
+        }
+      ]
     }
   ]
 }

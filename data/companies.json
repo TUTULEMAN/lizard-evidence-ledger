@@ -2119,6 +2119,101 @@
           "snippet": "Free Float in Unit and Percentage 141,246,085 23.54% 152,987,545 25.50%"
         }
       ]
+    },
+    {
+      "id": "vetropack",
+      "name": "Vetropack Holding AG",
+      "local_name": "Vetropack Holding AG",
+      "ticker": "VETN",
+      "exchange": "SIX Swiss Exchange",
+      "country": "Switzerland",
+      "region": "Europe",
+      "sector": "Glass packaging",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "393.31",
+        "unit": "CHF m",
+        "as_of": "2026-12-23",
+        "source": "https://www.six-group.com/sheldon/historical_prices/v1/download/mid_and_small_caps_swiss_shares_2026-12-23.csv",
+        "note": "SIX Swiss Exchange official daily closing-price file for 23 December 2026 lists VETROPACK N registered share A (ISIN CH0530235594, Valor 53023559) with closing price CHF 19.84 per registered share A, trading base currency CHF and total volume 11,651 shares. SIX reference data lists 13,774,000 listed A shares. The SIX trading calendar has no trading session on 24 December 2026 or 25 December 2026, and 26 December 2026 is a Saturday, so 23 December 2026 is the last session before 26 December 2026. SIX publishes no market-capitalisation column in that file. Vetropack's own capital-structure page and Annual report 2025 note 12 (PDF p.156) use 19,824,000 nominal-equivalent units for total market capitalisation: 13,774,000 registered shares A at CHF 1.00 nominal plus 30,250,000 unlisted registered shares B at CHF 0.20 nominal = CHF 19.824 million nominal, equal to 19,824,000 CHF 1 units; at the closing price of CHF 22.00 on 31 December 2025 the company shows CHF 436.1 million (19,824,000 x CHF 22.00 = CHF 436.128 million). Using the SIX close of CHF 19.84 per A share, 19,824,000 nominal-equivalent units x CHF 19.84 = CHF 393,308,160 = CHF 393.31 million. This is a computed extension of the company's convention because SIX publishes no official market-capitalisation figure; it is not a SIX-published value. The 30,250,000 B shares are not listed and have one-fifth nominal and economic entitlement of A; both share classes are recorded in share_count.",
+        "value_check": {
+          "price_local": 19.84,
+          "price_as_of": "2026-12-23",
+          "share_count": 19824000,
+          "share_count_basis": "nominal-equivalent units",
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 44024000,
+        "unit": "shares",
+        "as_of": "2025-12-31",
+        "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+        "classes": [
+          {
+            "class": "Registered shares A",
+            "shares": 13774000,
+            "nominal_chf": 1.0,
+            "listed": true
+          },
+          {
+            "class": "Registered shares B",
+            "shares": 30250000,
+            "nominal_chf": 0.2,
+            "listed": false
+          }
+        ],
+        "nominal_equivalent_units": 19824000,
+        "note": "Vetropack Annual report 2025, Financial report note 12 (PDF p.156): issued and fully paid share capital at 31 December 2025 comprised 13,774,000 registered shares A (nominal CHF 1.00) and 30,250,000 registered shares B (nominal CHF 0.20), total 44,024,000 shares and CHF 19.824 million nominal capital. Only registered shares A are listed on SIX; registered shares B are not listed. Each share has one voting right. For market capitalisation the company uses 19,824,000 nominal-equivalent units: 13,774,000 A x CHF 1.00 + 30,250,000 B x CHF 0.20. B shares have one-fifth the nominal and dividend entitlement of A. SIX reference data lists 13,774,000 listed A shares (ISIN CH0530235594)."
+      },
+      "controlling_holder": {
+        "name": "Cornaz shareholder group (Cornaz AG-Holding and related shareholders) 71.61% of voting rights",
+        "stake_pct": "71.61%",
+        "as_of": "2025-12-31",
+        "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+        "note": "Vetropack Annual report 2025, corporate governance report (PDF p.110) and note 12 (PDF p.156): the Cornaz shareholder group held 1,276,110 registered shares A and 30,250,000 registered shares B = 31,526,110 shares, 71.6% of voting rights at 31 December 2025. Shareholders agreements provide concerted voting and a mutual tender obligation on sale. No other shareholder above 3% is disclosed in the 2025 report."
+      },
+      "free_float": {
+        "value": "28.39%",
+        "as_of": "2025-12-31",
+        "source": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+        "note": "Derived from Vetropack Annual report 2025 note 12 (PDF p.156): total 44,024,000 shares minus Cornaz shareholder group 31,526,110 shares = 12,497,890 listed A shares = 28.39% of total shares and voting rights. Non-public block = 31,526,110 / 44,024,000 = 71.61%. Check: 12,497,890 + 31,526,110 = 44,024,000; 28.39% + 71.61% = 100.00%. On the company's 19,824,000 nominal-equivalent units the free float is 63.04% of capital, consistent with the 7 September 2021 ad hoc statement that free float would be about 63.1% of capital after the placement (36.9% Cornaz capital, 71.6% votes). The 2025 report does not restate a free-float percentage; the share count residual is used."
+      },
+      "ownership_check": {
+        "free_float_shares": 12497890,
+        "non_public_shares": 31526110,
+        "total_shares": 44024000,
+        "non_public_pct": 71.61,
+        "controlling_holder_shares": 31526110,
+        "controlling_holder_pct": 71.61,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed on SIX Swiss Exchange (VETN); no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.six-group.com/en/market-data/shares/share-explorer/share-details.CH0530235594CHF4.html",
+        "note": "SIX official daily closing-price file for 23 December 2026 shows VETROPACK N registered share A (VETN, ISIN CH0530235594) on XSWX with a closing price of CHF 19.84 with 11,651 shares traded; SIX had no trading session on 24 or 25 December 2026 and 26 December 2026 is a Saturday. Vetropack ad hoc publications list latest notices dated 21 August 2026 (H1 2026 results) and 11 March 2026 (FY2025 results); no takeover, delisting or suspension notice was found. SIX reference data has a blank LastTradingDate."
+      },
+      "thesis": "Vetropack is a European glass container maker with eight glassworks and seven own cullet processing plants. H1 2026 net sales fell 2.0% to CHF 404.6 million and net profit fell 51.0% to CHF 4.8 million on margin pressure; the Cornaz shareholder group holds 71.61% of voting rights and free float is 28.39% of shares (63.04% of nominal-equivalent capital), so energy cost, furnace reliability and the small float are the main checks.",
+      "kill_criteria": [
+        "Energy costs or weak beverage-container demand keep margin pressure into FY2026, with net profit below the H1 2026 CHF 4.8 million run rate or a dividend cut beyond the proposed CHF 0.50 per A share and CHF 0.10 per B share.",
+        "A furnace or cullet-processing disruption at a major site reduces output or raises costs materially, or one of the seven own cullet processing plants fails to supply enough cullet.",
+        "The Cornaz shareholder group changes its 71.61% stake on unattractive terms, governance or related-party decisions leak value from minorities, or a takeover or delisting offer emerges at a price below the company's own capitalisation convention."
+      ],
+      "assets": [
+        "vetropack-boffalora-glassworks",
+        "vetropack-hum-na-sutli-glassworks",
+        "vetropack-kremsmuenster-glassworks"
+      ],
+      "not_verified": "SIX publishes no official market-capitalisation figure, so the CHF 393.31 million market cap is an arithmetic extension of Vetropack's own 19,824,000 nominal-equivalent-unit convention using the SIX close of CHF 19.84; no independent price exists for the unlisted B shares. The 2025 report does not restate a free-float percentage; 28.39% is derived from the share count residual and matches the company's 63.04% of nominal capital convention and its 2021 statement of about 63.1% of capital. No coordinates for the glassworks are published on the company location pages, so all three assets are not geocoded. No formal SIX suspension or delisting certificate is published; the check uses the SIX daily file, reference data and ad hoc list read on 26 December 2026.",
+      "pdf_citations": [
+        {
+          "url": "https://report.vetropack.com/2025/app/uploads/Vetropack-Annual-report-2025.pdf",
+          "page": 156,
+          "pdf_page": 156,
+          "snippet": "With a closing price at the end of the year of CHF 22.00 (2024: CHF 25.50) total market capitalisation is CHF 436.1 million"
+        }
+      ]
     }
   ]
 }
