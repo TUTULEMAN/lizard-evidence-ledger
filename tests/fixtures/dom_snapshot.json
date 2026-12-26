@@ -163,6 +163,24 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -1122,6 +1140,24 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -1656,6 +1692,32 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[89].event_type",
+      "tokens": [
+        "3",
+        "2026",
+        "120.08",
+        "+5.0%",
+        "24.93",
+        "-8.4%",
+        "41.55",
+        "61.88%",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Q3 2026 results and ownership: revenue NGN 120.08bn (+5.0%), profit after tax NGN 24.93bn (-8.4%), basic EPS N41.55, parent 61.88%, free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[14].ticker",
       "tokens": [],
       "text": "MOIL"
@@ -1761,6 +1823,27 @@
         "26.14%"
       ],
       "text": "FY2026 annual report: Tata Steel via T S Global holds 67.90%; free float 26.14%"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[90].event_type",
+      "tokens": [
+        "2025",
+        "149.12",
+        "33.25",
+        "5,541",
+        "750",
+        "40.88"
+      ],
+      "text": "FY2025 annual results and plants: revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo; two production plants at Agbara and Ughelli, three furnaces, 750 tons daily, capex NGN 40.88bn"
     },
     {
       "view": "dec-Hold",
@@ -2413,6 +2496,13 @@
       "field": "companies[31].ticker",
       "tokens": [],
       "text": "KRDMD"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
     },
     {
       "view": "dec-Hold",
@@ -3628,6 +3718,205 @@
         "0707"
       ],
       "text": "https://kap.org.tr/tr/sirket-bilgileri/genel/4028e4a140f2ed7201412ace3ada0707"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].exchange",
+      "tokens": [],
+      "text": "NGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].title_original",
+      "tokens": [
+        "24",
+        "2026,",
+        "24",
+        "2026,",
+        "6",
+        "2026",
+        "7",
+        "2026"
+      ],
+      "text": "Beta Glass Plc - NGX List of Equities and Daily Summary as of 24 December 2026, NGX X-Compliance Report dated 24 December 2026, Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 and Mandatory Take-Over Offer Document dated 7 July 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "0.50",
+        "511.50",
+        "599,966,400",
+        "306,882,813,600.00",
+        "306.88",
+        "24",
+        "2026",
+        "511.50",
+        "306,882.81",
+        "306.88",
+        "20",
+        "1,074",
+        "24",
+        "2026",
+        "7",
+        "11,741,509",
+        "590.94",
+        "6",
+        "2026,",
+        "4",
+        "2026",
+        "3",
+        "2026",
+        "5",
+        "2026,",
+        "3",
+        "2026",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check first: Beta Glass Plc (NGX: BETAGLAS) is listed and trading on the Nigerian Exchange. The Exchange's List of Equities as of 24 December 2026 shows BETA GLASS PLC. with a nominal value of NGN 0.50 per ordinary share, closing price of NGN 511.50 per ordinary share, 599,966,400 ordinary shares outstanding and a market capitalisation of NGN 306,882,813,600.00 (NGN 306.88 billion); the NGX Daily Summary for 24 December 2026 shows the same closing price NGN 511.50 per ordinary share, market capitalisation NGN 306,882.81 million (NGN 306.88 billion), 20 trades and 1,074 shares traded. The NGX X-Compliance Report dated 24 December 2026 does not name Beta Glass in Schedule 7's ten free-float-deficient companies, or in its delisting and suspension schedules. The mandatory takeover offer by Emerald HoldCo B.V. for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share, announced on 6 July 2026, ended on 4 August 2026; the Q3 2026 statement says the related Glass Sale completed on 5 February 2026, and no active takeover offer is disclosed. Q3 2026 free float was 141,246,085 ordinary shares (23.54%) at 30 September 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].magnitude_text",
+      "tokens": [
+        "511.50",
+        "24",
+        "2026",
+        "306.88",
+        "599,966,400",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026",
+        "11,741,509",
+        "590.94",
+        "4",
+        "2026"
+      ],
+      "text": "Listed and trading on NGX; close NGN 511.50 per ordinary share on 24 December 2026; market cap NGN 306.88bn on 599,966,400 ordinary shares; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026; Emerald offer for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share ended 4 August 2026; no active offer."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].confidence_note",
+      "tokens": [
+        "24",
+        "2026",
+        "13",
+        "24",
+        "2026",
+        "10",
+        "24",
+        "2026",
+        "3",
+        "2026",
+        "40",
+        "6",
+        "2026",
+        "7",
+        "2026",
+        "3",
+        "2026",
+        "5",
+        "2026",
+        "7"
+      ],
+      "text": "NGX List of Equities as of 24 December 2026 (PDF p.13) read; NGX Daily Summary for 24 December 2026 (PDF p.10) read; NGX X-Compliance Report for 24 December 2026 read; Beta Glass Q3 2026 interim financial statements (PDF p.40) read for the free-float declaration; Beta Glass notice of proposed mandatory takeover offer dated 6 July 2026 and mandatory takeover offer document dated 7 July 2026 read (both PDFs; PDF metadata dates were not detected by the link checker, but the documents state the dates on their face). The Q3 2026 statement says the Glass Sale completed on 5 February 2026. The NGX X-Compliance Report lists ten free-float-deficient companies in Schedule 7 and Beta Glass is not named; Beta Glass is also not named in the delisting or suspension schedules. No suspension, delisting notice or active offer was found."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].source_type",
+      "tokens": [],
+      "text": "NGX List of Equities (PDF) with NGX Daily Summary, NGX X-Compliance Report and takeover offer documents (PDFs)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX Daily Summary for 24 December 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[1].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX X-Compliance Report dated 24 December 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[2].label",
+      "tokens": [
+        "6",
+        "2026"
+      ],
+      "text": "Beta Glass Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[3].label",
+      "tokens": [
+        "7",
+        "2026"
+      ],
+      "text": "Emerald HoldCo B.V. Mandatory Take-Over Offer Document dated 7 July 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[88].source_url",
+      "tokens": [
+        "20",
+        "20",
+        "2024-12-20",
+        "26"
+      ],
+      "text": "https://doclib.ngxgroup.com/DownloadsContent/SHARES%20OUTSTANDING%20FOR%2024-12-2026.pdf"
     },
     {
       "view": "ledger",
@@ -6209,6 +6498,190 @@
         "9"
       ],
       "text": "https://d162horukp7uyq.cloudfront.net/6c9c57a2bfeea7319b7372368ed63a7822308179bccdd98f34ff6b4708a807b9.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].date",
+      "tokens": [
+        "2026-10-30"
+      ],
+      "text": "2026-10-30"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].exchange",
+      "tokens": [],
+      "text": "NGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].event_type",
+      "tokens": [
+        "3",
+        "2026",
+        "120.08",
+        "+5.0%",
+        "24.93",
+        "-8.4%",
+        "41.55",
+        "61.88%",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Q3 2026 results and ownership: revenue NGN 120.08bn (+5.0%), profit after tax NGN 24.93bn (-8.4%), basic EPS N41.55, parent 61.88%, free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].title_original",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Beta Glass Plc - Unaudited Interim Financial Statements for the Nine Months Period Ended 30 September 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "120,083,285",
+        "120.08",
+        "114,381,890",
+        "9",
+        "2025,",
+        "5.0%",
+        "43,254,879",
+        "39,254,843",
+        "37,640,599",
+        "12,713,973",
+        "24,926,626",
+        "24.93",
+        "27,223,943",
+        "9",
+        "2025,",
+        "8.4%",
+        "41.55",
+        "45.38",
+        "30",
+        "2026",
+        "371,269,358",
+        "61.88%",
+        "60,741,217",
+        "10.12%",
+        "26,709,740",
+        "4.45%",
+        "141,246,085",
+        "23.54%",
+        "152,987,545",
+        "25.50%",
+        "31",
+        "2025,",
+        "599,966,400",
+        "5",
+        "2026,"
+      ],
+      "text": "Beta Glass's unaudited interim financial statements for the nine months ended 30 September 2026 report revenue of NGN 120,083,285 thousand (NGN 120.08 billion) versus NGN 114,381,890 thousand in 9M 2025, a 5.0% increase, gross profit of NGN 43,254,879 thousand, operating profit of NGN 39,254,843 thousand, profit before tax of NGN 37,640,599 thousand, income tax expense of NGN 12,713,973 thousand and profit after tax of NGN 24,926,626 thousand (NGN 24.93 billion) versus NGN 27,223,943 thousand in 9M 2025, an 8.4% decrease. Basic and diluted earnings per ordinary share were NGN 41.55 versus NGN 45.38. At 30 September 2026 the parent company Packaging Industries (Nigeria) Limited held 371,269,358 ordinary shares (61.88%), Emerald Nigeria Intermediate Holdings B.V. held 60,741,217 ordinary shares (10.12%), Delta State Ministry of Finance held 26,709,740 ordinary shares (4.45%), and free float was 141,246,085 ordinary shares (23.54%) versus 152,987,545 ordinary shares (25.50%) at 31 December 2025, with 599,966,400 ordinary shares in issue. The statement says the Glass Sale completed on 5 February 2026, and the ultimate controlling party is Helios Investors V Holdco Limited (United Kingdom)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026,",
+        "120.08",
+        "+5.0%",
+        "9",
+        "2025",
+        "24.93",
+        "-8.4%",
+        "41.55",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026, unaudited): revenue NGN 120.08bn (+5.0% vs 9M 2025), profit after tax NGN 24.93bn (-8.4%), basic and diluted EPS NGN 41.55 per ordinary share; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].confidence_note",
+      "tokens": [
+        "30",
+        "2026",
+        "30",
+        "2026",
+        "4",
+        "8",
+        "40",
+        "44",
+        "000",
+        "25.1",
+        "599,966,400",
+        "50",
+        "40",
+        "48,999,757",
+        "8.17%",
+        "60,741,217",
+        "10.12%",
+        "23.54%",
+        "2025",
+        "3",
+        "30",
+        "2026",
+        "13",
+        "2026"
+      ],
+      "text": "Unaudited interim financial statements for the nine months ended 30 September 2026 (PDF creation date 30 October 2026) read: statement of profit or loss (PDF p.4), general information and parent name (PDF p.8), share capital, substantial holdings and free-float declaration (PDF p.40), and Glass Sale completion in the compliance note (PDF p.44). Amounts are N'000 unless stated. Note 25.1 shows 599,966,400 ordinary shares of 50 kobo each. The p.40 first substantial-shareholders table is stale on Emerald (48,999,757 / 8.17%) while the detailed substantial holdings table below it shows Emerald 60,741,217 / 10.12%; the detailed table and 23.54% free-float declaration are used. The 2025 annual report parent names are stale (Frigoglass Industries (Nigeria) Limited and Frigo DebtCo Plc); the Q3 statement reflects the 30 March 2026 and 13 April 2026 name changes and Helios Investors V Holdco Limited as ultimate controlling party."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].source_type",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "Unaudited interim financial statements for 9M 2026 (PDF, filed on NGX) with NGX X-Compliance Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX X-Compliance Report dated 24 December 2026 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[89].source_url",
+      "tokens": [
+        "48314",
+        "3",
+        "2026",
+        "2026"
+      ],
+      "text": "https://doclib.ngxgroup.com/Financial_NewsDocs/48314_BETA_GLASS_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf"
     },
     {
       "view": "ledger",
@@ -8929,6 +9402,149 @@
         "1"
       ],
       "text": "https://tatasteelthailand.com/wp-content/uploads/2026/06/AR-TATA-EN-1.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].date",
+      "tokens": [
+        "2026-06-10"
+      ],
+      "text": "2026-06-10"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[36].exchange",
+      "tokens": [],
+      "text": "NGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].event_type",
+      "tokens": [
+        "2025",
+        "149.12",
+        "33.25",
+        "5,541",
+        "750",
+        "40.88"
+      ],
+      "text": "FY2025 annual results and plants: revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo; two production plants at Agbara and Ughelli, three furnaces, 750 tons daily, capex NGN 40.88bn"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].title_original",
+      "tokens": [
+        "2025",
+        "31",
+        "2025"
+      ],
+      "text": "Beta Glass Plc - 2025 Annual Report and Financial Statements for the year ended 31 December 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].summary_en",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "149,122,525",
+        "149.12",
+        "117,580,184",
+        "2024,",
+        "50,541,595",
+        "50.54",
+        "33,245,317",
+        "33.25",
+        "13,626,830",
+        "2024,",
+        "50",
+        "5,541",
+        "55.41",
+        "2,271",
+        "2024",
+        "750",
+        "40.88",
+        "2025",
+        "3",
+        "2026",
+        "2026"
+      ],
+      "text": "Beta Glass's 2025 annual report and financial statements for the year ended 31 December 2025 report revenue of NGN 149,122,525 thousand (NGN 149.12 billion) versus NGN 117,580,184 thousand in 2024, profit before tax of NGN 50,541,595 thousand (NGN 50.54 billion), profit after tax of NGN 33,245,317 thousand (NGN 33.25 billion) versus NGN 13,626,830 thousand in 2024, and basic earnings per 50 kobo ordinary share of 5,541 kobo (NGN 55.41) versus 2,271 kobo in 2024. The report says Beta Glass has two production plants at Agbara, Ogun State, and Ughelli, Delta State, with three furnaces, daily glass production of 750 tons, and capital expenditure of NGN 40.88 billion in 2025. The annual report still names Frigoglass Industries Nigeria Limited as parent and Frigo DebtCo Plc as ultimate controlling party; the Q3 2026 statement names Packaging Industries (Nigeria) Limited and Helios Investors V Holdco Limited after the 2026 name changes and sale."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "149.12",
+        "33.25",
+        "5,541",
+        "55.41",
+        "50",
+        "750",
+        "40.88"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo (NGN 55.41) per 50 kobo ordinary share; two production plants, three furnaces, daily glass production 750 tons; capex NGN 40.88bn."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].confidence_note",
+      "tokens": [
+        "2025",
+        "10",
+        "2026",
+        "4",
+        "750",
+        "40.88",
+        "6,",
+        "51",
+        "57",
+        "000",
+        "3",
+        "2026",
+        "30",
+        "2026",
+        "13",
+        "2026"
+      ],
+      "text": "2025 annual report and financial statements (PDF creation date 10 June 2026) read: financial highlights (PDF p.4), business review with Guinea plant in Agbara, Delta plant in Ughelli, two production plants, three furnaces, 750 tons daily and capex NGN 40.88 billion (PDF p.6, text extracted with PyMuPDF because the pypdf text layer fails on that page), statement of profit or loss (PDF p.51) and general information with plants in Agbara, Ogun State, and Ughelli, Delta State (PDF p.57). Amounts are N'000 unless stated. The annual report's general information still names Frigoglass Industries Nigeria Limited as parent and Frigo DebtCo Plc as ultimate controlling party; the Q3 2026 statement reflects the 30 March 2026 and 13 April 2026 name changes and Helios Investors V Holdco Limited. The 'Guinea plant in Agbara' phrase names the Agbara plant; it does not place the plant in Guinea."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "2025 Annual Report and Financial Statements (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[90].source_url",
+      "tokens": [
+        "2",
+        "5",
+        "5",
+        "2025"
+      ],
+      "text": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf"
     },
     {
       "view": "ledger",
@@ -22514,6 +23130,398 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].exchange",
+      "tokens": [],
+      "text": "NGX"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].thesis",
+      "tokens": [
+        "2025",
+        "149.12",
+        "33.25",
+        "3",
+        "2026",
+        "5.0%",
+        "8.4%",
+        "61.88%",
+        "23.54%",
+        "30",
+        "2026,",
+        "20%",
+        "11,741,509",
+        "4",
+        "2026"
+      ],
+      "text": "Beta Glass is a Nigerian glass-container maker with plants at Agbara in Ogun State and Ughelli in Delta State; FY2025 revenue rose to NGN 149.12 billion and profit after tax to NGN 33.25 billion, while Q3 2026 revenue grew 5.0% but profit after tax fell 8.4%; Packaging Industries (Nigeria) Limited holds 61.88% of ordinary shares and free float is 23.54% of ordinary shares at 30 September 2026, above the NGX Main Board 20% requirement, and the Emerald offer for 11,741,509 ordinary shares ended on 4 August 2026 with no active offer."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].kill_criteria[0]",
+      "tokens": [
+        "3",
+        "2026",
+        "8.4%",
+        "2026,",
+        "2025"
+      ],
+      "text": "Nigerian demand or glass packaging prices weaken and Q3 2026's 8.4% profit-after-tax decline continues into FY2026, or energy and furnace costs erode the FY2025 margin."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].kill_criteria[1]",
+      "tokens": [
+        "40.88",
+        "2025,",
+        "2025"
+      ],
+      "text": "Capital expenditure of NGN 40.88 billion in FY2025, or further furnace investment, cannot earn its cost of capital and pushes net debt or finance costs above the FY2025 level."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].kill_criteria[2]",
+      "tokens": [
+        "20%",
+        "11,741,509"
+      ],
+      "text": "Packaging Industries (Nigeria) Limited, Helios or related parties change the free float, terms or governance, or NGX free-float compliance falls below the 20% Main Board threshold; or a new takeover offer for the 11,741,509 ordinary shares not taken up changes control."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].magnitude_text",
+      "tokens": [
+        "511.50",
+        "24",
+        "2026",
+        "306.88",
+        "599,966,400",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026",
+        "11,741,509",
+        "590.94",
+        "4",
+        "2026"
+      ],
+      "text": "Listed and trading on NGX; close NGN 511.50 per ordinary share on 24 December 2026; market cap NGN 306.88bn on 599,966,400 ordinary shares; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026; Emerald offer for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share ended 4 August 2026; no active offer."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX Daily Summary for 24 December 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[1].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX X-Compliance Report dated 24 December 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[2].label",
+      "tokens": [
+        "6",
+        "2026"
+      ],
+      "text": "Beta Glass Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[3].label",
+      "tokens": [
+        "7",
+        "2026"
+      ],
+      "text": "Emerald HoldCo B.V. Mandatory Take-Over Offer Document dated 7 July 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[90].date",
+      "tokens": [
+        "2026-06-10"
+      ],
+      "text": "2026-06-10"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[90].event_type",
+      "tokens": [
+        "2025",
+        "149.12",
+        "33.25",
+        "5,541",
+        "750",
+        "40.88"
+      ],
+      "text": "FY2025 annual results and plants: revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo; two production plants at Agbara and Ughelli, three furnaces, 750 tons daily, capex NGN 40.88bn"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[90].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "149.12",
+        "33.25",
+        "5,541",
+        "55.41",
+        "50",
+        "750",
+        "40.88"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): revenue NGN 149.12bn, profit after tax NGN 33.25bn, basic EPS 5,541 kobo (NGN 55.41) per 50 kobo ordinary share; two production plants, three furnaces, daily glass production 750 tons; capex NGN 40.88bn."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[89].date",
+      "tokens": [
+        "2026-10-30"
+      ],
+      "text": "2026-10-30"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[89].event_type",
+      "tokens": [
+        "3",
+        "2026",
+        "120.08",
+        "+5.0%",
+        "24.93",
+        "-8.4%",
+        "41.55",
+        "61.88%",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Q3 2026 results and ownership: revenue NGN 120.08bn (+5.0%), profit after tax NGN 24.93bn (-8.4%), basic EPS N41.55, parent 61.88%, free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[89].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026,",
+        "120.08",
+        "+5.0%",
+        "9",
+        "2025",
+        "24.93",
+        "-8.4%",
+        "41.55",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026, unaudited): revenue NGN 120.08bn (+5.0% vs 9M 2025), profit after tax NGN 24.93bn (-8.4%), basic and diluted EPS NGN 41.55 per ordinary share; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[89].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX X-Compliance Report dated 24 December 2026 (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].market_cap.value",
+      "tokens": [
+        "306,882.81"
+      ],
+      "text": "306,882.81"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].market_cap.unit",
+      "tokens": [],
+      "text": "NGN m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].market_cap.note",
+      "tokens": [
+        "24",
+        "2026,",
+        "13",
+        "0.50",
+        "511.50",
+        "599,966,400",
+        "306,882,813,600.00",
+        "0.50",
+        "511.50",
+        "599,966,400",
+        "306,882,813,600.00",
+        "306.88",
+        "24",
+        "2026,",
+        "10,",
+        "306,882.81",
+        "511.50",
+        "20",
+        "1,074",
+        "24",
+        "2026",
+        "26",
+        "2026",
+        "2",
+        "25",
+        "2026",
+        "26",
+        "2026",
+        "28",
+        "2026",
+        "599,966,400",
+        "511.50",
+        "306,882,813,600",
+        "306,882.81"
+      ],
+      "text": "NGX List of Equities as of 24 December 2026, p.13: 'BETAGLAS BETA GLASS PLC. 0.50 511.50 599,966,400 306,882,813,600.00'. Nominal value NGN 0.50 per ordinary share; closing price NGN 511.50 per ordinary share; shares outstanding 599,966,400; market cap NGN 306,882,813,600.00 = NGN 306.88 billion. The NGX Daily Summary for 24 December 2026, p.10, shows BETA GLASS PLC. market cap NGN 306,882.81 million, price NGN 511.50, 20 trades and 1,074 shares traded. 24 December 2026 is the last session before 26 December 2026 (2 days before); the NGX had no trading session on Friday 25 December 2026 and 26 December 2026 is a Saturday, with the next session on Monday 28 December 2026. Market cap 599,966,400 ordinary shares x NGN 511.50 = NGN 306,882,813,600 = NGN 306,882.81 million, matched by both NGX pages."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].free_float.value",
+      "tokens": [
+        "23.54%"
+      ],
+      "text": "23.54%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[36].free_float.note",
+      "tokens": [
+        "3",
+        "2026",
+        "40",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026",
+        "31",
+        "2025",
+        "152,987,545",
+        "25.50%",
+        "599,966,400",
+        "141,246,085",
+        "458,720,315",
+        "76.46%",
+        "371,269,358",
+        "61.88%",
+        "60,741,217",
+        "10.12%",
+        "26,709,740",
+        "4.45%",
+        "141,246,085",
+        "458,720,315",
+        "599,966,400",
+        "23.54%",
+        "76.46%",
+        "100.00%",
+        "24",
+        "2026",
+        "7"
+      ],
+      "text": "Beta Glass Q3 2026 interim financial statements, shareholding structure and free float declaration (PDF p.40): free float 141,246,085 ordinary shares = 23.54% at 30 September 2026 (31 December 2025: 152,987,545 = 25.50%). Non-public block = 599,966,400 - 141,246,085 = 458,720,315 shares = 76.46%, equal to Packaging Industries (Nigeria) Limited 371,269,358 (61.88%) + Emerald 60,741,217 (10.12%) + Delta State Ministry of Finance 26,709,740 (4.45%). Check: 141,246,085 + 458,720,315 = 599,966,400; 23.54% + 76.46% = 100.00%. The declaration says Beta Glass remains compliant with the NGX Main Board free-float requirement. The NGX X-Compliance Report dated 24 December 2026 does not list Beta Glass in Schedule 7's ten free-float-deficient companies, nor in its delisting or suspension schedules."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[92].name",
+      "tokens": [],
+      "text": "Agbara (Guinea) glass plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[93].name",
+      "tokens": [],
+      "text": "Ughelli (Delta) glass plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -22677,6 +23685,24 @@
       "field": "rows[75].source_type",
       "tokens": [],
       "text": "KAP public disclosure platform company general information page (HTML)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
     },
     {
       "view": "monday",
@@ -24116,6 +25142,162 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[36].country",
+      "tokens": [],
+      "text": "Nigeria"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].event_type",
+      "tokens": [
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check, market price and takeover-offer status: BETAGLAS listed and trading on NGX, no suspension or delisting; Emerald mandatory takeover completed; no active offer; free float 23.54% at 30 September 2026"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "0.50",
+        "511.50",
+        "599,966,400",
+        "306,882,813,600.00",
+        "306.88",
+        "24",
+        "2026",
+        "511.50",
+        "306,882.81",
+        "306.88",
+        "20",
+        "1,074",
+        "24",
+        "2026",
+        "7",
+        "11,741,509",
+        "590.94",
+        "6",
+        "2026,",
+        "4",
+        "2026",
+        "3",
+        "2026",
+        "5",
+        "2026,",
+        "3",
+        "2026",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026"
+      ],
+      "text": "Listing check first: Beta Glass Plc (NGX: BETAGLAS) is listed and trading on the Nigerian Exchange. The Exchange's List of Equities as of 24 December 2026 shows BETA GLASS PLC. with a nominal value of NGN 0.50 per ordinary share, closing price of NGN 511.50 per ordinary share, 599,966,400 ordinary shares outstanding and a market capitalisation of NGN 306,882,813,600.00 (NGN 306.88 billion); the NGX Daily Summary for 24 December 2026 shows the same closing price NGN 511.50 per ordinary share, market capitalisation NGN 306,882.81 million (NGN 306.88 billion), 20 trades and 1,074 shares traded. The NGX X-Compliance Report dated 24 December 2026 does not name Beta Glass in Schedule 7's ten free-float-deficient companies, or in its delisting and suspension schedules. The mandatory takeover offer by Emerald HoldCo B.V. for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share, announced on 6 July 2026, ended on 4 August 2026; the Q3 2026 statement says the related Glass Sale completed on 5 February 2026, and no active takeover offer is disclosed. Q3 2026 free float was 141,246,085 ordinary shares (23.54%) at 30 September 2026."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].magnitude_text",
+      "tokens": [
+        "511.50",
+        "24",
+        "2026",
+        "306.88",
+        "599,966,400",
+        "141,246,085",
+        "23.54%",
+        "30",
+        "2026",
+        "11,741,509",
+        "590.94",
+        "4",
+        "2026"
+      ],
+      "text": "Listed and trading on NGX; close NGN 511.50 per ordinary share on 24 December 2026; market cap NGN 306.88bn on 599,966,400 ordinary shares; free float 141,246,085 ordinary shares (23.54%) at 30 September 2026; Emerald offer for up to 11,741,509 ordinary shares at NGN 590.94 per ordinary share ended 4 August 2026; no active offer."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].date",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].date_as_of",
+      "tokens": [
+        "2026-12-24",
+        "2026-12-24",
+        "2026-07-06",
+        "2026-07-07",
+        "2026-12-26"
+      ],
+      "text": "NGX List of Equities and Daily Summary for 2026-12-24; NGX X-Compliance Report dated 2026-12-24; offer notice dated 2026-07-06 and offer document dated 2026-07-07; checked through 2026-12-26"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].source_type",
+      "tokens": [],
+      "text": "NGX List of Equities (PDF) with NGX Daily Summary, NGX X-Compliance Report and takeover offer documents (PDFs)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX Daily Summary for 24 December 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[1].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "NGX X-Compliance Report dated 24 December 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[2].label",
+      "tokens": [
+        "6",
+        "2026"
+      ],
+      "text": "Beta Glass Notice of Proposed Mandatory Take-Over Offer dated 6 July 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[88].extra_sources[3].label",
+      "tokens": [
+        "7",
+        "2026"
+      ],
+      "text": "Emerald HoldCo B.V. Mandatory Take-Over Offer Document dated 7 July 2026 (PDF)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[33].ticker",
       "tokens": [],
       "text": "ELHA"
@@ -24568,90 +25750,6 @@
         "2026"
       ],
       "text": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[28].ticker",
-      "tokens": [
-        "1"
-      ],
-      "text": "CPACASC1"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[28].country",
-      "tokens": [],
-      "text": "Peru"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].event_type",
-      "tokens": [
-        "94.83%",
-        "4,997,719"
-      ],
-      "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].summary_en",
-      "tokens": [
-        "1",
-        "2026",
-        "30",
-        "2026",
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "94.83",
-        "4,997,719",
-        "5.17%"
-      ],
-      "text": "Cementos Pacasmayo's Spanish-language SMV hecho de importancia dated 1 December 2026 (agreement date 30 November 2026) reports that Inversiones Aspi S.A. raised its stake from 93.65% to 94.83% after acquiring 4,997,719 shares. The original-language entries state 'Accionista: INVERSIONES ASPI S.A.', '% Participacion: 94.83' and 'Variación de porcentaje de participación por la adquisición de 4,997,719 acciones.' The remaining common-share free float is 5.17%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].magnitude_text",
-      "tokens": [
-        "93.65%",
-        "94.83%",
-        "4,997,719",
-        "30",
-        "2026",
-        "5.17%"
-      ],
-      "text": "Inversiones Aspi S.A. stake rose from 93.65% to 94.83% after acquiring 4,997,719 common shares on 30 November 2026; free float is 5.17%."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].date",
-      "tokens": [
-        "2026-12-01"
-      ],
-      "text": "2026-12-01"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].date_as_of",
-      "tokens": [
-        "2026-12-01",
-        "2026-11-30"
-      ],
-      "text": "SMV hecho de importancia dated 2026-12-01; agreement date 2026-11-30"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[67].source_type",
-      "tokens": [],
-      "text": "SMV hecho de importancia (Spanish, PDF)"
     },
     {
       "view": "exceptions",
@@ -31564,6 +32662,128 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[92].name",
+      "tokens": [],
+      "text": "Agbara (Guinea) glass plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].name",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].country",
+      "tokens": [],
+      "text": "Nigeria"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[92].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[92].location",
+      "tokens": [],
+      "text": "Agbara, Ogun State, Nigeria"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.beta-glass-agbara-guinea-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives Agbara and Ogun State but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[92].source_note",
+      "tokens": [
+        "2025",
+        "6",
+        "750",
+        "57"
+      ],
+      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. No coordinates or street address are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[93].name",
+      "tokens": [],
+      "text": "Ughelli (Delta) glass plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].name",
+      "tokens": [],
+      "text": "Beta Glass Plc"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].ticker",
+      "tokens": [],
+      "text": "BETAGLAS"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[36].country",
+      "tokens": [],
+      "text": "Nigeria"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[93].asset_type",
+      "tokens": [],
+      "text": "Glass container production plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[93].location",
+      "tokens": [],
+      "text": "Ughelli, Delta State, Nigeria"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.beta-glass-ughelli-delta-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives Ughelli and Delta State but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[93].source_note",
+      "tokens": [
+        "2025",
+        "6",
+        "750",
+        "57"
+      ],
+      "text": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. No coordinates or street address are given; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -36118,7 +37338,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -36141,7 +37361,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -36162,7 +37382,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -36184,7 +37404,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -36206,7 +37426,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -36227,7 +37447,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -36246,7 +37466,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 97ebfa9200c51f0eb421cbc18a9f59b7ed140aa8c58d49a4acb246442e4142fc · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -36508,6 +37728,13 @@
       "marketCap": "Market cap: 21,282.30 EGP m at 2026-12-24 (EGX daily prices PDF for 24 December 2026, p.18, row '33 Sinai Cement EGP 82.190 82.8 81.31 113 53 81.600 -0.72 30,954,544 0.8% 377,824 655 260,812,477 21,282,298,123 2,608,124,770': closing price EGP 81.60 per ordinary share, listed shares 260,812,477, market capital EGP 21,282,298,123 and paid capital EGP 2,608,124,770. The EGX had no trading session on Friday 25 December 2026 or Saturday 26 December 2026 (weekend), so the EGP price date is the last session, Thursday 24 December 2026, 2 days before 2026-12-26; the next session is Sunday 27 December 2026. Market cap 260,812,477 ordinary shares x EGP 81.60 = EGP 21,282.30 million, matched by the bulletin's EGP 21,282,298,123 rounded to EGP 0.01 million; ordinary shares of EGP 10 each. The scripted fetch received an anti-bot HTML page; the PDF was saved and read directly.)",
       "freeFloat": "Free float: 22.29% (EGX shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) states free float shares 58,147,384 = 22.29% of 260,812,477 ordinary shares, after 256,216 undeposited shares, 1,000 board-retention shares, 202,395,813 shares held by Vicat and 12,064 other blocked shares. Non-public block = 202,395,813 + 269,280 = 202,665,093 shares = 77.71%. Check: 58,147,384 + 202,665,093 = 260,812,477; 22.29% + 77.71% = 100.00%. Reliance Cement SAE and related parties' 16,148,050 shares are inside the free float; do not use the 58,416,664-share (22.40%) draft MTO size as free float. No treasury shares.)",
       "physicalAssets": "Physical assets: El Arish cement plant: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Beta Glass Plc",
+      "marketCap": "Market cap: 306,882.81 NGN m at 2026-12-24 (NGX List of Equities as of 24 December 2026, p.13: 'BETAGLAS BETA GLASS PLC. 0.50 511.50 599,966,400 306,882,813,600.00'. Nominal value NGN 0.50 per ordinary share; closing price NGN 511.50 per ordinary share; shares outstanding 599,966,400; market cap NGN 306,882,813,600.00 = NGN 306.88 billion. The NGX Daily Summary for 24 December 2026, p.10, shows BETA GLASS PLC. market cap NGN 306,882.81 million, price NGN 511.50, 20 trades and 1,074 shares traded. 24 December 2026 is the last session before 26 December 2026 (2 days before); the NGX had no trading session on Friday 25 December 2026 and 26 December 2026 is a Saturday, with the next session on Monday 28 December 2026. Market cap 599,966,400 ordinary shares x NGN 511.50 = NGN 306,882,813,600 = NGN 306,882.81 million, matched by both NGX pages.)",
+      "freeFloat": "Free float: 23.54% (Beta Glass Q3 2026 interim financial statements, shareholding structure and free float declaration (PDF p.40): free float 141,246,085 ordinary shares = 23.54% at 30 September 2026 (31 December 2025: 152,987,545 = 25.50%). Non-public block = 599,966,400 - 141,246,085 = 458,720,315 shares = 76.46%, equal to Packaging Industries (Nigeria) Limited 371,269,358 (61.88%) + Emerald 60,741,217 (10.12%) + Delta State Ministry of Finance 26,709,740 (4.45%). Check: 141,246,085 + 458,720,315 = 599,966,400; 23.54% + 76.46% = 100.00%. The declaration says Beta Glass remains compliant with the NGX Main Board free-float requirement. The NGX X-Compliance Report dated 24 December 2026 does not list Beta Glass in Schedule 7's ten free-float-deficient companies, nor in its delisting or suspension schedules.)",
+      "physicalAssets": "Physical assets: Agbara (Guinea) glass plant: asset registered, no free image check yet; Ughelli (Delta) glass plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

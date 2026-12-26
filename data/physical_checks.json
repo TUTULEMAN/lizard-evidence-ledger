@@ -752,6 +752,14 @@
     "sinai-cement-el-arish-plant": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives El Arish and North Sinai Governorate but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "beta-glass-agbara-guinea-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives Agbara and Ogun State but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "beta-glass-ughelli-delta-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives Ughelli and Delta State but no coordinates; recorded without coordinates and not geocoded."
     }
   }
 }

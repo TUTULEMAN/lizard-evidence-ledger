@@ -1730,6 +1730,54 @@
       "source_note": "Sinai Cement standalone financial statements for the year ended 31 December 2025 (scanned PDF, read by OCR), property, plant and equipment note, identify the 'Plant in EL Arish - North Sinai Governorate'. The filing gives no street address or coordinates; recorded without coordinates and not geocoded.",
       "geocode_query": null,
       "pdf_citations": []
+    },
+    {
+      "id": "beta-glass-agbara-guinea-plant",
+      "company_id": "beta-glass",
+      "name": "Agbara (Guinea) glass plant",
+      "location": "Agbara, Ogun State, Nigeria",
+      "asset_type": "Glass container production plant",
+      "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Guinea plant in Agbara' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. 'Guinea plant' is the plant name used in the report; the location is Agbara, Ogun State. No coordinates or street address are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 6,
+          "pdf_page": 6,
+          "snippet": "Guinea plant in Agbara Delta plant in Ughelli 2 production plants Number of furnaces: 3 Daily glass production: 750 tons"
+        },
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 57,
+          "pdf_page": 57,
+          "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
+        }
+      ]
+    },
+    {
+      "id": "beta-glass-ughelli-delta-plant",
+      "company_id": "beta-glass",
+      "name": "Ughelli (Delta) glass plant",
+      "location": "Ughelli, Delta State, Nigeria",
+      "asset_type": "Glass container production plant",
+      "source": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+      "source_note": "Beta Glass 2025 Annual Report, business review (PDF p.6) lists the 'Delta plant in Ughelli' among two production plants, with three furnaces and daily glass production of 750 tons; PDF p.57 states manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State. No coordinates or street address are given; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 6,
+          "pdf_page": 6,
+          "snippet": "Guinea plant in Agbara Delta plant in Ughelli 2 production plants Number of furnaces: 3 Daily glass production: 750 tons"
+        },
+        {
+          "url": "https://www.betaglass.com/media/jw2p5b5p/beta-glass-annual-report-and-financial-statements-2025.pdf",
+          "page": 57,
+          "pdf_page": 57,
+          "snippet": "manufacturing plants in Agbara, Ogun State, and in Ughelli, Delta State."
+        }
+      ]
     }
   ]
 }
