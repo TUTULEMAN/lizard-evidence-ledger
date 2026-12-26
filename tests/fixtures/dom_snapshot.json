@@ -2139,6 +2139,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[38].ticker",
+      "tokens": [],
+      "text": "TUB"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[96].event_type",
+      "tokens": [
+        "2025",
+        "719.3",
+        "105.8",
+        "15.9",
+        "1,233",
+        "25",
+        "14"
+      ],
+      "text": "FY2025 results and plants: sales EUR 719.3m, adjusted EBITDA EUR 105.8m, adjusted net profit EUR 15.9m, backlog EUR 1,233m; 25 plants and 14 service centres"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
@@ -2359,28 +2381,6 @@
         "46,645"
       ],
       "text": "FY2025 results and plants: revenue EUR 244.3m +6.3%, EBITDA EUR 73,864 thousand 30.2% margin, net profit EUR 46,645 thousand; Brescia and Curdworth factories"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/companies.json",
-      "field": "companies[38].ticker",
-      "tokens": [],
-      "text": "TUB"
-    },
-    {
-      "view": "dec-Hold",
-      "file": "data/evidence.json",
-      "field": "rows[96].event_type",
-      "tokens": [
-        "2025",
-        "719.3",
-        "105.8",
-        "15.9",
-        "1,233",
-        "25",
-        "14"
-      ],
-      "text": "FY2025 results and plants: sales EUR 719.3m, adjusted EBITDA EUR 105.8m, adjusted net profit EUR 15.9m, backlog EUR 1,233m; 25 plants and 14 service centres"
     },
     {
       "view": "dec-Hold",
@@ -4364,13 +4364,6 @@
       "view": "ledger",
       "file": "data/evidence.json",
       "field": "rows[97].extra_sources[0].label",
-      "tokens": [],
-      "text": "Cembre investor relations page"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -4379,7 +4372,7 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[2].label",
+      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -4442,7 +4435,7 @@
         "2026",
         "2025"
       ],
-      "text": "Tubacex, S.A. - BME Boletín Diario for 23 December 2026, CNMV H1 2026 interim financial statements and Annual report 2025 (shareholding)"
+      "text": "Tubacex, S.A. - BME official Madrid daily bulletin for 23 December 2026, CNMV H1 2026 interim financial statements and Annual report 2025 (shareholding)"
     },
     {
       "view": "ledger",
@@ -4452,20 +4445,21 @@
         "0132945017",
         "23",
         "2026",
-        "126,549,251",
         "2.655",
-        "418",
+        "2.6650",
+        "2.5650",
         "523,196",
+        "1,369,879.66",
         "24",
         "2026",
         "25",
         "2026",
         "26",
         "2026",
-        "26",
-        "2026",
         "23",
         "2026",
+        "26",
+        "2026,",
         "23",
         "2026",
         "24",
@@ -4494,7 +4488,7 @@
         "29.90%",
         "100.00%"
       ],
-      "text": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Boletín Diario row for 23 December 2026 lists 126,549,251 shares outstanding and a closing price of EUR 2.655 per ordinary share, with 418 trades and 523,196 shares traded. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME daily bulletin file available on 26 December 2026 ends with the 23 December 2026 session, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%."
+      "text": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Madrid daily bulletin for 23 December 2026 lists TUBACEX (TUB) at closing price EUR 2.655 per ordinary share, session high EUR 2.6650 and low EUR 2.5650, with 523,196 shares traded and turnover EUR 1,369,879.66. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME Madrid daily bulletin for 23 December 2026 was the latest official bulletin read on 26 December 2026, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%."
     },
     {
       "view": "ledger",
@@ -4520,7 +4514,7 @@
       "field": "rows[94].confidence_note",
       "tokens": [
         "23",
-        "2026,",
+        "2026",
         "1",
         "2026",
         "10.1",
@@ -4532,13 +4526,11 @@
         "2025",
         "79",
         "70.1%",
-        "26",
-        "2026",
         "23",
         "2026",
         "24"
       ],
-      "text": "BME daily bulletin row for 23 December 2026, BME market calendar, CNMV other relevant information register, CNMV significant-holdings register and Tubacex investor relations page read. Tubacex H1 2026 interim financial statements read: note 10.1 (PDF p.17) for 126,549,251 shares and note 10.2 (PDF p.18) for treasury shares and the 11% Aristrain stake. Tubacex Annual report 2025 read: shareholder structure chart (PDF p.79) for the 70.1% free float. BME daily bulletin file on 26 December 2026 ended at 23 December 2026; no official 24 December closing price was present."
+      "text": "BME Madrid daily bulletin PDF for 23 December 2026 read for closing price, session range, volume and turnover; BME market calendar, CNMV other relevant information register, CNMV significant-holdings register and Tubacex investor relations page read. Tubacex H1 2026 interim financial statements read: note 10.1 (PDF p.17) for 126,549,251 shares and note 10.2 (PDF p.18) for treasury shares and the 11% Aristrain stake. Tubacex Annual report 2025 read: shareholder structure chart (PDF p.79) for the 70.1% free float. BME Madrid daily bulletin for 23 December 2026 was the latest official session read; no official 24 December closing price was available."
     },
     {
       "view": "ledger",
@@ -4549,33 +4541,19 @@
         "2026",
         "2025"
       ],
-      "text": "BME official daily bulletin (XLSX) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)"
+      "text": "BME official Madrid daily bulletin (PDF) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)"
     },
     {
       "view": "ledger",
       "file": "data/evidence.json",
       "field": "rows[94].extra_sources[0].label",
       "tokens": [],
-      "text": "BME market calendar"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[1].label",
-      "tokens": [],
       "text": "CNMV other relevant information register for Tubacex"
     },
     {
       "view": "ledger",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[2].label",
-      "tokens": [],
-      "text": "Tubacex shareholder and investor page"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[3].label",
+      "field": "rows[94].extra_sources[1].label",
       "tokens": [
         "1",
         "2026"
@@ -4585,7 +4563,7 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[4].label",
+      "field": "rows[94].extra_sources[2].label",
       "tokens": [
         "2025"
       ],
@@ -4595,8 +4573,16 @@
       "view": "ledger",
       "file": "data/evidence.json",
       "field": "rows[94].source_url",
-      "tokens": [],
-      "text": "https://bolsasymercados.es/dam/descargas/exchange/renta-variable/bdiario.xlsx"
+      "tokens": [
+        "2026",
+        "12",
+        "23",
+        "1",
+        "16",
+        "0",
+        "20261223"
+      ],
+      "text": "https://www.bolsasymercados.es/descargas/boletines/madrid/2026/12/23/1_16_0_20261223.pdf"
     },
     {
       "view": "ledger",
@@ -4757,24 +4743,10 @@
       "view": "ledger",
       "file": "data/evidence.json",
       "field": "rows[91].extra_sources[0].label",
-      "tokens": [],
-      "text": "SIX reference data for Swiss shares (CSV)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
       "text": "Vetropack annual report 2025 (PDF)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[2].label",
-      "tokens": [],
-      "text": "Vetropack ad hoc publications list"
     },
     {
       "view": "ledger",
@@ -11622,6 +11594,137 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[96].date",
+      "tokens": [
+        "2026-05-01"
+      ],
+      "text": "2026-05-01"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[38].ticker",
+      "tokens": [],
+      "text": "TUB"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[38].exchange",
+      "tokens": [],
+      "text": "BME Madrid"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].event_type",
+      "tokens": [
+        "2025",
+        "719.3",
+        "105.8",
+        "15.9",
+        "1,233",
+        "25",
+        "14"
+      ],
+      "text": "FY2025 results and plants: sales EUR 719.3m, adjusted EBITDA EUR 105.8m, adjusted net profit EUR 15.9m, backlog EUR 1,233m; 25 plants and 14 service centres"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].title_original",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Tubacex Annual report 2025"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].summary_en",
+      "tokens": [
+        "2025",
+        "719.3",
+        "6.3%",
+        "2024,",
+        "105.8",
+        "15.9",
+        "30.5%",
+        "2.2%",
+        "1,233",
+        "72.6",
+        "25",
+        "14",
+        "2,786",
+        "2025"
+      ],
+      "text": "Tubacex's 2025 annual report reports revenues of EUR 719.3 million, down 6.3% from 2024, adjusted EBITDA of EUR 105.8 million and adjusted net profit attributable to owners of EUR 15.9 million (down 30.5%, or 2.2% of revenues). The order backlog was EUR 1,233 million and CAPEX was EUR 72.6 million. The group profile reports 25 production plants, 14 service centres and 2,786 employees as of December 2025; the manufacturing plant directory names TTI Llodio and TTI Amurrio in Spain and Schoeller Bleckmann (SBER) in Ternitz, Austria."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "719.3",
+        "6.3%",
+        "2024",
+        "105.8",
+        "15.9",
+        "30.5%",
+        "2.2%",
+        "1,233",
+        "72.6",
+        "25",
+        "14",
+        "2,786",
+        "2025"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): revenues EUR 719.3m, down 6.3% from 2024; adjusted EBITDA EUR 105.8m; adjusted net profit attributable EUR 15.9m, down 30.5%, 2.2% of revenues; order backlog EUR 1,233m; capex EUR 72.6m; 25 plants, 14 service centres, 2,786 employees as of December 2025."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].confidence_note",
+      "tokens": [
+        "2025",
+        "10",
+        "74",
+        "75",
+        "77",
+        "14",
+        "25",
+        "14",
+        "2,786",
+        "81"
+      ],
+      "text": "Tubacex Annual report 2025 read: letter to shareholders (PDF p.10) for revenues, adjusted EBITDA and order backlog; management report (PDF p.74) for revenue change, adjusted EBITDA and adjusted net profit; key figures (PDF p.75) for adjusted net profit decline; CAPEX (PDF p.77); group profile (PDF p.14) for 25 plants, 14 service centres and 2,786 employees; manufacturing plant directory (PDF p.81) for TTI Llodio, TTI Amurrio and Schoeller Bleckmann (SBER)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Tubacex Annual report 2025 (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[96].source_url",
+      "tokens": [
+        "2026",
+        "05",
+        "25"
+      ],
+      "text": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[77].date",
       "tokens": [
         "2026-04-30"
@@ -14196,148 +14299,6 @@
         "20260227"
       ],
       "text": "https://www.toho-zinc.co.jp/eng/news/pdf/news_20260227.pdf"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].date",
-      "tokens": [
-        "2026-02-27"
-      ],
-      "text": "2026-02-27"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[38].ticker",
-      "tokens": [],
-      "text": "TUB"
-    },
-    {
-      "view": "ledger",
-      "file": "data/companies.json",
-      "field": "companies[38].exchange",
-      "tokens": [],
-      "text": "BME Madrid"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].event_type",
-      "tokens": [
-        "2025",
-        "719.3",
-        "105.8",
-        "15.9",
-        "1,233",
-        "25",
-        "14"
-      ],
-      "text": "FY2025 results and plants: sales EUR 719.3m, adjusted EBITDA EUR 105.8m, adjusted net profit EUR 15.9m, backlog EUR 1,233m; 25 plants and 14 service centres"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].title_original",
-      "tokens": [
-        "2025",
-        "2025"
-      ],
-      "text": "Tubacex, S.A. - Nota de Prensa Resultados financieros 2025 and Annual report 2025"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].summary_en",
-      "tokens": [
-        "2025",
-        "719.3",
-        "6.3%",
-        "2024,",
-        "105.8",
-        "15.9",
-        "30.5%",
-        "1,233",
-        "72.6",
-        "2025",
-        "25",
-        "14",
-        "2,786",
-        "31",
-        "2025"
-      ],
-      "text": "Tubacex's FY2025 results note reports sales of EUR 719.3 million, down 6.3% from 2024, adjusted EBITDA of EUR 105.8 million and adjusted net profit attributable to owners of EUR 15.9 million (down 30.5%). The order backlog was EUR 1,233 million and CAPEX was EUR 72.6 million. The 2025 annual report group profile reports 25 production plants, 14 service centres and 2,786 employees at 31 December 2025; the manufacturing plant directory names TTI Llodio and TTI Amurrio in Spain and Schoeller Bleckmann (SBER) in Ternitz, Austria."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].magnitude_text",
-      "tokens": [
-        "2025",
-        "31",
-        "2025",
-        "719.3",
-        "-6.3%",
-        "2024",
-        "105.8",
-        "15.9",
-        "-30.5%",
-        "1,233",
-        "72.6",
-        "25",
-        "14",
-        "2,786"
-      ],
-      "text": "FY2025 (year ended 31 December 2025): sales EUR 719.3m, -6.3% vs 2024; adjusted EBITDA EUR 105.8m; adjusted net profit attributable EUR 15.9m, -30.5%; order backlog EUR 1,233m; capex EUR 72.6m; 25 plants, 14 service centres, 2,786 employees."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].confidence_note",
-      "tokens": [
-        "2025",
-        "1",
-        "2",
-        "3",
-        "2025",
-        "14",
-        "25",
-        "14",
-        "2,786",
-        "2025"
-      ],
-      "text": "Tubacex Spanish FY2025 results note read (PDF p.1) for sales, adjusted EBITDA and order backlog; PDF p.2 for adjusted net profit and EBIT; PDF p.3 for CAPEX. Tubacex Annual report 2025 read: group profile (PDF p.14) for 25 plants, 14 service centres and 2,786 employees. The FY2025 note is in Spanish; figures are translated here with the original labels."
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].source_type",
-      "tokens": [
-        "2025",
-        "2025"
-      ],
-      "text": "Tubacex FY2025 results note (PDF, Spanish) with Annual report 2025 (PDF)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].extra_sources[0].label",
-      "tokens": [
-        "2025"
-      ],
-      "text": "Tubacex Annual report 2025 (PDF)"
-    },
-    {
-      "view": "ledger",
-      "file": "data/evidence.json",
-      "field": "rows[96].source_url",
-      "tokens": [
-        "2026",
-        "02",
-        "270226",
-        "25"
-      ],
-      "text": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf"
     },
     {
       "view": "ledger",
@@ -25361,24 +25322,10 @@
       "view": "contracts",
       "file": "data/evidence.json",
       "field": "rows[91].extra_sources[0].label",
-      "tokens": [],
-      "text": "SIX reference data for Swiss shares (CSV)"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
       "text": "Vetropack annual report 2025 (PDF)"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[2].label",
-      "tokens": [],
-      "text": "Vetropack ad hoc publications list"
     },
     {
       "view": "contracts",
@@ -25742,26 +25689,12 @@
       "file": "data/evidence.json",
       "field": "rows[94].extra_sources[0].label",
       "tokens": [],
-      "text": "BME market calendar"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[1].label",
-      "tokens": [],
       "text": "CNMV other relevant information register for Tubacex"
     },
     {
       "view": "contracts",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[2].label",
-      "tokens": [],
-      "text": "Tubacex shareholder and investor page"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[3].label",
+      "field": "rows[94].extra_sources[1].label",
       "tokens": [
         "1",
         "2026"
@@ -25771,7 +25704,7 @@
     {
       "view": "contracts",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[4].label",
+      "field": "rows[94].extra_sources[2].label",
       "tokens": [
         "2025"
       ],
@@ -25837,9 +25770,9 @@
       "file": "data/evidence.json",
       "field": "rows[96].date",
       "tokens": [
-        "2026-02-27"
+        "2026-05-01"
       ],
-      "text": "2026-02-27"
+      "text": "2026-05-01"
     },
     {
       "view": "contracts",
@@ -25865,27 +25798,20 @@
         "31",
         "2025",
         "719.3",
-        "-6.3%",
+        "6.3%",
         "2024",
         "105.8",
         "15.9",
-        "-30.5%",
+        "30.5%",
+        "2.2%",
         "1,233",
         "72.6",
         "25",
         "14",
-        "2,786"
-      ],
-      "text": "FY2025 (year ended 31 December 2025): sales EUR 719.3m, -6.3% vs 2024; adjusted EBITDA EUR 105.8m; adjusted net profit attributable EUR 15.9m, -30.5%; order backlog EUR 1,233m; capex EUR 72.6m; 25 plants, 14 service centres, 2,786 employees."
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[96].extra_sources[0].label",
-      "tokens": [
+        "2,786",
         "2025"
       ],
-      "text": "Tubacex Annual report 2025 (PDF)"
+      "text": "FY2025 (year ended 31 December 2025): revenues EUR 719.3m, down 6.3% from 2024; adjusted EBITDA EUR 105.8m; adjusted net profit attributable EUR 15.9m, down 30.5%, 2.2% of revenues; order backlog EUR 1,233m; capex EUR 72.6m; 25 plants, 14 service centres, 2,786 employees as of December 2025."
     },
     {
       "view": "contracts",
@@ -25919,10 +25845,14 @@
       "tokens": [
         "23",
         "2026",
-        "0132945017,",
-        "126,549,251,",
-        "2.655",
-        "418",
+        "2.5800",
+        "22",
+        "12",
+        "26",
+        "2.6650",
+        "2.5650",
+        "2.6550",
+        "2.6183",
         "523,196",
         "1,369,879.66",
         "2026",
@@ -25934,11 +25864,9 @@
         "2026",
         "26",
         "2026",
+        "23",
+        "2026",
         "26",
-        "2026",
-        "23",
-        "2026",
-        "23",
         "2026",
         "24",
         "2026",
@@ -25946,13 +25874,13 @@
         "24",
         "2026",
         "126,549,251",
-        "2.655",
-        "335,988,261.41",
-        "335.99",
         "1",
-        "2026"
+        "2026",
+        "2.6550",
+        "335,988,261.41",
+        "335.99"
       ],
-      "text": "BME official Boletín Diario del Mercado Continuo row for 23 December 2026: TUBACEX, ticker TUB, ISIN ES0132945017, shares outstanding 126,549,251, closing price EUR 2.655 per ordinary share, 418 trades and 523,196 shares traded, turnover EUR 1,369,879.66. BME's 2026 market calendar states that 24 December 2026 was a half session (up to 14:00) and that 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME daily bulletin file available on 26 December 2026 ended at the 23 December 2026 session, so the official price date used is 23 December 2026; no official BME closing price for 24 December 2026 was available, and a secondary quote of EUR 2.68 for 24 December 2026 is not used. BME's row has no market-capitalisation column: market cap 126,549,251 ordinary shares x EUR 2.655 per ordinary share = EUR 335,988,261.41 = EUR 335.99 million. The share count is the total issued count from the company's H1 2026 statement and BME's shares-outstanding column; treasury shares are included in that count, and no separate ex-treasury market cap is used."
+      "text": "BME official Madrid daily bulletin for 23 December 2026 is the official exchange bulletin; its continuous-market equities section lists TUBACEX (ticker TUB) with previous price EUR 2.5800 (22-12-26), session high EUR 2.6650, session low EUR 2.5650, closing price EUR 2.6550, volume-weighted average price EUR 2.6183, 523,196 shares traded and turnover EUR 1,369,879.66. BME's 2026 market calendar states that 24 December 2026 was a half session (up to 14:00) and that 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The official BME Madrid daily bulletin for 23 December 2026 was the latest bulletin read on 26 December 2026; no official BME closing price for 24 December 2026 was available, and a secondary quote of EUR 2.68 for 24 December 2026 is not used. The bulletin row has no market-capitalisation column: market cap 126,549,251 ordinary shares from the company's H1 2026 statement x EUR 2.6550 per ordinary share = EUR 335,988,261.41 = EUR 335.99 million. Treasury shares are included in the issued count; no separate ex-treasury market cap is used."
     },
     {
       "view": "contracts",
@@ -26163,13 +26091,6 @@
       "view": "contracts",
       "file": "data/evidence.json",
       "field": "rows[97].extra_sources[0].label",
-      "tokens": [],
-      "text": "Cembre investor relations page"
-    },
-    {
-      "view": "contracts",
-      "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -26178,7 +26099,7 @@
     {
       "view": "contracts",
       "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[2].label",
+      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -28410,13 +28331,6 @@
       "view": "exceptions",
       "file": "data/evidence.json",
       "field": "rows[97].extra_sources[0].label",
-      "tokens": [],
-      "text": "Cembre investor relations page"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -28425,7 +28339,7 @@
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[97].extra_sources[2].label",
+      "field": "rows[97].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
@@ -28467,20 +28381,21 @@
         "0132945017",
         "23",
         "2026",
-        "126,549,251",
         "2.655",
-        "418",
+        "2.6650",
+        "2.5650",
         "523,196",
+        "1,369,879.66",
         "24",
         "2026",
         "25",
         "2026",
         "26",
         "2026",
-        "26",
-        "2026",
         "23",
         "2026",
+        "26",
+        "2026,",
         "23",
         "2026",
         "24",
@@ -28509,7 +28424,7 @@
         "29.90%",
         "100.00%"
       ],
-      "text": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Boletín Diario row for 23 December 2026 lists 126,549,251 shares outstanding and a closing price of EUR 2.655 per ordinary share, with 418 trades and 523,196 shares traded. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME daily bulletin file available on 26 December 2026 ends with the 23 December 2026 session, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%."
+      "text": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Madrid daily bulletin for 23 December 2026 lists TUBACEX (TUB) at closing price EUR 2.655 per ordinary share, session high EUR 2.6650 and low EUR 2.5650, with 523,196 shares traded and turnover EUR 1,369,879.66. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME Madrid daily bulletin for 23 December 2026 was the latest official bulletin read on 26 December 2026, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%."
     },
     {
       "view": "exceptions",
@@ -28564,33 +28479,19 @@
         "2026",
         "2025"
       ],
-      "text": "BME official daily bulletin (XLSX) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)"
+      "text": "BME official Madrid daily bulletin (PDF) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
       "field": "rows[94].extra_sources[0].label",
       "tokens": [],
-      "text": "BME market calendar"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[1].label",
-      "tokens": [],
       "text": "CNMV other relevant information register for Tubacex"
     },
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[2].label",
-      "tokens": [],
-      "text": "Tubacex shareholder and investor page"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[3].label",
+      "field": "rows[94].extra_sources[1].label",
       "tokens": [
         "1",
         "2026"
@@ -28600,7 +28501,7 @@
     {
       "view": "exceptions",
       "file": "data/evidence.json",
-      "field": "rows[94].extra_sources[4].label",
+      "field": "rows[94].extra_sources[2].label",
       "tokens": [
         "2025"
       ],
@@ -28746,24 +28647,10 @@
       "view": "exceptions",
       "file": "data/evidence.json",
       "field": "rows[91].extra_sources[0].label",
-      "tokens": [],
-      "text": "SIX reference data for Swiss shares (CSV)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[1].label",
       "tokens": [
         "2025"
       ],
       "text": "Vetropack annual report 2025 (PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[91].extra_sources[2].label",
-      "tokens": [],
-      "text": "Vetropack ad hoc publications list"
     },
     {
       "view": "exceptions",
@@ -40832,7 +40719,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -40855,7 +40742,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -40876,7 +40763,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -40898,7 +40785,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -40920,7 +40807,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -40941,7 +40828,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -40960,7 +40847,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 49f14ca9820572248a3bce928c70fc481d6648227f0bcfeaeb25b6e31caf5ccc · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 39bff150956191f40979add75f1133374606d32220a15af28b2bb0e4015bd0e5 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -41242,7 +41129,7 @@
     },
     {
       "name": "Tubacex, S.A.",
-      "marketCap": "Market cap: 335.99 EUR m at 2026-12-23 (BME official Boletín Diario del Mercado Continuo row for 23 December 2026: TUBACEX, ticker TUB, ISIN ES0132945017, shares outstanding 126,549,251, closing price EUR 2.655 per ordinary share, 418 trades and 523,196 shares traded, turnover EUR 1,369,879.66. BME's 2026 market calendar states that 24 December 2026 was a half session (up to 14:00) and that 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME daily bulletin file available on 26 December 2026 ended at the 23 December 2026 session, so the official price date used is 23 December 2026; no official BME closing price for 24 December 2026 was available, and a secondary quote of EUR 2.68 for 24 December 2026 is not used. BME's row has no market-capitalisation column: market cap 126,549,251 ordinary shares x EUR 2.655 per ordinary share = EUR 335,988,261.41 = EUR 335.99 million. The share count is the total issued count from the company's H1 2026 statement and BME's shares-outstanding column; treasury shares are included in that count, and no separate ex-treasury market cap is used.)",
+      "marketCap": "Market cap: 335.99 EUR m at 2026-12-23 (BME official Madrid daily bulletin for 23 December 2026 is the official exchange bulletin; its continuous-market equities section lists TUBACEX (ticker TUB) with previous price EUR 2.5800 (22-12-26), session high EUR 2.6650, session low EUR 2.5650, closing price EUR 2.6550, volume-weighted average price EUR 2.6183, 523,196 shares traded and turnover EUR 1,369,879.66. BME's 2026 market calendar states that 24 December 2026 was a half session (up to 14:00) and that 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The official BME Madrid daily bulletin for 23 December 2026 was the latest bulletin read on 26 December 2026; no official BME closing price for 24 December 2026 was available, and a secondary quote of EUR 2.68 for 24 December 2026 is not used. The bulletin row has no market-capitalisation column: market cap 126,549,251 ordinary shares from the company's H1 2026 statement x EUR 2.6550 per ordinary share = EUR 335,988,261.41 = EUR 335.99 million. Treasury shares are included in the issued count; no separate ex-treasury market cap is used.)",
       "freeFloat": "Free float: 70.1% (Tubacex Annual report 2025 shareholder structure chart (PDF p.79), as of 31 December 2025: Grupo Aristrain 11.0%, Torre Rioja-Madrid 6.6%, Itzarri 3.2%, Victor Urrutia Vallejo 3.1%, Muza 3.1%, Treasury shares 2.9%, Free float / Others 70.1%. Check: 11.0 + 6.6 + 3.2 + 3.1 + 3.1 + 2.9 + 70.1 = 100.0%. Non-public block is 29.9% (significant holders 27.0% plus treasury 2.9%). CNMV publishes no free-float percentage; the 70.1% figure is the company's own disclosure. The 2025 report's IAGC states treasury was 3.03% at 31 December 2025, while the chart shows 2.9%. Applying 70.1% to the unchanged 126,549,251 shares gives 88,711,025 free-float shares (70.10%) and 37,838,226 non-public shares (29.90%).)",
       "physicalAssets": "Physical assets: TTI Llodio tube mill: asset registered, no free image check yet; TTI Amurrio tube mill: asset registered, no free image check yet; SBER Ternitz tube mill: asset registered, no free image check yet",
       "derivedLabels": []
