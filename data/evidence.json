@@ -4816,6 +4816,267 @@
           "snippet": "We operate seven cullet processing plants of our own."
         }
       ]
+    },
+    {
+      "id": "E95",
+      "company_id": "tubacex",
+      "event_type": "Listing status, price, share count and ownership: TUB listed on BME at EUR 2.655 on 23 December 2026; 126,549,251 single-class shares; Aristrain 11.000%; free float 70.1%",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-12-23",
+      "date_as_of": "BME daily bulletin row for 2026-12-23; BME calendar; CNMV H1 2026 statement note 10 (PDF p.17-18) and Tubacex Annual report 2025 (PDF p.79); checked through 2026-12-26",
+      "filing_date": "2026-12-23",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-06-30",
+      "title_original": "Tubacex, S.A. - BME Boletín Diario for 23 December 2026, CNMV H1 2026 interim financial statements and Annual report 2025 (shareholding)",
+      "summary_en": "Listing check first: Tubacex, S.A. (BME: TUB; ISIN ES0132945017) is listed on the Spanish continuous market. BME's official Boletín Diario row for 23 December 2026 lists 126,549,251 shares outstanding and a closing price of EUR 2.655 per ordinary share, with 418 trades and 523,196 shares traded. BME's calendar shows 24 December 2026 was a half session and 25 December 2026 had no trading session; 26 December 2026 is a Saturday. The BME daily bulletin file available on 26 December 2026 ends with the 23 December 2026 session, so 23 December 2026 is the price date; no official BME 24 December 2026 closing price was available. No suspension, delisting notice or active takeover offer was found in the CNMV filings, BME notices and company investor page checked; the company page states that no public takeover offers exist. Share capital at 30 June 2026 and 31 December 2025 was 126,549,251 ordinary shares of EUR 0.45 nominal each in one class, all listed; treasury shares were 4,282,385 (3.38%) at 30 June 2026. Largest notified holder José María Aristrain de la Cruz holds 11.000% (about 13,920,418 shares); no other holder above 10% is disclosed. The company reports free float of 70.1% at 31 December 2025; non-public block 29.9% includes significant holders and treasury. Check: 88,711,025 free-float shares + 37,838,226 non-public shares = 126,549,251; 70.10% + 29.90% = 100.00%.",
+      "magnitude_text": "Listed on BME at EUR 2.655 per ordinary share on 23 December 2026; 126,549,251 shares in one class; market cap EUR 335.99m; largest holder Aristrain 11.000%; free float 70.1% = 88,711,025 shares, non-public 29.9% = 37,838,226 shares.",
+      "magnitude_pct": 11.0,
+      "magnitude_basis": "Largest holder Aristrain 11.000% of 126,549,251 shares; free float 70.1% and non-public 29.9% of 126,549,251 shares",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "BME daily bulletin row for 23 December 2026, BME market calendar, CNMV other relevant information register, CNMV significant-holdings register and Tubacex investor relations page read. Tubacex H1 2026 interim financial statements read: note 10.1 (PDF p.17) for 126,549,251 shares and note 10.2 (PDF p.18) for treasury shares and the 11% Aristrain stake. Tubacex Annual report 2025 read: shareholder structure chart (PDF p.79) for the 70.1% free float. BME daily bulletin file on 26 December 2026 ended at 23 December 2026; no official 24 December closing price was present.",
+      "thesis_effect": "confirms",
+      "source_url": "https://bolsasymercados.es/dam/descargas/exchange/renta-variable/bdiario.xlsx",
+      "source_type": "BME official daily bulletin (XLSX) with CNMV H1 2026 statement and Tubacex Annual report 2025 (PDFs)",
+      "extra_sources": [
+        {
+          "label": "BME market calendar",
+          "url": "https://www.bolsasymercados.es/es/bme-exchange/negociar/calendario-del-mercado.html",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "CNMV other relevant information register for Tubacex",
+          "url": "https://www.cnmv.es/portal/otra-informacion-relevante/resultado-oir?nif=A-01003946",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "Tubacex shareholder and investor page",
+          "url": "https://www.tubacex.com/es/accionistas-e-inversores",
+          "date": "2026-12-26"
+        },
+        {
+          "label": "Tubacex H1 2026 interim financial statements (CNMV PDF)",
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yP7Zp6FO6DILpqIhm9ArkkNdPenJjkspfkulVQHmHen1xVx9TYwe6nqlQTLZolJy",
+          "date": "2026-07-24"
+        },
+        {
+          "label": "Tubacex Annual report 2025 (PDF)",
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "date": "2026-05-01"
+        }
+      ],
+      "structured_fields": {
+        "closing_price_eur": 2.655,
+        "price_date": "2026-12-23",
+        "shares_outstanding": 126549251,
+        "trades": 418,
+        "shares_traded": 523196,
+        "half_session_date": "2026-12-24",
+        "no_session_date": "2026-12-25",
+        "saturday_date": "2026-12-26",
+        "prior_period_end_date": "2025-12-31",
+        "nominal_eur": 0.45,
+        "treasury_shares": 4282385,
+        "treasury_pct": 3.38,
+        "largest_holder_pct": 11.0,
+        "largest_holder_shares": 13920418,
+        "other_holder_cap_pct": 10.0,
+        "free_float_pct": 70.1,
+        "non_public_pct": 29.9,
+        "free_float_shares": 88711025,
+        "non_public_shares": 37838226,
+        "free_float_computed_pct": 70.1,
+        "non_public_computed_pct": 29.9,
+        "ownership_sum_pct": 100.0,
+        "market_cap_eur_m": 335.99
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yP7Zp6FO6DILpqIhm9ArkkNdPenJjkspfkulVQHmHen1xVx9TYwe6nqlQTLZolJy",
+          "page": 17,
+          "pdf_page": 17,
+          "snippet": "El capital social al 30 de junio de 2026 y 31 de diciembre de 2025 está representado por 126.549.251 acciones de 0,45 euros de valor nominal cada una"
+        },
+        {
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yP7Zp6FO6DILpqIhm9ArkkNdPenJjkspfkulVQHmHen1xVx9TYwe6nqlQTLZolJy",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "Don Jose María Aristrain de la Cruz posee una participación del 11%"
+        },
+        {
+          "url": "https://www.cnmv.es/webservices/verdocumento/ver?e=yP7Zp6FO6DILpqIhm9ArkkNdPenJjkspfkulVQHmHen1xVx9TYwe6nqlQTLZolJy",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "Acciones propias a 30 de junio de 2026 4.282.385"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 79,
+          "pdf_page": 79,
+          "snippet": "70.1% Free float / Others"
+        }
+      ]
+    },
+    {
+      "id": "E96",
+      "company_id": "tubacex",
+      "event_type": "9M 2026 results and order backlog: sales EUR 475.6m, EBITDA EUR 54.0m, net loss EUR 5.5m, order book EUR 1,162.4m (E&P oil and gas 82.1%)",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-10-30",
+      "date_as_of": "9M 2026 results published 2026-10-30 for nine months ended 2026-09-30",
+      "filing_date": "2026-10-30",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "Tubacex, S.A. - 9M 2026 results presentation (30 October 2026)",
+      "summary_en": "Tubacex's 9M 2026 results presentation reports sales of EUR 475.6 million versus EUR 525.9 million in 9M 2025 (down 9.6%), EBITDA of EUR 54.0 million versus EUR 84.6 million (margin 11.4% versus 16.1%), EBIT of EUR 17.9 million versus EUR 50.4 million, and a net loss attributable to owners of EUR 5.5 million versus profit of EUR 16.7 million. The order backlog at 30 September 2026 was EUR 1,162.4 million; E&P oil and gas was EUR 954.7 million (82.1%). CAPEX to September 2026 was EUR 35 million, net financial debt EUR 405.0 million (DFN/EBITDA 5.4x), working capital EUR 384.1 million and liquidity EUR 162.9 million.",
+      "magnitude_text": "9M 2026 (nine months ended 30 September 2026): sales EUR 475.6m vs EUR 525.9m (-9.6%); EBITDA EUR 54.0m vs EUR 84.6m, margin 11.4% vs 16.1%; EBIT EUR 17.9m vs EUR 50.4m; net loss attributable EUR 5.5m vs profit EUR 16.7m; order backlog EUR 1,162.4m, E&P oil and gas EUR 954.7m = 82.1%; capex EUR 35m; net financial debt EUR 405.0m, 5.4x; working capital EUR 384.1m; liquidity EUR 162.9m.",
+      "magnitude_pct": -9.6,
+      "magnitude_basis": "Sales EUR 475.6m vs EUR 525.9m = -9.6%; EBITDA EUR 54.0m vs EUR 84.6m = -36.2%; net profit EUR -5.5m vs EUR 16.7m",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Tubacex 9M 2026 results presentation read: executive summary (PDF p.2) for sales and EBITDA; key figures (PDF p.3) for 9M 2025 comparatives and net result; CAPEX (PDF p.5); order book (PDF p.7). Amounts are EUR unless stated. Tubacex files statutory interim financial statements half-yearly with CNMV; Q3 2026 is a press release and presentation.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.tubacex.com/wp-content/uploads/2026/10/ENG_TUBACEX_9M-2026_Results-Presentation-30.10.26.pdf",
+      "source_type": "Tubacex 9M 2026 results presentation (PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "sales_9m_eur_m": 475.6,
+        "prior_sales_9m_eur_m": 525.9,
+        "sales_change_pct": -9.6,
+        "ebitda_9m_eur_m": 54.0,
+        "prior_ebitda_9m_eur_m": 84.6,
+        "ebitda_margin_pct": 11.4,
+        "prior_ebitda_margin_pct": 16.1,
+        "ebit_9m_eur_m": 17.9,
+        "prior_ebit_9m_eur_m": 50.4,
+        "net_profit_9m_eur_m": -5.5,
+        "prior_net_profit_9m_eur_m": 16.7,
+        "order_backlog_eur_m": 1162.4,
+        "ep_oil_gas_backlog_eur_m": 954.7,
+        "ep_oil_gas_pct": 82.1,
+        "capex_9m_eur_m": 35.0,
+        "net_financial_debt_eur_m": 405.0,
+        "dfn_ebitda_x": 5.4,
+        "working_capital_eur_m": 384.1,
+        "liquidity_eur_m": 162.9,
+        "prior_period_end_date": "2025-09-30",
+        "sales_decline_pct": 9.6
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/10/ENG_TUBACEX_9M-2026_Results-Presentation-30.10.26.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "In the first nine months of 2026, Tubacex recorded sales of €475.6M and EBITDA of €54.0M, with an 11.4% margin"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/10/ENG_TUBACEX_9M-2026_Results-Presentation-30.10.26.pdf",
+          "page": 3,
+          "pdf_page": 3,
+          "snippet": "Net Income n.m.(5.5) neg. 525.9 84.6 16.1% 16.7 3.2%"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/10/ENG_TUBACEX_9M-2026_Results-Presentation-30.10.26.pdf",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "CAPEX to September amounted to €35M"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/10/ENG_TUBACEX_9M-2026_Results-Presentation-30.10.26.pdf",
+          "page": 7,
+          "pdf_page": 7,
+          "snippet": "TOTAL ORDER BOOK €1,162.4M E&P Oil & Gas €954.7M 82.1% PowerGen €67.3M 5.8%"
+        }
+      ]
+    },
+    {
+      "id": "E97",
+      "company_id": "tubacex",
+      "event_type": "FY2025 results and plants: sales EUR 719.3m, adjusted EBITDA EUR 105.8m, adjusted net profit EUR 15.9m, backlog EUR 1,233m; 25 plants and 14 service centres",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-02-27",
+      "date_as_of": "FY2025 results note dated 2026-02-27 for year ended 2025-12-31; Annual report 2025 group profile",
+      "filing_date": "2026-02-27",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "Tubacex, S.A. - Nota de Prensa Resultados financieros 2025 and Annual report 2025",
+      "summary_en": "Tubacex's FY2025 results note reports sales of EUR 719.3 million, down 6.3% from 2024, adjusted EBITDA of EUR 105.8 million and adjusted net profit attributable to owners of EUR 15.9 million (down 30.5%). The order backlog was EUR 1,233 million and CAPEX was EUR 72.6 million. The 2025 annual report group profile reports 25 production plants, 14 service centres and 2,786 employees at 31 December 2025; the manufacturing plant directory names TTI Llodio and TTI Amurrio in Spain and Schoeller Bleckmann (SBER) in Ternitz, Austria.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025): sales EUR 719.3m, -6.3% vs 2024; adjusted EBITDA EUR 105.8m; adjusted net profit attributable EUR 15.9m, -30.5%; order backlog EUR 1,233m; capex EUR 72.6m; 25 plants, 14 service centres, 2,786 employees.",
+      "magnitude_pct": -6.3,
+      "magnitude_basis": "Sales EUR 719.3m vs 2024, down 6.3% as reported; adjusted net profit EUR 15.9m vs 2024, down 30.5% as reported",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Tubacex Spanish FY2025 results note read (PDF p.1) for sales, adjusted EBITDA and order backlog; PDF p.2 for adjusted net profit and EBIT; PDF p.3 for CAPEX. Tubacex Annual report 2025 read: group profile (PDF p.14) for 25 plants, 14 service centres and 2,786 employees. The FY2025 note is in Spanish; figures are translated here with the original labels.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf",
+      "source_type": "Tubacex FY2025 results note (PDF, Spanish) with Annual report 2025 (PDF)",
+      "extra_sources": [
+        {
+          "label": "Tubacex Annual report 2025 (PDF)",
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "date": "2026-05-01"
+        }
+      ],
+      "structured_fields": {
+        "sales_fy_eur_m": 719.3,
+        "sales_change_pct": -6.3,
+        "adjusted_ebitda_fy_eur_m": 105.8,
+        "adjusted_net_profit_fy_eur_m": 15.9,
+        "adjusted_net_profit_change_pct": -30.5,
+        "order_backlog_eur_m": 1233.0,
+        "capex_fy_eur_m": 72.6,
+        "plants": 25,
+        "service_centres": 14,
+        "employees_fy": 2786,
+        "fy_year": 2025,
+        "prior_fiscal_year_end_date": "2024-12-31",
+        "sales_decline_pct": 6.3,
+        "adjusted_profit_decline_pct": 30.5
+      },
+      "pdf_citations": [
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "Tubacex cierra 2025 con ventas de 719,3 millones de euros y EBITDA ajustado de 105,8 millones"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf",
+          "page": 1,
+          "pdf_page": 1,
+          "snippet": "La cartera de pedidos se sitúa en 1.233 millones de euros"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf",
+          "page": 2,
+          "pdf_page": 2,
+          "snippet": "beneficio neto ajustado atribuible alcanzó 15,9 millones de euros"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/02/270226-NdP-Resultados-FY-25.pdf",
+          "page": 3,
+          "pdf_page": 3,
+          "snippet": "el CAPEX ascendió a 72,6 millones de euros"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "Revenues 719.3 million € 25 Plants 14 Service centres 2,786 Employees"
+        }
+      ]
     }
   ]
 }

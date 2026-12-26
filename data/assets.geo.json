@@ -1811,6 +1811,78 @@
       "source_note": "Vetropack official location page for Kremsmünster lists the Vetropack Austria glassworks in Kremsmünster, Austria, with three furnaces and seven production lines; the October 2026 investor presentation groups the Austrian sites at Kremsmünster and Pöchlarn as four furnaces. No coordinates are published on the page; the plant is recorded without coordinates and not geocoded.",
       "geocode_query": null,
       "pdf_citations": []
+    },
+    {
+      "id": "tubacex-tti-llodio-plant",
+      "company_id": "tubacex",
+      "name": "TTI Llodio tube mill",
+      "location": "Llodio, Álava, Spain",
+      "asset_type": "Stainless-steel tube mill",
+      "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI LLODIO as a production plant in Llodio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 81,
+          "pdf_page": 81,
+          "snippet": "PORT 2025 MANUFACTURING PLANTS COMPANY DIRECTORY TTI LLODIO"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "25 Plants 14 Service centres 2,786 Employees"
+        }
+      ]
+    },
+    {
+      "id": "tubacex-tti-amurrio-plant",
+      "company_id": "tubacex",
+      "name": "TTI Amurrio tube mill",
+      "location": "Amurrio, Álava, Spain",
+      "asset_type": "Stainless-steel tube mill",
+      "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists TTI AMURRIO as a production plant in Amurrio, Álava, Spain; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 81,
+          "pdf_page": 81,
+          "snippet": "TTI AMURRIO Polígono Industrial Saratxo"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "25 Plants 14 Service centres 2,786 Employees"
+        }
+      ]
+    },
+    {
+      "id": "tubacex-sber-ternitz-plant",
+      "company_id": "tubacex",
+      "name": "SBER Ternitz tube mill",
+      "location": "Ternitz, Austria",
+      "asset_type": "Stainless-steel tube mill",
+      "source": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+      "source_note": "Tubacex Annual report 2025 manufacturing plants company directory (PDF p.81) lists SCHOELLER BLECKMAN (SBER) as a production plant in Ternitz, Austria, with a separate SBER PU plant at the same site; the group profile (PDF p.14) lists 25 plants. No coordinates are published in the report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 81,
+          "pdf_page": 81,
+          "snippet": "SCHOELLER BLECKMAN (SBER) PU"
+        },
+        {
+          "url": "https://www.tubacex.com/wp-content/uploads/2026/05/TUBACEX-Inf_Anual-25_ENG.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "25 Plants 14 Service centres 2,786 Employees"
+        }
+      ]
     }
   ]
 }

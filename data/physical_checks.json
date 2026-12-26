@@ -772,6 +772,18 @@
     "vetropack-kremsmuenster-glassworks": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "tubacex-tti-llodio-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "tubacex-tti-amurrio-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
+    },
+    "tubacex-sber-ternitz-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: no verified address or coordinates."
     }
   }
 }
