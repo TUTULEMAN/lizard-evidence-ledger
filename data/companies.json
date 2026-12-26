@@ -1851,6 +1851,89 @@
       ],
       "not_verified": "All 15 production-plant assets are recorded at the site or municipality named in the 2025 annual report; no filing read gives coordinates, so all are recorded without coordinates and not geocoded. NedZink (50%), HC Isitma (50%) and Halcor NTT (50%) are joint ventures, and three Halcor production units share the Oinofyta site; the annual report counts these 15 production plants in four countries. Individual plant street addresses, land areas and current 2026 capacities are not verified. The exact number of own shares after 18 December 2026 and Viohalco's stake after that date are not verified. No independent published free-float percentage was found; the 26.46% free float is derived from total shares, Viohalco's 24 July 2026 notification and the 21 December 2026 own-share announcement. Ticker ELXA in the brief is written ΕΛΧΑ in Greek and ELHA in English on Euronext Athens; ELHA is used here. FY2025 revenue by plant and any post-June 2026 share-count changes other than the July capital increase are not verified.",
       "pdf_citations": []
+    },
+    {
+      "id": "najran-cement",
+      "name": "Najran Cement Company",
+      "local_name": "شركة أسمنت نجران",
+      "ticker": "3002",
+      "exchange": "Tadawul",
+      "country": "Saudi Arabia",
+      "region": "Middle East",
+      "sector": "Cement",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "766.70",
+        "unit": "SAR m",
+        "as_of": "2026-12-24",
+        "source": "https://www.saudiexchange.sa/Resources/Reports-v2/DetailedDaily_en.html",
+        "note": "Saudi Exchange Detailed Daily report for 24 December 2026, row '3002 NAJRAN CEMENT 4.45 4.53 4.45 4.51 0.22 % 66,337 298,526.11 265 766,700,000.00': closing price SAR 4.51 per ordinary share and official market value SAR 766,700,000.00. 24 December 2026 is the last session before 26 December 2026 (2 days before); the next session is 27 December 2026. Market cap 170,000,000 ordinary shares x SAR 4.51 = SAR 766.70 million, matched by the exchange's SAR 766,700,000.00 rounded to SAR 0.01 million; ordinary shares of SAR 10 each per the 9M 2026 share capital note. The scripted fetch received an HTTP 403 page; the report was saved and read in a browser session.",
+        "value_check": {
+          "price_local": 4.51,
+          "price_as_of": "2026-12-24",
+          "share_count": 170000000,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 170000000,
+        "unit": "shares",
+        "as_of": "2026-09-30",
+        "source": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+        "note": "Interim condensed consolidated financial information for the period ended 30 September 2026, share capital note 10.1 (PDF p.14): authorized share capital comprised 170 million ordinary shares of SAR 10 each, all issued and fully paid. Note 10.2 (PDF p.14) reports 5,240,000 treasury shares bought for SAR 43.8 million and held as treasury shares. The Saudi Exchange share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury shares (3.08%) and free float of 164,760,000 shares (96.92%); the detailed daily report lists 170,000,000 shares and market value SAR 766,700,000.00, which uses total shares including treasury shares."
+      },
+      "controlling_holder": {
+        "name": "No single controlling holder; largest disclosed holder خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak) 9.18%",
+        "stake_pct": "None (no controlling holder; largest disclosed holder 9.18%)",
+        "as_of": "2026-12-09",
+        "source": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html",
+        "note": "Saudi Exchange major shareholders page (last update 9 December 2026, شركة أسمنت نجران / Najran Cement Company) lists one holder above the 5% threshold: خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak) with 9.18%. No controlling shareholder is reported on the page. The largest holder's 9.18% sits inside the free float; no controlling holder is disclosed in the free filings read. Scripted fetch received HTTP 403; the page was saved and read in a browser session."
+      },
+      "free_float": {
+        "value": "96.92%",
+        "as_of": "2026-09-30",
+        "source": "https://www.saudiexchange.sa/Resources/Reports-v2/ShareBuyback_en.html",
+        "note": "(derived) Total ordinary shares 170,000,000 minus treasury shares 5,240,000 = free float 164,760,000 shares = 96.92%; non-public block is the 5,240,000 treasury shares (3.08%, stated on the Saudi Exchange share buy-back page last updated 30 September 2026 and settled 4 October 2026). Check: 164,760,000 + 5,240,000 = 170,000,000; 96.92% + 3.08% = 100.00%. No controlling holder is reported, so treasury shares are the only non-public block. The 9M 2026 statement reports 5.24 million treasury shares bought for SAR 43.8 million and held at 30 September 2026. Scripted fetch of the buy-back page received HTTP 403; the page was saved and read in a browser session."
+      },
+      "ownership_check": {
+        "free_float_shares": 164760000,
+        "non_public_shares": 5240000,
+        "total_shares": 170000000,
+        "non_public_pct": 3.08,
+        "no_controlling_holder": true,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on Tadawul (3002); no suspension, delisting notice or active takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html",
+        "note": "Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 and shows symbol 3002 NAJRAN CEMENT trading at SAR 4.51 per ordinary share with volume 66,337 shares. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%, خالد محمد عبدالله البراك (Khalid Mohammed Abdullah Al-Barak), at 9.18%, with no controlling shareholder. The issuer announcements page read on 26 December 2026 shows the latest announcement dated 24 November 2026: the board approved signing a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete; this is an acquisition target for Najran, not an offer for Najran shares. No suspension, delisting notice or active offer for Najran was found on the exchange pages checked."
+      },
+      "thesis": "Najran Cement is a Saudi cement producer with an integrated plant near Najran and a grinding unit at Aakfah; 9M 2026 sales fell 6.6% to SAR 357.5 million and swung to a net loss of SAR 2.4 million on a Q3 loss of SAR 14.4 million, while the balance sheet at 30 September 2026 remains equity-funded (total equity SAR 2,032.6 million) and the only non-public block is 5,240,000 treasury ordinary shares (3.08%), leaving free float at 96.92%.",
+      "kill_criteria": [
+        "Cement demand or prices in southern Saudi Arabia weaken further and 9M 2026 losses continue into FY2026, with Q4 2026 and FY2026 results confirming negative net profit.",
+        "The 24 November 2026 non-binding MoU to acquire Meyar Alassasat Ready-Mix Concrete becomes a large debt-funded or dilutive transaction, or related-party terms consume the SAR 2.03 billion equity base at 30 September 2026.",
+        "Zakat, finance costs or working-capital needs reduce cash of SAR 12.6 million at 30 September 2026 or force borrowing that undermines the balance sheet, or the treasury-share holding changes the free float materially."
+      ],
+      "assets": [
+        "najran-cement-sultana-plant",
+        "najran-cement-akfah-grinding-unit"
+      ],
+      "not_verified": "No controlling shareholder is reported on the Saudi Exchange major shareholders page; the largest holder is 9.18%. No coordinates or street addresses are published for the Sulttana integrated plant or the Akfah grinding unit, so both assets are recorded without coordinates and not geocoded. FY2025 revenue by plant, current plant-level utilisation and the status of the 24 November 2026 non-binding acquisition MoU after 26 December 2026 are not verified. The scripted fetch of Saudi Exchange pages received HTTP 403; those pages were read from saved browser copies. Plant-level or segment profit for 9M 2026 is not disclosed in the interim statement read.",
+      "pdf_citations": [
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "The authorized share capital of the Company comprised 170 million ordinary shares"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf",
+          "page": 14,
+          "pdf_page": 14,
+          "snippet": "The Company purchased 5.24 million shares worth"
+        }
+      ]
     }
   ]
 }

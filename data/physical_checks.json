@@ -740,6 +740,14 @@
     "elvalhalcor-nedzink-budel-dorplein": {
       "status": "not_geocoded",
       "note": "Asset registered, no free image check yet: the filing gives the site and municipality but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "najran-cement-sultana-plant": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives Al Mandafin Centre and Yadamah Governorate but no coordinates; recorded without coordinates and not geocoded."
+    },
+    "najran-cement-akfah-grinding-unit": {
+      "status": "not_geocoded",
+      "note": "Asset registered, no free image check yet: the filing gives Aakfah Centre but no coordinates; recorded without coordinates and not geocoded."
     }
   }
 }

@@ -1665,6 +1665,60 @@
           "snippet": "Production capacity 36,000 tons/year"
         }
       ]
+    },
+    {
+      "id": "najran-cement-sultana-plant",
+      "company_id": "najran-cement",
+      "name": "Sulttana integrated cement plant",
+      "location": "Al Mandafin Centre, Yadamah Governorate, Saudi Arabia (approximately 240 km northeast of Najran City)",
+      "asset_type": "Integrated cement plant",
+      "source": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+      "source_note": "Najran Cement 2025 Sustainability Report (PDF p.8) describes an integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City in Al Mandafin Centre, Yadamah Governorate, with three production lines, annual clinker capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the plants are on land leased in Sulttana from the Ministry of Industry and Mineral Resources. The report gives no coordinates or street address; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City"
+        },
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "annual clinker production capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "The plants are situated on land leased in Sulttana from Ministry of industry and Mineral Resources"
+        }
+      ]
+    },
+    {
+      "id": "najran-cement-akfah-grinding-unit",
+      "company_id": "najran-cement",
+      "name": "Akfah cement grinding unit",
+      "location": "Aakfah Centre, Najran region, Saudi Arabia (approximately 70 km northwest of Najran)",
+      "asset_type": "Cement grinding unit",
+      "source": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+      "source_note": "Najran Cement 2025 Sustainability Report (PDF p.8) describes a dedicated cement grinding unit situated in Aakfah Centre, approximately 70 kilometers northwest of Najran on the route to the Asir region. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the land is leased in Akfah from Najran Municipal. The report gives no coordinates or street address; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://najrancement.com/wp-content/uploads/2026/10/Najran-Cement-Sustainability-Report.pdf",
+          "page": 8,
+          "pdf_page": 8,
+          "snippet": "dedicated cement grinding unit situated in Aakfah Centre, approximately 70 kilometers northwest of Najran"
+        },
+        {
+          "url": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf",
+          "page": 31,
+          "pdf_page": 31,
+          "snippet": "land leased in Akfah from Najran Municipal"
+        }
+      ]
     }
   ]
 }

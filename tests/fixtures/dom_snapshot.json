@@ -216,6 +216,28 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -231,6 +253,30 @@
         "4,997,719"
       ],
       "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[83].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "0.01"
+      ],
+      "text": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01"
     },
     {
       "view": "changed",
@@ -1090,6 +1136,28 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -1105,6 +1173,30 @@
         "4,997,719"
       ],
       "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[83].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "0.01"
+      ],
+      "text": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01"
     },
     {
       "view": "dec-Hold",
@@ -2060,6 +2152,31 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[84].event_type",
+      "tokens": [
+        "2025",
+        "2025",
+        "516.1",
+        "36.7",
+        "0.22",
+        "5.1",
+        "6.3",
+        "27.5"
+      ],
+      "text": "FY2025 results and 2025 ESG report: revenue SAR 516.1m, net profit SAR 36.7m, EPS SAR 0.22, three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; Sulttana and Akfah leased sites"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[11].ticker",
       "tokens": [],
       "text": "PONSSE"
@@ -2213,6 +2330,15 @@
       "field": "companies[32].ticker",
       "tokens": [],
       "text": "COG"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
     },
     {
       "view": "dec-Hold",
@@ -3878,6 +4004,163 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[82].date",
+      "tokens": [
+        "2026-12-09"
+      ],
+      "text": "2026-12-09NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].exchange",
+      "tokens": [],
+      "text": "Tadawul"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].title_original",
+      "tokens": [],
+      "text": "شركة أسمنت نجران (Najran Cement Company) - Tadawul major shareholders page, share buy-back page, Detailed Daily report and issuer announcement page"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].summary_en",
+      "tokens": [
+        "3002",
+        "24",
+        "2026",
+        "26",
+        "2026",
+        "27",
+        "2026",
+        "4.51",
+        "66,337",
+        "24",
+        "2026",
+        "9",
+        "2026",
+        "5%",
+        "9.18%",
+        "30",
+        "2026,",
+        "4",
+        "2026",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%",
+        "170,000,000"
+      ],
+      "text": "Listing check first: Najran Cement Company (Tadawul: 3002) is listed and trading. The Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 (next session 27 December 2026) and shows NAJRAN CEMENT closing at SAR 4.51 per ordinary share with 66,337 shares traded. The issuer announcement page shows a board decision on 24 November 2026 to sign a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete, a target acquisition rather than an offer for Najran. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%: Khalid Mohammed Abdullah Al-Barak (خالد محمد عبدالله البراك) with 9.18%; no controlling shareholder is reported. The share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury ordinary shares (3.08%), leaving free float of 164,760,000 ordinary shares (96.92%) out of 170,000,000 ordinary shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].magnitude_text",
+      "tokens": [
+        "4.51",
+        "24",
+        "2026",
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listed and trading; close SAR 4.51 per ordinary share on 24 December 2026; largest holder 9.18%; treasury shares 5,240,000 (3.08%); free float 164,760,000 ordinary shares (96.92%)."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].confidence_note",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026",
+        "24",
+        "2026",
+        "24",
+        "2026",
+        "24",
+        "2026"
+      ],
+      "text": "Saudi Exchange major shareholders page last updated 9 December 2026 read; share buy-back page last updated 30 September 2026 read; Detailed Daily report for 24 December 2026 read; issuer announcement page read for the 24 November 2026 board decision. No suspension, delisting notice or offer for Najran was found on the exchange pages checked. The 24 November 2026 announcement is a target acquisition MoU by Najran, not an offer for Najran shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].source_type",
+      "tokens": [],
+      "text": "Saudi Exchange major shareholders page (HTML) with share buy-back page, Detailed Daily report and issuer announcement"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Saudi Exchange Detailed Daily report for 24 December 2026 (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Saudi Exchange share buy-back page, last update 30 September 2026 (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[2].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[82].source_url",
+      "tokens": [
+        "2"
+      ],
+      "text": "https://www.saudiexchange.sa/Resources/Reports-v2/MajorStakeHoldersPage_en.html"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[67].date",
       "tokens": [
         "2026-12-01"
@@ -4917,6 +5200,178 @@
         "00"
       ],
       "text": "https://ssl4.eir-parts.net/doc/4041/tdnet/2912904/00.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].date",
+      "tokens": [
+        "2026-11-11"
+      ],
+      "text": "2026-11-11NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].exchange",
+      "tokens": [],
+      "text": "Tadawul"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "0.01"
+      ],
+      "text": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].title_original",
+      "tokens": [
+        "30",
+        "2026",
+        "30",
+        "2026"
+      ],
+      "text": "شركة أسمنت نجران - القوائم المالية المرحلية المختصرة المجمعة للفترة المنتهية في 30 سبتمبر 2026 (Najran Cement Company - Interim condensed consolidated financial information for the period ended 30 September 2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "357,500",
+        "357.5",
+        "382,609",
+        "9",
+        "2025,",
+        "49,636",
+        "15,251",
+        "2,402",
+        "2.4",
+        "24,781",
+        "9",
+        "2025",
+        "14,361",
+        "14.4",
+        "3,069",
+        "3.1",
+        "3",
+        "2025",
+        "0.01",
+        "9",
+        "2026",
+        "0.15",
+        "9",
+        "2025",
+        "30",
+        "2026",
+        "2,515,435",
+        "2,032,576",
+        "12,642",
+        "170,000,000",
+        "10",
+        "5,240,000",
+        "43.8",
+        "30",
+        "2026",
+        "164,760"
+      ],
+      "text": "Najran Cement's unaudited interim condensed consolidated financial information for the nine months ended 30 September 2026 reports sales of SAR 357,500 thousand (SAR 357.5 million) versus SAR 382,609 thousand in 9M 2025, gross profit of SAR 49,636 thousand, operating profit of SAR 15,251 thousand and a net loss of SAR 2,402 thousand (SAR 2.4 million) versus net profit of SAR 24,781 thousand in 9M 2025. The third quarter alone shows a net loss of SAR 14,361 thousand (SAR 14.4 million) versus profit of SAR 3,069 thousand (SAR 3.1 million) in Q3 2025. Basic and diluted loss per ordinary share was SAR 0.01 for 9M 2026 versus earnings of SAR 0.15 per ordinary share in 9M 2025. At 30 September 2026 total assets were SAR 2,515,435 thousand and total equity SAR 2,032,576 thousand; cash and cash equivalents were SAR 12,642 thousand. The share capital note states capital of 170,000,000 ordinary shares of SAR 10 each and 5,240,000 treasury ordinary shares shown at a cost of SAR 43.8 million in the 30 September 2026 balance sheet, and the earnings per share note uses a weighted average of 164,760 thousand ordinary shares."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "3",
+        "2025",
+        "3.1",
+        "0.01",
+        "2,032.6",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026): sales SAR 357.5m, net loss SAR 2.4m, Q3 net loss SAR 14.4m (Q3 2025 profit SAR 3.1m), basic and diluted loss per ordinary share SAR 0.01; total equity SAR 2,032.6m at 30 September 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].confidence_note",
+      "tokens": [
+        "30",
+        "2026",
+        "4",
+        "5",
+        "10",
+        "14",
+        "14",
+        "17",
+        "000",
+        "10",
+        "2026",
+        "18",
+        "2026",
+        "11",
+        "2026",
+        "3",
+        "2026",
+        "9"
+      ],
+      "text": "Unaudited interim condensed consolidated financial information for the nine months ended 30 September 2026 read: statement of financial position (PDF p.4), profit or loss (PDF p.5), share capital and treasury shares note 10 (PDF p.14) and earnings per share note 14 (PDF p.17). Amounts are SAR'000 unless stated. The board authorized the information for issue on 10 November 2026 and the auditor's report is dated 18 November 2026; the PDF was filed on Tadawul on 11 November 2026. The Q3 2026 loss and 9M loss are stated in the filed PDF."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].source_type",
+      "tokens": [],
+      "text": "Unaudited interim condensed consolidated financial statements (English PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[83].source_url",
+      "tokens": [
+        "77",
+        "2",
+        "5",
+        "8",
+        "8",
+        "4",
+        "7",
+        "8",
+        "436602914",
+        "3"
+      ],
+      "text": "https://ir.feedgfm.com/filecontent//77F2F5B8-C8BD-4AC7-8FED-E436602914B3.pdf"
     },
     {
       "view": "ledger",
@@ -9603,6 +10058,172 @@
         "20260409001881"
       ],
       "text": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260409001881"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].date",
+      "tokens": [
+        "2026-04-06"
+      ],
+      "text": "2026-04-06"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[34].exchange",
+      "tokens": [],
+      "text": "Tadawul"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].event_type",
+      "tokens": [
+        "2025",
+        "2025",
+        "516.1",
+        "36.7",
+        "0.22",
+        "5.1",
+        "6.3",
+        "27.5"
+      ],
+      "text": "FY2025 results and 2025 ESG report: revenue SAR 516.1m, net profit SAR 36.7m, EPS SAR 0.22, three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; Sulttana and Akfah leased sites"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].title_original",
+      "tokens": [
+        "31",
+        "2025",
+        "31",
+        "2025",
+        "2025"
+      ],
+      "text": "شركة أسمنت نجران - القوائم المالية السنوية المجمعة للسنة المنتهية في 31 ديسمبر 2025 (Najran Cement Company - Consolidated financial statements for the year ended 31 December 2025) and 2025 Sustainability Report"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].summary_en",
+      "tokens": [
+        "31",
+        "2025",
+        "516,125",
+        "516.1",
+        "110,075",
+        "63,889",
+        "21,095",
+        "36,746",
+        "36.7",
+        "0.22",
+        "31",
+        "2025",
+        "2,435,207",
+        "2,034,978",
+        "170,000,000",
+        "10",
+        "2025",
+        "5.1",
+        "6.3",
+        "27.5",
+        "240",
+        "70"
+      ],
+      "text": "Najran Cement's consolidated financial statements for the year ended 31 December 2025 report revenue of SAR 516,125 thousand (SAR 516.1 million), gross profit of SAR 110,075 thousand, operating profit of SAR 63,889 thousand, finance costs of SAR 21,095 thousand and net profit of SAR 36,746 thousand (SAR 36.7 million), with basic and diluted earnings per ordinary share of SAR 0.22. At 31 December 2025 total assets were SAR 2,435,207 thousand and total equity SAR 2,034,978 thousand, with capital of 170,000,000 ordinary shares of SAR 10 each. The 2025 ESG report says the company operates three production lines with annual clinker capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes, plus a 27.5 MW waste heat recovery plant, and places the integrated plant about 240 kilometers northeast of Najran City in Al Mandafin Centre, Yadamah Governorate and the grinding unit about 70 kilometers northwest at Aakfah Centre. The financial statements state the plants are on land leased in Sulttana and Akfah."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "516.1",
+        "36.7",
+        "0.22",
+        "5.1",
+        "6.3",
+        "27.5",
+        "2,435.2",
+        "2,035.0",
+        "31",
+        "2025"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): revenue SAR 516.1m, net profit SAR 36.7m, basic and diluted EPS SAR 0.22 per ordinary share; three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; total assets SAR 2,435.2m and total equity SAR 2,035.0m at 31 December 2025."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].confidence_note",
+      "tokens": [
+        "31",
+        "2025",
+        "8",
+        "9",
+        "10.2",
+        "31",
+        "18.1",
+        "34",
+        "2025",
+        "8",
+        "5",
+        "27.5",
+        "6",
+        "2026",
+        "29",
+        "2026",
+        "000"
+      ],
+      "text": "Consolidated financial statements for the year ended 31 December 2025 read: statement of financial position (PDF p.8), profit or loss (PDF p.9), property, plant and equipment note 10.2 (PDF p.31) and share capital note 18.1 (PDF p.34). The 2025 ESG report read at the overview page (PDF p.8) for capacity and plant sites and the CEO/energy page (PDF p.5) for the 27.5 MW waste heat recovery facility. The financial statements PDF creation date is 6 April 2026 and the ESG report PDF creation date is 29 September 2026. Amounts in the financial statements are SAR'000 unless stated."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Consolidated financial statements (English PDF) with 2025 Sustainability Report (English PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Najran Cement 2025 Sustainability Report (PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[84].source_url",
+      "tokens": [
+        "82672",
+        "6",
+        "5",
+        "9",
+        "4018",
+        "9",
+        "48",
+        "91",
+        "2",
+        "70093"
+      ],
+      "text": "https://ir.feedgfm.com/filecontent//B82672C6-5B9B-4018-9C48-91B2FBF70093.pdf"
     },
     {
       "view": "ledger",
@@ -20532,6 +21153,378 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].exchange",
+      "tokens": [],
+      "text": "Tadawul"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].thesis",
+      "tokens": [
+        "9",
+        "2026",
+        "6.6%",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "30",
+        "2026",
+        "2,032.6",
+        "5,240,000",
+        "3.08%",
+        "96.92%"
+      ],
+      "text": "Najran Cement is a Saudi cement producer with an integrated plant near Najran and a grinding unit at Aakfah; 9M 2026 sales fell 6.6% to SAR 357.5 million and swung to a net loss of SAR 2.4 million on a Q3 loss of SAR 14.4 million, while the balance sheet at 30 September 2026 remains equity-funded (total equity SAR 2,032.6 million) and the only non-public block is 5,240,000 treasury ordinary shares (3.08%), leaving free float at 96.92%."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].kill_criteria[0]",
+      "tokens": [
+        "9",
+        "2026",
+        "2026,",
+        "4",
+        "2026",
+        "2026"
+      ],
+      "text": "Cement demand or prices in southern Saudi Arabia weaken further and 9M 2026 losses continue into FY2026, with Q4 2026 and FY2026 results confirming negative net profit."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].kill_criteria[1]",
+      "tokens": [
+        "24",
+        "2026",
+        "2.03",
+        "30",
+        "2026"
+      ],
+      "text": "The 24 November 2026 non-binding MoU to acquire Meyar Alassasat Ready-Mix Concrete becomes a large debt-funded or dilutive transaction, or related-party terms consume the SAR 2.03 billion equity base at 30 September 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].kill_criteria[2]",
+      "tokens": [
+        "12.6",
+        "30",
+        "2026"
+      ],
+      "text": "Zakat, finance costs or working-capital needs reduce cash of SAR 12.6 million at 30 September 2026 or force borrowing that undermines the balance sheet, or the treasury-share holding changes the free float materially."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].date",
+      "tokens": [
+        "2026-12-09"
+      ],
+      "text": "2026-12-09"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].magnitude_text",
+      "tokens": [
+        "4.51",
+        "24",
+        "2026",
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listed and trading; close SAR 4.51 per ordinary share on 24 December 2026; largest holder 9.18%; treasury shares 5,240,000 (3.08%); free float 164,760,000 ordinary shares (96.92%)."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Saudi Exchange Detailed Daily report for 24 December 2026 (HTML)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Saudi Exchange share buy-back page, last update 30 September 2026 (HTML)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[2].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[83].date",
+      "tokens": [
+        "2026-11-11"
+      ],
+      "text": "2026-11-11"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[83].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "0.01"
+      ],
+      "text": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[83].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "3",
+        "2025",
+        "3.1",
+        "0.01",
+        "2,032.6",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026): sales SAR 357.5m, net loss SAR 2.4m, Q3 net loss SAR 14.4m (Q3 2025 profit SAR 3.1m), basic and diluted loss per ordinary share SAR 0.01; total equity SAR 2,032.6m at 30 September 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[84].date",
+      "tokens": [
+        "2026-04-06"
+      ],
+      "text": "2026-04-06"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[84].event_type",
+      "tokens": [
+        "2025",
+        "2025",
+        "516.1",
+        "36.7",
+        "0.22",
+        "5.1",
+        "6.3",
+        "27.5"
+      ],
+      "text": "FY2025 results and 2025 ESG report: revenue SAR 516.1m, net profit SAR 36.7m, EPS SAR 0.22, three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; Sulttana and Akfah leased sites"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[84].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025",
+        "516.1",
+        "36.7",
+        "0.22",
+        "5.1",
+        "6.3",
+        "27.5",
+        "2,435.2",
+        "2,035.0",
+        "31",
+        "2025"
+      ],
+      "text": "FY2025 (year ended 31 December 2025): revenue SAR 516.1m, net profit SAR 36.7m, basic and diluted EPS SAR 0.22 per ordinary share; three production lines, 5.1 Mt clinker and 6.3 Mt cement capacity, 27.5 MW waste heat recovery; total assets SAR 2,435.2m and total equity SAR 2,035.0m at 31 December 2025."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[84].extra_sources[0].label",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Najran Cement 2025 Sustainability Report (PDF)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].market_cap.value",
+      "tokens": [
+        "766.70"
+      ],
+      "text": "766.70"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].market_cap.unit",
+      "tokens": [],
+      "text": "SAR m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].market_cap.note",
+      "tokens": [
+        "24",
+        "2026,",
+        "3002",
+        "4.45",
+        "4.53",
+        "4.45",
+        "4.51",
+        "0.22",
+        "66,337",
+        "298,526.11",
+        "265",
+        "766,700,000.00",
+        "4.51",
+        "766,700,000.00",
+        "24",
+        "2026",
+        "26",
+        "2026",
+        "2",
+        "27",
+        "2026",
+        "170,000,000",
+        "4.51",
+        "766.70",
+        "766,700,000.00",
+        "0.01",
+        "10",
+        "9",
+        "2026",
+        "403"
+      ],
+      "text": "Saudi Exchange Detailed Daily report for 24 December 2026, row '3002 NAJRAN CEMENT 4.45 4.53 4.45 4.51 0.22 % 66,337 298,526.11 265 766,700,000.00': closing price SAR 4.51 per ordinary share and official market value SAR 766,700,000.00. 24 December 2026 is the last session before 26 December 2026 (2 days before); the next session is 27 December 2026. Market cap 170,000,000 ordinary shares x SAR 4.51 = SAR 766.70 million, matched by the exchange's SAR 766,700,000.00 rounded to SAR 0.01 million; ordinary shares of SAR 10 each per the 9M 2026 share capital note. The scripted fetch received an HTTP 403 page; the report was saved and read in a browser session."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].free_float.value",
+      "tokens": [
+        "96.92%"
+      ],
+      "text": "96.92%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[34].free_float.note",
+      "tokens": [
+        "170,000,000",
+        "5,240,000",
+        "164,760,000",
+        "96.92%",
+        "5,240,000",
+        "3.08%",
+        "30",
+        "2026",
+        "4",
+        "2026",
+        "164,760,000",
+        "5,240,000",
+        "170,000,000",
+        "96.92%",
+        "3.08%",
+        "100.00%",
+        "9",
+        "2026",
+        "5.24",
+        "43.8",
+        "30",
+        "2026",
+        "403"
+      ],
+      "text": "(derived) Total ordinary shares 170,000,000 minus treasury shares 5,240,000 = free float 164,760,000 shares = 96.92%; non-public block is the 5,240,000 treasury shares (3.08%, stated on the Saudi Exchange share buy-back page last updated 30 September 2026 and settled 4 October 2026). Check: 164,760,000 + 5,240,000 = 170,000,000; 96.92% + 3.08% = 100.00%. No controlling holder is reported, so treasury shares are the only non-public block. The 9M 2026 statement reports 5.24 million treasury shares bought for SAR 43.8 million and held at 30 September 2026. Scripted fetch of the buy-back page received HTTP 403; the page was saved and read in a browser session."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[89].name",
+      "tokens": [],
+      "text": "Sulttana integrated cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[90].name",
+      "tokens": [],
+      "text": "Akfah cement grinding unit"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -20752,6 +21745,28 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -20767,6 +21782,30 @@
         "4,997,719"
       ],
       "text": "SMV ownership notice: Inversiones Aspi S.A. stake 94.83% after buying 4,997,719 shares"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[83].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "357.5",
+        "2.4",
+        "3",
+        "14.4",
+        "0.01"
+      ],
+      "text": "9M 2026 results: sales SAR 357.5m, net loss SAR 2.4m, Q3 loss SAR 14.4m, basic and diluted loss per ordinary share SAR 0.01"
     },
     {
       "view": "monday",
@@ -22371,6 +23410,140 @@
     {
       "view": "exceptions",
       "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
+      "field": "companies[34].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].event_type",
+      "tokens": [
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listing check, major shareholders update, share buy-back and issuer announcement: listed and trading, largest holder 9.18%, no controlling shareholder, 5,240,000 treasury shares (3.08%), free float 164,760,000 shares (96.92%)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].summary_en",
+      "tokens": [
+        "3002",
+        "24",
+        "2026",
+        "26",
+        "2026",
+        "27",
+        "2026",
+        "4.51",
+        "66,337",
+        "24",
+        "2026",
+        "9",
+        "2026",
+        "5%",
+        "9.18%",
+        "30",
+        "2026,",
+        "4",
+        "2026",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%",
+        "170,000,000"
+      ],
+      "text": "Listing check first: Najran Cement Company (Tadawul: 3002) is listed and trading. The Saudi Exchange Detailed Daily report for 24 December 2026 is the last session before 26 December 2026 (next session 27 December 2026) and shows NAJRAN CEMENT closing at SAR 4.51 per ordinary share with 66,337 shares traded. The issuer announcement page shows a board decision on 24 November 2026 to sign a non-binding memorandum of understanding to acquire Meyar Alassasat Ready-Mix Concrete, a target acquisition rather than an offer for Najran. The Saudi Exchange major shareholders page (last update 9 December 2026) lists one holder above 5%: Khalid Mohammed Abdullah Al-Barak (خالد محمد عبدالله البراك) with 9.18%; no controlling shareholder is reported. The share buy-back page (last update 30 September 2026, settled 4 October 2026) reports 5,240,000 treasury ordinary shares (3.08%), leaving free float of 164,760,000 ordinary shares (96.92%) out of 170,000,000 ordinary shares."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].magnitude_text",
+      "tokens": [
+        "4.51",
+        "24",
+        "2026",
+        "9.18%",
+        "5,240,000",
+        "3.08%",
+        "164,760,000",
+        "96.92%"
+      ],
+      "text": "Listed and trading; close SAR 4.51 per ordinary share on 24 December 2026; largest holder 9.18%; treasury shares 5,240,000 (3.08%); free float 164,760,000 ordinary shares (96.92%)."
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].date",
+      "tokens": [
+        "2026-12-09"
+      ],
+      "text": "2026-12-09"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].date_as_of",
+      "tokens": [
+        "2026-12-09",
+        "2026-12-24",
+        "2026-12-26"
+      ],
+      "text": "Saudi Exchange major shareholders page last updated 2026-12-09; Detailed Daily report for 2026-12-24 and issuer announcement page read 2026-12-26"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].source_type",
+      "tokens": [],
+      "text": "Saudi Exchange major shareholders page (HTML) with share buy-back page, Detailed Daily report and issuer announcement"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[0].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Saudi Exchange Detailed Daily report for 24 December 2026 (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[1].label",
+      "tokens": [
+        "30",
+        "2026"
+      ],
+      "text": "Saudi Exchange share buy-back page, last update 30 September 2026 (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/evidence.json",
+      "field": "rows[82].extra_sources[2].label",
+      "tokens": [
+        "24",
+        "2026"
+      ],
+      "text": "Najran Cement issuer announcement on the 24 November 2026 board decision (HTML)"
+    },
+    {
+      "view": "exceptions",
+      "file": "data/companies.json",
       "field": "companies[28].ticker",
       "tokens": [
         "1"
@@ -22451,116 +23624,6 @@
       "field": "rows[67].source_type",
       "tokens": [],
       "text": "SMV hecho de importancia (Spanish, PDF)"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[15].ticker",
-      "tokens": [],
-      "text": "SFR"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/companies.json",
-      "field": "companies[15].country",
-      "tokens": [],
-      "text": "United Kingdom"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].event_type",
-      "tokens": [
-        "1",
-        "2027",
-        "20%",
-        "629"
-      ],
-      "text": "H1 FY2027 interim results: revenue up 20%; underlying profit up; order book £629m"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].summary_en",
-      "tokens": [
-        "1",
-        "2027",
-        "239.1",
-        "1",
-        "2026",
-        "199.3",
-        "7.0",
-        "1.8",
-        "2.1",
-        "6.3",
-        "16",
-        "44.8",
-        "21.7",
-        "629",
-        "1",
-        "2026",
-        "85",
-        "48",
-        "2027",
-        "200",
-        "6",
-        "2",
-        "80",
-        "190",
-        "400"
-      ],
-      "text": "Severfield reported H1 FY2027 revenue of £239.1m (H1 FY2026 restated: £199.3m), underlying profit before tax of £7.0m (£1.8m) and statutory profit before tax of £2.1m (loss £6.3m). Net debt pre-IFRS 16 was £44.8m (£21.7m). UK and Europe order book was £629m at 1 November 2026; JSSL output was 85kt (48kt) with FY2027 output expected above 200kt. Around £6m annualised net cost savings were delivered; no interim dividend was declared. Gujarat Phase 2 (c.80kt) and a new Odisha facility (c.190kt) were approved, targeting JSSL in-house capacity above 400kt."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].magnitude_text",
-      "tokens": [
-        "7.0",
-        "2.36",
-        "7.0",
-        "296,181,987",
-        "2026-03-28",
-        "2026",
-        "2026",
-        "239.1",
-        "199.3",
-        "20%",
-        "7.0",
-        "1.8",
-        "289%",
-        "2.1",
-        "6.3",
-        "44.8",
-        "21.7"
-      ],
-      "text": "Underlying profit before tax £7.0m = 2.36p per issued share (derived: £7.0m / 296,181,987 ordinary shares in issue at 2026-03-28; inputs stated in Annual Report 2026 and Interim Results 2026). Revenue £239.1m vs £199.3m, up 20% (stated); underlying PBT £7.0m vs £1.8m, up 289% (stated); statutory PBT £2.1m vs £(6.3)m; net debt £44.8m vs £21.7m (stated)."
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].date",
-      "tokens": [
-        "2026-11-24"
-      ],
-      "text": "2026-11-24"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].date_as_of",
-      "tokens": [
-        "2026-11-24",
-        "2026-09-26"
-      ],
-      "text": "Interim results dated 2026-11-24; six months ended 2026-09-26"
-    },
-    {
-      "view": "exceptions",
-      "file": "data/evidence.json",
-      "field": "rows[37].source_type",
-      "tokens": [],
-      "text": "Company interim results"
     },
     {
       "view": "exceptions",
@@ -29278,6 +30341,142 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[89].name",
+      "tokens": [],
+      "text": "Sulttana integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].name",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[89].asset_type",
+      "tokens": [],
+      "text": "Integrated cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[89].location",
+      "tokens": [
+        "240"
+      ],
+      "text": "Al Mandafin Centre, Yadamah Governorate, Saudi Arabia (approximately 240 km northeast of Najran City)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.najran-cement-sultana-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives Al Mandafin Centre and Yadamah Governorate but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[89].source_note",
+      "tokens": [
+        "2025",
+        "8",
+        "240",
+        "5.1",
+        "6.3",
+        "2025",
+        "10.2",
+        "31"
+      ],
+      "text": "Najran Cement 2025 Sustainability Report (PDF p.8) describes an integrated cement manufacturing plant located approximately 240 kilometers northeast of Najran City in Al Mandafin Centre, Yadamah Governorate, with three production lines, annual clinker capacity of 5.1 million tonnes and cement grinding capacity of 6.3 million tonnes. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the plants are on land leased in Sulttana from the Ministry of Industry and Mineral Resources. The report gives no coordinates or street address; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[90].name",
+      "tokens": [],
+      "text": "Akfah cement grinding unit"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].name",
+      "tokens": [],
+      "text": "Najran Cement Company"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].ticker",
+      "tokens": [
+        "3002"
+      ],
+      "text": "3002"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[34].country",
+      "tokens": [],
+      "text": "Saudi Arabia"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[90].asset_type",
+      "tokens": [],
+      "text": "Cement grinding unit"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[90].location",
+      "tokens": [
+        "70"
+      ],
+      "text": "Aakfah Centre, Najran region, Saudi Arabia (approximately 70 km northwest of Najran)"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.najran-cement-akfah-grinding-unit.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives Aakfah Centre but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[90].source_note",
+      "tokens": [
+        "2025",
+        "8",
+        "70",
+        "2025",
+        "10.2",
+        "31"
+      ],
+      "text": "Najran Cement 2025 Sustainability Report (PDF p.8) describes a dedicated cement grinding unit situated in Aakfah Centre, approximately 70 kilometers northwest of Najran on the route to the Asir region. The 2025 consolidated financial statements, note 10.2 (PDF p.31), state the land is leased in Akfah from Najran Municipal. The report gives no coordinates or street address; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -33832,7 +35031,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -33855,7 +35054,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -33876,7 +35075,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -33898,7 +35097,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -33920,7 +35119,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -33941,7 +35140,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -33960,7 +35159,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 9c563de2202f4e5b19a3a42e7ae0fcbd4cefc9a96ec94ef0dd325c2df6954f49 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -34208,6 +35407,13 @@
       "marketCap": "Market cap: 1,315.17 EUR m at 2026-12-23 (Euronext Athens Daily Official List for Wednesday 23 December 2026 (Trading Day No. 244), Section 2 ELVALHALCOR (CR) row: closing price EUR 3.025, change -2.10%, volume 684,799 shares, 1,551 trades, turnover EUR 2,093,943.04 and Company Market Value EUR 1,315,165.32 thousand. Official exchange bulletin, no third-party page. Market cap 434,765,396 shares x EUR 3.025 = EUR 1,315.1653229m, stated 1,315.17m rounded to 0.01m; the Daily Official List market value matches. Euronext Athens had no trading session on 24 December 2026 (Christmas Eve) and 25 December 2026, so 23 December 2026 is the last session before 2026-12-26 and the price date is 3 days before 2026-12-26; the next session is 28 December 2026. Own shares are not deducted, matching the Daily Official List market value, which uses 434,765,396 shares.)",
       "freeFloat": "Free float: 26.46% ((derived) No published free-float percentage was found in the filings read. Total shares 434,765,396 minus Viohalco 318,111,475 shares (73.17%) minus own shares 1,625,714 (0.3739%, held after purchases on 14-18 December 2026 per the announcement dated 21 December 2026) = 115,028,207 shares = 26.46%. Non-public block = 318,111,475 + 1,625,714 = 319,737,189 shares = 73.54%. Check: 115,028,207 + 319,737,189 = 434,765,396; 26.46% + 73.54% = 100.00% within 0.01pp. Own shares are excluded from free float. The 2025 annual report reported 853,035 own shares (0.2273%) at 31 December 2025.)",
       "physicalAssets": "Physical assets: Elval aluminium rolling plant, Oinofyta: asset registered, no free image check yet; Symetal aluminium foil plant, Oinofyta: asset registered, no free image check yet; Symetal aluminium foil converting and lacquer plant, Mandra: asset registered, no free image check yet; Elval Colour aluminium composite panels and coated products plant, Agios Thomas: asset registered, no free image check yet; Anoxal aluminium recycling and casting plant, Agios Thomas: asset registered, no free image check yet; Viomal aluminium coil and roller-shutter plant, Nea Artaki: asset registered, no free image check yet; Vepal aluminium coil and sheet coating plant, Thiva: asset registered, no free image check yet; Halcor copper casting and recycling plant, Oinofyta: asset registered, no free image check yet; Halcor copper tubes plant, Oinofyta: asset registered, no free image check yet; Halcor brass and copper alloys extrusion plant, Oinofyta: asset registered, no free image check yet; Sofia Med copper and copper alloys rolling and extrusion plant, Sofia: asset registered, no free image check yet; Epirus Metalworks coin-blank plant, Pogoni: asset registered, no free image check yet; Halcor NTT finned-tube plant, Oinofyta: asset registered, no free image check yet; HC Isitma coated copper tube plant, Gebze: asset registered, no free image check yet; NedZink titanium zinc rolling plant, Budel-Dorplein: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Najran Cement Company",
+      "marketCap": "Market cap: 766.70 SAR m at 2026-12-24 (Saudi Exchange Detailed Daily report for 24 December 2026, row '3002 NAJRAN CEMENT 4.45 4.53 4.45 4.51 0.22 % 66,337 298,526.11 265 766,700,000.00': closing price SAR 4.51 per ordinary share and official market value SAR 766,700,000.00. 24 December 2026 is the last session before 26 December 2026 (2 days before); the next session is 27 December 2026. Market cap 170,000,000 ordinary shares x SAR 4.51 = SAR 766.70 million, matched by the exchange's SAR 766,700,000.00 rounded to SAR 0.01 million; ordinary shares of SAR 10 each per the 9M 2026 share capital note. The scripted fetch received an HTTP 403 page; the report was saved and read in a browser session.)",
+      "freeFloat": "Free float: 96.92% ((derived) Total ordinary shares 170,000,000 minus treasury shares 5,240,000 = free float 164,760,000 shares = 96.92%; non-public block is the 5,240,000 treasury shares (3.08%, stated on the Saudi Exchange share buy-back page last updated 30 September 2026 and settled 4 October 2026). Check: 164,760,000 + 5,240,000 = 170,000,000; 96.92% + 3.08% = 100.00%. No controlling holder is reported, so treasury shares are the only non-public block. The 9M 2026 statement reports 5.24 million treasury shares bought for SAR 43.8 million and held at 30 September 2026. Scripted fetch of the buy-back page received HTTP 403; the page was saved and read in a browser session.)",
+      "physicalAssets": "Physical assets: Sulttana integrated cement plant: asset registered, no free image check yet; Akfah cement grinding unit: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]
