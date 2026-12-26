@@ -1883,6 +1883,54 @@
           "snippet": "25 Plants 14 Service centres 2,786 Employees"
         }
       ]
+    },
+    {
+      "id": "cembre-brescia-plant",
+      "company_id": "cembre",
+      "name": "Brescia production facility",
+      "location": "Brescia, Italy",
+      "asset_type": "Electrical connectors and tools plant",
+      "source": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+      "source_note": "Cembre 2025 results presentation (PDF p.11) states the company was founded in 1969 and manufactures its products at its production facility in Brescia, with production, warehouses and offices on a 155,000 m2 land area; Annual report 2025 (PDF p.48) records the Brescia production site and its expansion. No coordinates are published in the presentation or report; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+          "page": 11,
+          "pdf_page": 11,
+          "snippet": "established in 1969 and manufactures its products in its state-of-art production facility located in Brescia"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 48,
+          "pdf_page": 48,
+          "snippet": "expansion of the Brescia production site"
+        }
+      ]
+    },
+    {
+      "id": "cembre-curdworth-factory",
+      "company_id": "cembre",
+      "name": "Curdworth factory",
+      "location": "Curdworth, near Birmingham, United Kingdom",
+      "asset_type": "Electrical connectors and tools plant",
+      "source": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+      "source_note": "Cembre Annual report 2025 (PDF p.39) states that Cembre Ltd operates a site in Curdworth, near Birmingham, with main office, laboratories and production facility; the 2025 results presentation (PDF p.12) shows the CEMBRE Ltd factory in Curdworth, Birmingham. No coordinates are published in the report or presentation; the plant is recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 39,
+          "pdf_page": 39,
+          "snippet": "main office, laboratories and production facility are located in Curdworth, near Birmingham"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/results-of-financial-year-2025",
+          "page": 12,
+          "pdf_page": 12,
+          "snippet": "CEMBRE Ltd. – Factory in Curdworth Birmingham (UK)"
+        }
+      ]
     }
   ]
 }

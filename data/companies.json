@@ -2292,6 +2292,96 @@
           "snippet": "70.1% Free float / Others"
         }
       ]
+    },
+    {
+      "id": "cembre",
+      "name": "Cembre S.p.A.",
+      "local_name": "Cembre S.p.A.",
+      "ticker": "CMB",
+      "exchange": "Euronext STAR Milan",
+      "country": "Italy",
+      "region": "Europe",
+      "sector": "Electrical connectors and tools",
+      "lifecycle": "Mature / quality compounder",
+      "market_cap": {
+        "value": "1324.30",
+        "unit": "EUR m",
+        "as_of": "2026-12-23",
+        "source": "https://www.borsaitaliana.it/borsa/azioni/scheda/IT0001128047-MTAA.html?lang=it",
+        "note": "Borsa Italiana official stock page for Cembre (CMB; ISIN IT0001128047; Euronext STAR Milan), read on 26 December 2026, shows 23 December 2026 closing price EUR 77.90 and official market capitalisation EUR 1,324,300,000. The Borsa Italiana page is the exchange's own page; no aggregator or third-party quote page is used. The page's latest contract was 23 December 2026 at 17:35:29 and 26 December 2026 is a Saturday; no later session was shown on the official page when read. Multiplication: 17,000,000 ordinary shares x EUR 77.90 = EUR 1,324,300,000 = EUR 1,324.30 million, equal to the official market capitalisation. The page shows the ordinary shares as 17,000,000 and the official market capitalisation matches the multiplication.",
+        "value_check": {
+          "price_local": 77.9,
+          "price_as_of": "2026-12-23",
+          "share_count": 17000000,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 17000000,
+        "unit": "shares",
+        "as_of": "2025-12-31",
+        "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+        "note": "Cembre 2026 corporate governance report (PDF p.5) table shows 17,000,000 ordinary shares with voting rights, par value EUR 0.52, listed on Euronext Milan/STAR segment; Annual report 2025 (PDF p.158) states share capital of EUR 8,840 thousand made up of 17 million ordinary shares with par value EUR 0.52 each, fully subscribed and paid, and 185,041 treasury shares (1.09%) at 31 December 2025. One class of ordinary shares; the treasury shares are included in the 17,000,000 issued count and the Borsa Italiana market capitalisation uses all 17,000,000 shares."
+      },
+      "controlling_holder": {
+        "name": "Lysne S.p.A. (controlled by the Rosani family) 51.5696% = 8,766,832 shares",
+        "stake_pct": "51.57%",
+        "as_of": "2025-12-31",
+        "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+        "note": "Cembre corporate governance report 2025 (PDF p.5): the issuer is controlled by Lysne S.p.A., with 51.5696% of ordinary capital and voting capital; Lysne is owned by the Rosani family and no entity controls Lysne. The report table (PDF p.6) lists Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294% and Sara Rosani 8.6471% of ordinary and voting capital. On 17,000,000 shares: Lysne 8,766,832 shares, Giovanni Rosani 1,449,998 shares and Sara Rosani 1,470,007 shares. Treasury shares 185,041 (1.09%) at 31 December 2025 (Annual report 2025 PDF p.19)."
+      },
+      "free_float": {
+        "value": "30.17%",
+        "as_of": "2025-12-31",
+        "source": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+        "note": "Cembre corporate governance report 2025 (PDF p.5-6): Lysne S.p.A. 51.5696%, Giovanni Rosani 8.5294%, Sara Rosani 8.6471% of ordinary capital and voting capital. Annual report 2025 (PDF p.19) reports 185,041 treasury shares (1.09%) at 31 December 2025. Non-public block = Lysne 8,766,832 + Giovanni Rosani 1,449,998 + Sara Rosani 1,470,007 + treasury 185,041 = 11,871,878 shares = 69.83% of 17,000,000. Free float = 17,000,000 - 11,871,878 = 5,128,122 shares = 30.17%. Check: 69.83% + 30.17% = 100.00%. The Rosani family controls Lysne S.p.A., so the three family-related holdings are counted in the non-public block; no separate free-float percentage is published."
+      },
+      "ownership_check": {
+        "free_float_shares": 5128122,
+        "non_public_shares": 11871878,
+        "total_shares": 17000000,
+        "non_public_pct": 69.83,
+        "controlling_holder_shares": 8766832,
+        "controlling_holder_pct": 51.57,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed on Euronext STAR Milan (CMB); no suspension, delisting notice or takeover offer found",
+        "as_of": "2026-12-26",
+        "source": "https://www.borsaitaliana.it/borsa/azioni/scheda/IT0001128047-MTAA.html?lang=it",
+        "note": "Borsa Italiana official stock page for CMB (ISIN IT0001128047) read on 26 December 2026 shows the STAR segment and latest contract 23 December 2026 at 17:35:29; the corporate governance report (PDF p.5) lists ordinary shares on Euronext Milan/STAR segment and the 9M 2026 press release states the company is listed on the Star segment. No suspension or delisting indicator was shown on the Borsa Italiana page, and no suspension, delisting or takeover offer notice was found on the Borsa Italiana page or the Cembre investor relations page read on 26 December 2026."
+      },
+      "thesis": "Cembre makes electrical connectors, terminals and installation tools. FY2025 revenue was EUR 244.3 million (+6.3%), EBITDA EUR 73,864 thousand (30.2% margin) and net profit EUR 46,645 thousand (19.1% margin); 9M 2026 revenue grew 15.4% to EUR 207,637 thousand, EBITDA margin reached 32.8% and net profit grew 27.4% to EUR 40,968 thousand, while net financial position was negative EUR 21,191 thousand (net debt) versus negative EUR 0.5 million at 31 December 2025. Lysne S.p.A. controls 51.5696% and free float is 30.17%; the case depends on sustaining high margins and cash generation under concentrated family control.",
+      "kill_criteria": [
+        "Revenue growth turns negative or the 9M 2026 EBITDA margin of 32.8% falls below the 2025 full-year 30.2% on a full-year basis, or net profit growth stalls.",
+        "Net debt of EUR 21,191 thousand at 30 September 2026 rises further or capex and acquisitions absorb cash without matching EBITDA contribution, or raw material and energy costs compress margins.",
+        "Control by Lysne S.p.A. at 51.5696% leads to related-party transactions or capital allocation against minorities, or the 30.17% free float creates liquidity or overhang risk."
+      ],
+      "assets": [
+        "cembre-brescia-plant",
+        "cembre-curdworth-factory"
+      ],
+      "not_verified": "Borsa Italiana official page read on 26 December 2026 showed the latest contract on 23 December 2026 and the official market capitalisation EUR 1,324,300,000; the page did not show a 24 December 2026 session. No dedicated Consob suspension or takeover certificate was downloaded; the listing check uses the Borsa Italiana official page, the company corporate governance report, the 9M 2026 press release and the company investor relations page read on 26 December 2026. The 2025 corporate governance report gives the ownership percentages; the free-float percentage 30.17% is calculated from those holdings and treasury shares, not a separately published free-float figure. No coordinates are published for the Brescia or Curdworth plants, so both assets are not geocoded.",
+      "pdf_citations": [
+        {
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "page": 5,
+          "pdf_page": 5,
+          "snippet": "controlled by Lysne S.p.A., a company with registered office in Brescia, with a 51.5696% share"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/cembre-2026-cg-report",
+          "page": 6,
+          "pdf_page": 6,
+          "snippet": "Lysne S.p.A. Lysne S.p.A. 51.5696 51.5696 Giovanni Rosani Giovanni Rosani 8.5294 8.5294 Sara Rosani Sara Rosani 8.6471 8.6471"
+        },
+        {
+          "url": "https://cdn.cembre.com/en/documents/annual-financial-report-2025",
+          "page": 19,
+          "pdf_page": 19,
+          "snippet": "the number of own shares held by Cembre S.p.A. was 185,041, corresponding to 1.09% of its capital stock"
+        }
+      ]
     }
   ]
 }

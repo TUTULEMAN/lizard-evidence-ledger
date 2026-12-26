@@ -40,7 +40,7 @@ EXPECTED_ROWS = {
 EXPECTED_ASSETS = {
     "vetropack": ["vetropack-boffalora-glassworks", "vetropack-hum-na-sutli-glassworks", "vetropack-kremsmuenster-glassworks"],
     "tubacex": ["tubacex-tti-llodio-plant", "tubacex-tti-amurrio-plant", "tubacex-sber-ternitz-plant"],
-    "cembre": ["cembre-brescia-plant", "cembre-curdworth-plant"],
+    "cembre": ["cembre-brescia-plant", "cembre-curdworth-factory"],
 }
 EXPECTED_GEOCODED = set()
 EXPECTED_UNITS = {
