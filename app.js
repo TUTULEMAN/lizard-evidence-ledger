@@ -357,7 +357,7 @@
       const q = L.text.trim().toLowerCase();
       rows = rows.filter((r) => {
         const c = company(r.company_id);
-        return [c.name, c.ticker, c.sector, r.event_type, r.category, r.summary_en, r.magnitude_text].join(" ").toLowerCase().includes(q);
+        return [c.name, c.ticker, c.sector, r.event_type, r.category, r.summary_en, r.magnitude_text, c.country, c.exchange].join(" ").toLowerCase().includes(q);
       });
     }
     if (L.sort !== "_score") {
