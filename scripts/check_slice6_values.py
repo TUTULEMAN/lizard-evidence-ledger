@@ -499,7 +499,7 @@ def main():
     if failures:
         for line in failures:
             print(line)
-        print(f"check_slice5_values.py: FAIL ({len(failures)} problem(s); base {BASE})")
+        print(f"check_slice6_values.py: FAIL ({len(failures)} problem(s); base {BASE})")
         return 1
 
     added_companies = len(extra_ids)
@@ -532,11 +532,11 @@ def main():
             fail("mutation proof", str(e))
             for line in failures:
                 print(line)
-            print(f"check_slice5_values.py: FAIL ({len(failures)} problem(s); base {BASE})")
+            print(f"check_slice6_values.py: FAIL ({len(failures)} problem(s); base {BASE})")
             return 1
 
     proof_note = "" if args.check_only else f", {len(proofs)} mutation proofs"
-    print(f"check_slice5_values.py: PASS ({len(extra_ids)} company value checks, {len(passes)} value assertions{proof_note})")
+    print(f"check_slice6_values.py: PASS ({len(extra_ids)} company value checks, {len(passes)} value assertions{proof_note})")
     return 0
 
 
