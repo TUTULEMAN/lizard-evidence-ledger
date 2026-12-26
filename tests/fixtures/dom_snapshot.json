@@ -257,6 +257,25 @@
     {
       "view": "changed",
       "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[85].event_type",
+      "tokens": [
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "20,000"
+      ],
+      "text": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
       "field": "companies[34].ticker",
       "tokens": [
         "3002"
@@ -320,6 +339,26 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "changed",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "changed",
+      "file": "data/evidence.json",
+      "field": "rows[86].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "7.75",
+        "2.81",
+        "10.78"
+      ],
+      "text": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share"
     },
     {
       "view": "changed",
@@ -1177,6 +1216,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[85].event_type",
+      "tokens": [
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "20,000"
+      ],
+      "text": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[34].ticker",
       "tokens": [
         "3002"
@@ -1240,6 +1298,26 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[86].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "7.75",
+        "2.81",
+        "10.78"
+      ],
+      "text": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share"
     },
     {
       "view": "dec-Hold",
@@ -2177,6 +2255,25 @@
     {
       "view": "dec-Hold",
       "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/evidence.json",
+      "field": "rows[87].event_type",
+      "tokens": [
+        "2025",
+        "9.09",
+        "2.28",
+        "10.29"
+      ],
+      "text": "FY2025 standalone results: sales EGP 9.09bn, net profit EGP 2.28bn, basic EPS EGP 10.29; El Arish plant in North Sinai Governorate"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
       "field": "companies[11].ticker",
       "tokens": [],
       "text": "PONSSE"
@@ -2348,6 +2445,13 @@
         "1"
       ],
       "text": "CPACASC1"
+    },
+    {
+      "view": "dec-Hold",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
     },
     {
       "view": "dec-Hold",
@@ -4346,6 +4450,196 @@
     {
       "view": "ledger",
       "file": "data/evidence.json",
+      "field": "rows[85].date",
+      "tokens": [
+        "2026-11-26"
+      ],
+      "text": "2026-11-26NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].exchange",
+      "tokens": [],
+      "text": "EGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].event_type",
+      "tokens": [
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "20,000"
+      ],
+      "text": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].title_original",
+      "tokens": [
+        "30",
+        "2026,",
+        "3",
+        "2026"
+      ],
+      "text": "شركة أسمنت سيناء (Sinai Cement Company) - EGX Listing Committee decision, shareholder-structure disclosure form for 30 September 2026, FRA release on a draft mandatory takeover offer, and Vicat Q3 2026 earnings call"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].summary_en",
+      "tokens": [
+        "24",
+        "2026",
+        "26",
+        "2026",
+        "20,000",
+        "20",
+        "46",
+        "64",
+        "30",
+        "2026",
+        "296472,",
+        "25",
+        "2026",
+        "202,395,813",
+        "77.60%",
+        "16,148,050",
+        "6.19%",
+        "260,812,477",
+        "6.17%",
+        "202,665,093",
+        "77.71%",
+        "58,147,384",
+        "22.29%",
+        "260,812,477",
+        "23",
+        "2025",
+        "58,416,664",
+        "22.40%",
+        "41",
+        "6",
+        "2026",
+        "26",
+        "2026"
+      ],
+      "text": "Listing check first: Sinai Cement Company (EGX: SCEM) is listed and trading. The EGX Listing Committee, at its session on 24 November 2026 (published 26 November 2026), imposed a fine of EGP 20,000 (EGP 20 thousand) for repeated breaches of Article 46 of the Listing Rules and Article 64 of the executive procedures; the decision is a fine, with no suspension or delisting. The shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472, dated 25 October 2026) reports Vicat Egypt Cement Manufacturing Company S.A.E. holding 202,395,813 ordinary shares (77.60%), Reliance Cement SAE and related parties holding 16,148,050 shares inside the public block (6.19% by arithmetic on 260,812,477 total shares; the form states 6.17%), total blocked and other non-public shares of 202,665,093 (77.71%), and free float of 58,147,384 ordinary shares (22.29%) out of 260,812,477 ordinary shares. No treasury shares are reported. An EGX News release dated 23 July 2025 says a draft mandatory takeover offer by Vicat for up to 58,416,664 shares (22.40%) at EGP 41 per ordinary share was under study by the FRA; Vicat's 6 November 2026 earnings call says the minority buy-out process had not yet been approved by the market authority, and no approval or offer opening was found through 26 December 2026. The draft offer is therefore not active."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].magnitude_text",
+      "tokens": [
+        "202,395,813",
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "202,665,093",
+        "77.71%",
+        "58,416,664",
+        "22.40%",
+        "41",
+        "20,000",
+        "20",
+        "24",
+        "2026"
+      ],
+      "text": "Listed and trading; Vicat 202,395,813 ordinary shares (77.60%); free float 58,147,384 ordinary shares (22.29%); non-public block 202,665,093 ordinary shares (77.71%); no active offer; FRA draft MTO up to 58,416,664 shares (22.40%) at EGP 41 per ordinary share was under study; EGP 20,000 (EGP 20 thousand) fine on 24 November 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].confidence_note",
+      "tokens": [
+        "298602",
+        "26",
+        "2026",
+        "30",
+        "2026",
+        "296472",
+        "25",
+        "2026",
+        "273556",
+        "23",
+        "2025",
+        "3",
+        "2026",
+        "6",
+        "2026",
+        "26",
+        "2026",
+        "6.17%",
+        "16,148,050",
+        "260,812,477",
+        "6.19%"
+      ],
+      "text": "EGX News 298602 (Listing Committee decision published 26 November 2026) read; EGX shareholder disclosure form for the quarter ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) read; EGX News 273556 (FRA release dated 23 July 2025) read; Vicat Q3 2026 earnings call transcript dated 6 November 2026 read. The FRA release describes a draft offer; the Vicat call says the process is not yet approved; no FRA or EGX approval or offer opening was found through 26 December 2026. The form's own total for Reliance states 6.17% but 16,148,050 / 260,812,477 = 6.19%; the arithmetic value is used in the text and the form's stated value is retained in structured fields. No suspension, delisting notice or active offer for Sinai Cement was found."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].source_type",
+      "tokens": [],
+      "text": "EGX News listing decision (HTML) with shareholder disclosure form (PDF), FRA release and Vicat earnings call"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[0].label",
+      "tokens": [
+        "30",
+        "2026",
+        "296472",
+        "25",
+        "2026"
+      ],
+      "text": "EGX shareholder-structure disclosure form for the quarter ended 30 September 2026 (PDF, scanned; EGX News 296472 dated 25 October 2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[1].label",
+      "tokens": [
+        "273556",
+        "23",
+        "2025"
+      ],
+      "text": "EGX News 273556: FRA release dated 23 July 2025 on a draft mandatory takeover offer (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[2].label",
+      "tokens": [
+        "3",
+        "2026",
+        "6",
+        "2026"
+      ],
+      "text": "Vicat Q3 2026 earnings call transcript dated 6 November 2026"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[85].source_url",
+      "tokens": [
+        "298602"
+      ],
+      "text": "https://www.egx.com.eg/en/NewsDetails.aspx?NewsID=298602"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
       "field": "rows[37].date",
       "tokens": [
         "2026-11-24"
@@ -4668,6 +4962,195 @@
         "26"
       ],
       "text": "https://www.elvalhalcor.com/media/uyelr2px/press-release-gr_9m26.pdf"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].date",
+      "tokens": [
+        "2026-11-16"
+      ],
+      "text": "2026-11-16NEW"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].exchange",
+      "tokens": [],
+      "text": "EGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "7.75",
+        "2.81",
+        "10.78"
+      ],
+      "text": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].title_original",
+      "tokens": [
+        "30",
+        "2026",
+        "30",
+        "2026"
+      ],
+      "text": "شركة أسمنت سيناء - القوائم المالية المجمعة للفترة المنتهية في 30 سبتمبر 2026 (Sinai Cement Company - Consolidated financial statements for the period ended 30 September 2026)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].summary_en",
+      "tokens": [
+        "30",
+        "2026",
+        "7,752,257,660",
+        "7.75",
+        "6,679,910,686",
+        "9",
+        "2025,",
+        "3,770,701,277,",
+        "3,109,249,874",
+        "2,811,714,869",
+        "2.81",
+        "1,532,552,043",
+        "9",
+        "2025",
+        "2,811,712,037",
+        "2.81",
+        "1,532,547,841,",
+        "10.78",
+        "3.55",
+        "30",
+        "2026",
+        "11,228,442,566",
+        "11.23",
+        "8,815,855,682",
+        "8.82",
+        "6,935,833,722",
+        "6.94",
+        "2,608,124,770",
+        "2.61",
+        "260,812,477",
+        "10",
+        "398,676,084",
+        "173,571,840"
+      ],
+      "text": "Sinai Cement's consolidated financial statements for the nine months ended 30 September 2026 report revenue of EGP 7,752,257,660 (EGP 7.75 billion) versus EGP 6,679,910,686 in 9M 2025, gross profit of EGP 3,770,701,277, operating profit of EGP 3,109,249,874 and net profit after tax of EGP 2,811,714,869 (EGP 2.81 billion) versus EGP 1,532,552,043 in 9M 2025. Profit attributable to shareholders of the parent company was EGP 2,811,712,037 (EGP 2.81 billion) versus EGP 1,532,547,841, and basic earnings per ordinary share was EGP 10.78 versus EGP 3.55. At 30 September 2026 total assets were EGP 11,228,442,566 (EGP 11.23 billion), total equity EGP 8,815,855,682 (EGP 8.82 billion), and cash and cash equivalents EGP 6,935,833,722 (EGP 6.94 billion), with issued and paid-in capital of EGP 2,608,124,770 (EGP 2.61 billion) divided into 260,812,477 ordinary shares of EGP 10 each. The period includes a foreign-exchange gain of EGP 398,676,084 and interest income of EGP 173,571,840."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026",
+        "7.75",
+        "+16.1%",
+        "9",
+        "2025",
+        "2.81",
+        "10.78",
+        "8.82",
+        "6.94",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026): revenue EGP 7.75bn (+16.1% vs 9M 2025), net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share; total equity EGP 8.82bn and cash EGP 6.94bn at 30 September 2026."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].confidence_note",
+      "tokens": [
+        "30",
+        "2026",
+        "297897",
+        "16",
+        "2026",
+        "16",
+        "2,811,714,869",
+        "2,811,712,037",
+        "9",
+        "2026",
+        "2025",
+        "31",
+        "2025",
+        "8,294,717,672",
+        "8,288,455,038",
+        "6,020,338,736",
+        "6,004,140,810",
+        "2,284,539,004",
+        "2,298,240,917"
+      ],
+      "text": "Consolidated interim financial statements for the nine months ended 30 September 2026 read: English scanned PDF filed through FoudaLens (EGX News 297897 dated 16 November 2026), the FoudaLens news page, and the EGX Arabic bulletin link (the scripted fetch of the EGX bulletin returned an anti-bot page). Text read by OCR. Amounts are EGP unless stated. Revenue, gross profit, operating profit, net profit after tax, parent-attributable profit, EPS, total assets, equity, cash, share capital and EPS were cross-checked across the income statement, balance sheet, share capital note 16 and the Arabic filing summary; one OCR render of the last digit of net profit after tax differed by one digit, so the official summary value EGP 2,811,714,869 is used and the parent-attributable amount EGP 2,811,712,037 is separately stated. The 9M 2026 consolidated statement is unaudited. FY2025 standalone comparatives differ from the 31 December 2025 comparatives shown in this consolidated statement (total assets EGP 8,294,717,672 vs EGP 8,288,455,038; equity EGP 6,020,338,736 vs EGP 6,004,140,810; net profit EGP 2,284,539,004 vs EGP 2,298,240,917), so the standalone and consolidated bases are not reconciled here."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].source_type",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "Consolidated interim financial statements for 9M 2026 (English scanned PDF) with official Arabic bulletin link and FoudaLens news page"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "EGX Arabic bulletin link for the 9M 2026 consolidated statements (PDF; anti-bot response to scripted fetch)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[1].label",
+      "tokens": [
+        "9",
+        "2026",
+        "297897"
+      ],
+      "text": "FoudaLens news page for the 9M 2026 results (EGX News 297897)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[2].label",
+      "tokens": [
+        "297897"
+      ],
+      "text": "EGX News 297897: Sinai Cement financial results (HTML)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[86].source_url",
+      "tokens": [
+        "2026-11-16",
+        "297897",
+        "5"
+      ],
+      "text": "https://foudalens.com/disclosures/SCEM.CA/financial_statement/2026-11-16_297897_5.pdf"
     },
     {
       "view": "ledger",
@@ -11296,6 +11779,127 @@
         "2"
       ],
       "text": "https://api.mziq.com/mzfilemanager/v2/d/e71f73d4-4d0a-41fb-8e5b-8d7f3660b6ad/9688f6d3-f2be-8646-0e91-10a88e71f1d9?origin=2"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "ledger",
+      "file": "data/companies.json",
+      "field": "companies[35].exchange",
+      "tokens": [],
+      "text": "EGX"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].event_type",
+      "tokens": [
+        "2025",
+        "9.09",
+        "2.28",
+        "10.29"
+      ],
+      "text": "FY2025 standalone results: sales EGP 9.09bn, net profit EGP 2.28bn, basic EPS EGP 10.29; El Arish plant in North Sinai Governorate"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].title_original",
+      "tokens": [
+        "31",
+        "2025",
+        "31",
+        "2025"
+      ],
+      "text": "شركة أسمنت سيناء - القوائم المالية للسنة المنتهية في 31 ديسمبر 2025 (Sinai Cement Company - Financial statements for the year ended 31 December 2025)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].summary_en",
+      "tokens": [
+        "31",
+        "2025",
+        "9,089,149,688",
+        "9.09",
+        "2,284,539,004",
+        "2.28",
+        "10.29",
+        "8,294,717,672",
+        "8.29",
+        "6,020,338,736",
+        "6.02",
+        "31",
+        "2025"
+      ],
+      "text": "Sinai Cement's standalone financial statements for the year ended 31 December 2025 report sales of EGP 9,089,149,688 (EGP 9.09 billion), net profit of EGP 2,284,539,004 (EGP 2.28 billion), basic and diluted earnings per ordinary share of EGP 10.29, total assets of EGP 8,294,717,672 (EGP 8.29 billion) and total equity of EGP 6,020,338,736 (EGP 6.02 billion) at 31 December 2025. The property, plant and equipment note identifies the 'Plant in EL Arish - North Sinai Governorate'; it gives no coordinates or street address, so the plant is recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025,",
+        "9.09",
+        "2.28",
+        "10.29",
+        "8.29",
+        "6.02"
+      ],
+      "text": "FY2025 (year ended 31 December 2025, standalone): sales EGP 9.09bn, net profit EGP 2.28bn, basic and diluted EPS EGP 10.29 per ordinary share; total assets EGP 8.29bn and total equity EGP 6.02bn; plant site El Arish, North Sinai Governorate."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].confidence_note",
+      "tokens": [
+        "31",
+        "2025",
+        "9",
+        "2026",
+        "31",
+        "2025",
+        "8,288,455,038",
+        "6,004,140,810",
+        "2,298,240,917"
+      ],
+      "text": "Standalone financial statements for the year ended 31 December 2025 (scanned PDF; read by OCR) read, including the property, plant and equipment note for the El Arish plant. Amounts are EGP unless stated. The statements are standalone; the 9M 2026 consolidated statements show different 31 December 2025 comparatives (total assets EGP 8,288,455,038; equity EGP 6,004,140,810; net profit EGP 2,298,240,917), so the two bases are not reconciled. The plant note says 'Plant in EL Arish - North Sinai Governorate' and gives no street address or coordinates."
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].source_type",
+      "tokens": [
+        "2025"
+      ],
+      "text": "Standalone financial statements for FY2025 (scanned PDF)"
+    },
+    {
+      "view": "ledger",
+      "file": "data/evidence.json",
+      "field": "rows[87].source_url",
+      "tokens": [
+        "2026",
+        "06",
+        "1225"
+      ],
+      "text": "https://sinaicement.com/wp-content/uploads/2026/06/SCC-AFS-E-1225.pdf"
     },
     {
       "view": "ledger",
@@ -21525,6 +22129,391 @@
     },
     {
       "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].exchange",
+      "tokens": [],
+      "text": "EGX"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].thesis",
+      "tokens": [
+        "9",
+        "2026",
+        "16.1%",
+        "7.75",
+        "2.81",
+        "77.60%",
+        "22.29%",
+        "22.40%",
+        "41"
+      ],
+      "text": "Sinai Cement is an Egyptian cement producer with a plant at El Arish in North Sinai; 9M 2026 consolidated revenue rose 16.1% to EGP 7.75 billion and net profit after tax reached EGP 2.81 billion, while Vicat holds 77.60% of ordinary shares and free float is 22.29% of ordinary shares; a draft Vicat mandatory takeover offer for 22.40% at EGP 41 per ordinary share remains unapproved, so the listing check is fine-only and no active offer exists."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].kill_criteria[0]",
+      "tokens": [
+        "41"
+      ],
+      "text": "A Vicat mandatory takeover offer is approved or opens at EGP 41 per ordinary share and removes the free float or changes the minority's exit terms."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].kill_criteria[1]",
+      "tokens": [
+        "9",
+        "2026",
+        "2.81",
+        "398.7",
+        "9",
+        "2026",
+        "2025"
+      ],
+      "text": "Egyptian cement demand or prices weaken and Sinai's 9M 2026 net profit of EGP 2.81 billion or its margin reverses; or FX gains of EGP 398.7 million in 9M 2026 do not repeat and profit falls below the FY2025 standalone result."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].kill_criteria[2]",
+      "tokens": [
+        "9",
+        "2026",
+        "2025"
+      ],
+      "text": "Repeated EGX listing-rule breaches lead to suspension, delisting or a larger fine, or the 9M 2026 consolidated and FY2025 standalone accounts remain unreconciled and hide a balance-sheet or related-party risk."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].date",
+      "tokens": [
+        "2026-11-16"
+      ],
+      "text": "2026-11-16"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "7.75",
+        "2.81",
+        "10.78"
+      ],
+      "text": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].magnitude_text",
+      "tokens": [
+        "9",
+        "2026",
+        "30",
+        "2026",
+        "7.75",
+        "+16.1%",
+        "9",
+        "2025",
+        "2.81",
+        "10.78",
+        "8.82",
+        "6.94",
+        "30",
+        "2026"
+      ],
+      "text": "9M 2026 (period ended 30 September 2026): revenue EGP 7.75bn (+16.1% vs 9M 2025), net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share; total equity EGP 8.82bn and cash EGP 6.94bn at 30 September 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[0].label",
+      "tokens": [
+        "9",
+        "2026"
+      ],
+      "text": "EGX Arabic bulletin link for the 9M 2026 consolidated statements (PDF; anti-bot response to scripted fetch)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[1].label",
+      "tokens": [
+        "9",
+        "2026",
+        "297897"
+      ],
+      "text": "FoudaLens news page for the 9M 2026 results (EGX News 297897)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[86].extra_sources[2].label",
+      "tokens": [
+        "297897"
+      ],
+      "text": "EGX News 297897: Sinai Cement financial results (HTML)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].date",
+      "tokens": [
+        "2026-11-26"
+      ],
+      "text": "2026-11-26"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].event_type",
+      "tokens": [
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "20,000"
+      ],
+      "text": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].magnitude_text",
+      "tokens": [
+        "202,395,813",
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "202,665,093",
+        "77.71%",
+        "58,416,664",
+        "22.40%",
+        "41",
+        "20,000",
+        "20",
+        "24",
+        "2026"
+      ],
+      "text": "Listed and trading; Vicat 202,395,813 ordinary shares (77.60%); free float 58,147,384 ordinary shares (22.29%); non-public block 202,665,093 ordinary shares (77.71%); no active offer; FRA draft MTO up to 58,416,664 shares (22.40%) at EGP 41 per ordinary share was under study; EGP 20,000 (EGP 20 thousand) fine on 24 November 2026."
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[0].label",
+      "tokens": [
+        "30",
+        "2026",
+        "296472",
+        "25",
+        "2026"
+      ],
+      "text": "EGX shareholder-structure disclosure form for the quarter ended 30 September 2026 (PDF, scanned; EGX News 296472 dated 25 October 2026)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[1].label",
+      "tokens": [
+        "273556",
+        "23",
+        "2025"
+      ],
+      "text": "EGX News 273556: FRA release dated 23 July 2025 on a draft mandatory takeover offer (HTML)"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[85].extra_sources[2].label",
+      "tokens": [
+        "3",
+        "2026",
+        "6",
+        "2026"
+      ],
+      "text": "Vicat Q3 2026 earnings call transcript dated 6 November 2026"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[87].date",
+      "tokens": [
+        "2026-03-09"
+      ],
+      "text": "2026-03-09"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[87].event_type",
+      "tokens": [
+        "2025",
+        "9.09",
+        "2.28",
+        "10.29"
+      ],
+      "text": "FY2025 standalone results: sales EGP 9.09bn, net profit EGP 2.28bn, basic EPS EGP 10.29; El Arish plant in North Sinai Governorate"
+    },
+    {
+      "view": "contracts",
+      "file": "data/evidence.json",
+      "field": "rows[87].magnitude_text",
+      "tokens": [
+        "2025",
+        "31",
+        "2025,",
+        "9.09",
+        "2.28",
+        "10.29",
+        "8.29",
+        "6.02"
+      ],
+      "text": "FY2025 (year ended 31 December 2025, standalone): sales EGP 9.09bn, net profit EGP 2.28bn, basic and diluted EPS EGP 10.29 per ordinary share; total assets EGP 8.29bn and total equity EGP 6.02bn; plant site El Arish, North Sinai Governorate."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].market_cap.value",
+      "tokens": [
+        "21,282.30"
+      ],
+      "text": "21,282.30"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].market_cap.unit",
+      "tokens": [],
+      "text": "EGP m"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].market_cap.as_of",
+      "tokens": [
+        "2026-12-24"
+      ],
+      "text": "2026-12-24"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].market_cap.note",
+      "tokens": [
+        "24",
+        "2026,",
+        "18,",
+        "33",
+        "82.190",
+        "82.8",
+        "81.31",
+        "113",
+        "53",
+        "81.600",
+        "-0.72",
+        "30,954,544",
+        "0.8%",
+        "377,824",
+        "655",
+        "260,812,477",
+        "21,282,298,123",
+        "2,608,124,770",
+        "81.60",
+        "260,812,477,",
+        "21,282,298,123",
+        "2,608,124,770",
+        "25",
+        "2026",
+        "26",
+        "2026",
+        "24",
+        "2026,",
+        "2",
+        "2026-12-26",
+        "27",
+        "2026",
+        "260,812,477",
+        "81.60",
+        "21,282.30",
+        "21,282,298,123",
+        "0.01",
+        "10"
+      ],
+      "text": "EGX daily prices PDF for 24 December 2026, p.18, row '33 Sinai Cement EGP 82.190 82.8 81.31 113 53 81.600 -0.72 30,954,544 0.8% 377,824 655 260,812,477 21,282,298,123 2,608,124,770': closing price EGP 81.60 per ordinary share, listed shares 260,812,477, market capital EGP 21,282,298,123 and paid capital EGP 2,608,124,770. The EGX had no trading session on Friday 25 December 2026 or Saturday 26 December 2026 (weekend), so the EGP price date is the last session, Thursday 24 December 2026, 2 days before 2026-12-26; the next session is Sunday 27 December 2026. Market cap 260,812,477 ordinary shares x EGP 81.60 = EGP 21,282.30 million, matched by the bulletin's EGP 21,282,298,123 rounded to EGP 0.01 million; ordinary shares of EGP 10 each. The scripted fetch received an anti-bot HTML page; the PDF was saved and read directly."
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].free_float.value",
+      "tokens": [
+        "22.29%"
+      ],
+      "text": "22.29%"
+    },
+    {
+      "view": "contracts",
+      "file": "data/companies.json",
+      "field": "companies[35].free_float.note",
+      "tokens": [
+        "30",
+        "2026",
+        "296472",
+        "25",
+        "2026",
+        "58,147,384",
+        "22.29%",
+        "260,812,477",
+        "256,216",
+        "1,000",
+        "202,395,813",
+        "12,064",
+        "202,395,813",
+        "269,280",
+        "202,665,093",
+        "77.71%",
+        "58,147,384",
+        "202,665,093",
+        "260,812,477",
+        "22.29%",
+        "77.71%",
+        "100.00%",
+        "16,148,050",
+        "58,416,664",
+        "22.40%"
+      ],
+      "text": "EGX shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) states free float shares 58,147,384 = 22.29% of 260,812,477 ordinary shares, after 256,216 undeposited shares, 1,000 board-retention shares, 202,395,813 shares held by Vicat and 12,064 other blocked shares. Non-public block = 202,395,813 + 269,280 = 202,665,093 shares = 77.71%. Check: 58,147,384 + 202,665,093 = 260,812,477; 22.29% + 77.71% = 100.00%. Reliance Cement SAE and related parties' 16,148,050 shares are inside the free float; do not use the 58,416,664-share (22.40%) draft MTO size as free float. No treasury shares."
+    },
+    {
+      "view": "contracts",
+      "file": "data/assets.geo.json",
+      "field": "assets[91].name",
+      "tokens": [],
+      "text": "El Arish cement plant"
+    },
+    {
+      "view": "contracts",
+      "file": "data/site.json",
+      "field": "next_review_label",
+      "tokens": [
+        "28",
+        "2026"
+      ],
+      "text": "Monday 28 December 2026"
+    },
+    {
+      "view": "contracts",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -21786,6 +22775,25 @@
     {
       "view": "monday",
       "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[85].event_type",
+      "tokens": [
+        "77.60%",
+        "58,147,384",
+        "22.29%",
+        "20,000"
+      ],
+      "text": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
       "field": "companies[34].ticker",
       "tokens": [
         "3002"
@@ -21849,6 +22857,26 @@
         "0.4314"
       ],
       "text": "9M 2026 results: sales EUR 3,322,727k (+21.2%), EBITDA EUR 290,823k, a-EBITDA EUR 209,121k, profit before tax EUR 211,299k, profit attributable EUR 168,276k, EPS EUR 0.4314"
+    },
+    {
+      "view": "monday",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "monday",
+      "file": "data/evidence.json",
+      "field": "rows[86].event_type",
+      "tokens": [
+        "9",
+        "2026",
+        "7.75",
+        "2.81",
+        "10.78"
+      ],
+      "text": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share"
     },
     {
       "view": "monday",
@@ -30477,6 +31505,65 @@
     },
     {
       "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[91].name",
+      "tokens": [],
+      "text": "El Arish cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[35].name",
+      "tokens": [],
+      "text": "Sinai Cement Company"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[35].ticker",
+      "tokens": [],
+      "text": "SCEM"
+    },
+    {
+      "view": "physical",
+      "file": "data/companies.json",
+      "field": "companies[35].country",
+      "tokens": [],
+      "text": "Egypt"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[91].asset_type",
+      "tokens": [],
+      "text": "Cement plant"
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[91].location",
+      "tokens": [],
+      "text": "El Arish, North Sinai Governorate, Egypt"
+    },
+    {
+      "view": "physical",
+      "file": "data/physical_checks.json",
+      "field": "assets.sinai-cement-el-arish-plant.note",
+      "tokens": [],
+      "text": "Asset registered, no free image check yet: the filing gives El Arish and North Sinai Governorate but no coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
+      "file": "data/assets.geo.json",
+      "field": "assets[91].source_note",
+      "tokens": [
+        "31",
+        "2025"
+      ],
+      "text": "Sinai Cement standalone financial statements for the year ended 31 December 2025 (scanned PDF, read by OCR), property, plant and equipment note, identify the 'Plant in EL Arish - North Sinai Governorate'. The filing gives no street address or coordinates; recorded without coordinates and not geocoded."
+    },
+    {
+      "view": "physical",
       "file": "data/physical_checks.json",
       "field": "as_of",
       "tokens": [
@@ -35031,7 +36118,7 @@
       "hasStamp": true,
       "field": "rows.decisions.Enter.length",
       "provId": "fig-8a571e21ab90cd6f",
-      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-8a571e21ab90cd6f"
+      "modalText": "20 · source data/evidence.json · field rows.decisions.Enter.length · derived value in data/provenance.json: count of evidence rows whose decisions include \"Enter\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-8a571e21ab90cd6f"
     },
     {
       "name": "country",
@@ -35054,7 +36141,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.india.length",
       "provId": "fig-d9d20836200a2507",
-      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-d9d20836200a2507"
+      "modalText": "5 · source data/evidence.json · field rows.filters.country.india.length · derived value in data/provenance.json: count of evidence rows where country is \"India\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-d9d20836200a2507"
     },
     {
       "name": "text",
@@ -35075,7 +36162,7 @@
       "hasStamp": true,
       "field": "rows.filters.text.e22-e23-e24.length",
       "provId": "fig-bab51b928a62325f",
-      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-bab51b928a62325f"
+      "modalText": "3 · source data/evidence.json · field rows.filters.text.e22-e23-e24.length · derived value in data/provenance.json: count of evidence rows where text filter matched row ids E22 E23 E24 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-bab51b928a62325f"
     },
     {
       "name": "decision-country",
@@ -35097,7 +36184,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.country.japan.length",
       "provId": "fig-8032ce757aa59ecf",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-8032ce757aa59ecf"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.country.japan.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and country is \"Japan\" · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-8032ce757aa59ecf"
     },
     {
       "name": "decision-text",
@@ -35119,7 +36206,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Enter.text.e01-e03-e20-e44.length",
       "provId": "fig-eafadc0a99645099",
-      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-eafadc0a99645099"
+      "modalText": "4 · source data/evidence.json · field rows.filters.decision.Enter.text.e01-e03-e20-e44.length · derived value in data/provenance.json: count of evidence rows where decision is \"Enter\" and text filter matched row ids E01 E03 E20 E44 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-eafadc0a99645099"
     },
     {
       "name": "country-text",
@@ -35140,7 +36227,7 @@
       "hasStamp": true,
       "field": "rows.filters.country.japan.text.e10-e11-e12.length",
       "provId": "fig-423b4904d903ce1e",
-      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-423b4904d903ce1e"
+      "modalText": "3 · source data/evidence.json · field rows.filters.country.japan.text.e10-e11-e12.length · derived value in data/provenance.json: count of evidence rows where country is \"Japan\" and text filter matched row ids E10 E11 E12 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-423b4904d903ce1e"
     },
     {
       "name": "combined",
@@ -35159,7 +36246,7 @@
       "hasStamp": true,
       "field": "rows.filters.decision.Add.country.india.text.e35.length",
       "provId": "fig-0dcc81f203ea3d98",
-      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 ff40be2bc32940755cb637a5b2bdf8ffed25b85f938822fbe94023c324975e73 · id fig-0dcc81f203ea3d98"
+      "modalText": "1 · source data/evidence.json · field rows.filters.decision.Add.country.india.text.e35.length · derived value in data/provenance.json: count of evidence rows where decision is \"Add\" and country is \"India\" and text filter matched row ids E35 · fetched 2026-12-24 · sha256 1458bf480c4d120d198b433e56b49b6276a8c6c2be5fc05dfc2976a94dffadac · id fig-0dcc81f203ea3d98"
     }
   ],
   "contractCards": [
@@ -35414,6 +36501,13 @@
       "marketCap": "Market cap: 766.70 SAR m at 2026-12-24 (Saudi Exchange Detailed Daily report for 24 December 2026, row '3002 NAJRAN CEMENT 4.45 4.53 4.45 4.51 0.22 % 66,337 298,526.11 265 766,700,000.00': closing price SAR 4.51 per ordinary share and official market value SAR 766,700,000.00. 24 December 2026 is the last session before 26 December 2026 (2 days before); the next session is 27 December 2026. Market cap 170,000,000 ordinary shares x SAR 4.51 = SAR 766.70 million, matched by the exchange's SAR 766,700,000.00 rounded to SAR 0.01 million; ordinary shares of SAR 10 each per the 9M 2026 share capital note. The scripted fetch received an HTTP 403 page; the report was saved and read in a browser session.)",
       "freeFloat": "Free float: 96.92% ((derived) Total ordinary shares 170,000,000 minus treasury shares 5,240,000 = free float 164,760,000 shares = 96.92%; non-public block is the 5,240,000 treasury shares (3.08%, stated on the Saudi Exchange share buy-back page last updated 30 September 2026 and settled 4 October 2026). Check: 164,760,000 + 5,240,000 = 170,000,000; 96.92% + 3.08% = 100.00%. No controlling holder is reported, so treasury shares are the only non-public block. The 9M 2026 statement reports 5.24 million treasury shares bought for SAR 43.8 million and held at 30 September 2026. Scripted fetch of the buy-back page received HTTP 403; the page was saved and read in a browser session.)",
       "physicalAssets": "Physical assets: Sulttana integrated cement plant: asset registered, no free image check yet; Akfah cement grinding unit: asset registered, no free image check yet",
+      "derivedLabels": []
+    },
+    {
+      "name": "Sinai Cement Company",
+      "marketCap": "Market cap: 21,282.30 EGP m at 2026-12-24 (EGX daily prices PDF for 24 December 2026, p.18, row '33 Sinai Cement EGP 82.190 82.8 81.31 113 53 81.600 -0.72 30,954,544 0.8% 377,824 655 260,812,477 21,282,298,123 2,608,124,770': closing price EGP 81.60 per ordinary share, listed shares 260,812,477, market capital EGP 21,282,298,123 and paid capital EGP 2,608,124,770. The EGX had no trading session on Friday 25 December 2026 or Saturday 26 December 2026 (weekend), so the EGP price date is the last session, Thursday 24 December 2026, 2 days before 2026-12-26; the next session is Sunday 27 December 2026. Market cap 260,812,477 ordinary shares x EGP 81.60 = EGP 21,282.30 million, matched by the bulletin's EGP 21,282,298,123 rounded to EGP 0.01 million; ordinary shares of EGP 10 each. The scripted fetch received an anti-bot HTML page; the PDF was saved and read directly.)",
+      "freeFloat": "Free float: 22.29% (EGX shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) states free float shares 58,147,384 = 22.29% of 260,812,477 ordinary shares, after 256,216 undeposited shares, 1,000 board-retention shares, 202,395,813 shares held by Vicat and 12,064 other blocked shares. Non-public block = 202,395,813 + 269,280 = 202,665,093 shares = 77.71%. Check: 58,147,384 + 202,665,093 = 260,812,477; 22.29% + 77.71% = 100.00%. Reliance Cement SAE and related parties' 16,148,050 shares are inside the free float; do not use the 58,416,664-share (22.40%) draft MTO size as free float. No treasury shares.)",
+      "physicalAssets": "Physical assets: El Arish cement plant: asset registered, no free image check yet",
       "derivedLabels": []
     }
   ]

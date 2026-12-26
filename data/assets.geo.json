@@ -1719,6 +1719,17 @@
           "snippet": "land leased in Akfah from Najran Municipal"
         }
       ]
+    },
+    {
+      "id": "sinai-cement-el-arish-plant",
+      "company_id": "sinai-cement",
+      "name": "El Arish cement plant",
+      "location": "El Arish, North Sinai Governorate, Egypt",
+      "asset_type": "Cement plant",
+      "source": "https://sinaicement.com/wp-content/uploads/2026/06/SCC-AFS-E-1225.pdf",
+      "source_note": "Sinai Cement standalone financial statements for the year ended 31 December 2025 (scanned PDF, read by OCR), property, plant and equipment note, identify the 'Plant in EL Arish - North Sinai Governorate'. The filing gives no street address or coordinates; recorded without coordinates and not geocoded.",
+      "geocode_query": null,
+      "pdf_citations": []
     }
   ]
 }

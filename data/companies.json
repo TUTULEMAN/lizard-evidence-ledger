@@ -1934,6 +1934,83 @@
           "snippet": "The Company purchased 5.24 million shares worth"
         }
       ]
+    },
+    {
+      "id": "sinai-cement",
+      "name": "Sinai Cement Company",
+      "local_name": "شركة أسمنت سيناء",
+      "ticker": "SCEM",
+      "exchange": "EGX",
+      "country": "Egypt",
+      "region": "Middle East",
+      "sector": "Cement",
+      "lifecycle": "Mature / cyclical",
+      "market_cap": {
+        "value": "21,282.30",
+        "unit": "EGP m",
+        "as_of": "2026-12-24",
+        "source": "https://egx.com.eg/get_pdf.aspx?Lang=ENG&ID=1022",
+        "note": "EGX daily prices PDF for 24 December 2026, p.18, row '33 Sinai Cement EGP 82.190 82.8 81.31 113 53 81.600 -0.72 30,954,544 0.8% 377,824 655 260,812,477 21,282,298,123 2,608,124,770': closing price EGP 81.60 per ordinary share, listed shares 260,812,477, market capital EGP 21,282,298,123 and paid capital EGP 2,608,124,770. The EGX had no trading session on Friday 25 December 2026 or Saturday 26 December 2026 (weekend), so the EGP price date is the last session, Thursday 24 December 2026, 2 days before 2026-12-26; the next session is Sunday 27 December 2026. Market cap 260,812,477 ordinary shares x EGP 81.60 = EGP 21,282.30 million, matched by the bulletin's EGP 21,282,298,123 rounded to EGP 0.01 million; ordinary shares of EGP 10 each. The scripted fetch received an anti-bot HTML page; the PDF was saved and read directly.",
+        "value_check": {
+          "price_local": 81.6,
+          "price_as_of": "2026-12-24",
+          "share_count": 260812477,
+          "rounding_m": 0.01
+        }
+      },
+      "share_count": {
+        "value": 260812477,
+        "unit": "shares",
+        "as_of": "2026-12-24",
+        "source": "https://egx.com.eg/get_pdf.aspx?Lang=ENG&ID=1022",
+        "note": "EGX daily prices PDF for 24 December 2026, p.18 lists Sinai Cement with 260,812,477 listed shares and paid capital of EGP 2,608,124,770. The consolidated interim statements for the period ended 30 September 2026, note 16, state issued, subscribed and paid-in capital of EGP 2,608,124,770 divided into 260,812,477 ordinary shares of EGP 10 each. No treasury shares are reported in the 30 September 2026 shareholder-structure disclosure form."
+      },
+      "controlling_holder": {
+        "name": "Vicat Egypt Cement Manufacturing Company S.A.E. (Vicat group)",
+        "stake_pct": "77.60%",
+        "as_of": "2026-09-30",
+        "source": "https://egx.com.eg/downloads/Bulletins/346119_1.pdf",
+        "note": "EGX shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR): Vicat Egypt Cement Manufacturing Company S.A.E. directly holds 202,395,813 ordinary shares = 77.60% of 260,812,477 shares. The form's total blocked shares line is 202,408,877, including 202,395,813 Vicat shares, 1,000 board-retention shares and 12,064 other blocked shares; adding undeposited shares of 256,216 gives a non-public block of 202,665,093 shares (77.71%). Reliance Cement SAE and related parties hold 16,148,050 shares inside the free float (the form states 6.17%; 16,148,050 / 260,812,477 = 6.19% on arithmetic). No treasury shares are reported."
+      },
+      "free_float": {
+        "value": "22.29%",
+        "as_of": "2026-09-30",
+        "source": "https://egx.com.eg/downloads/Bulletins/346119_1.pdf",
+        "note": "EGX shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) states free float shares 58,147,384 = 22.29% of 260,812,477 ordinary shares, after 256,216 undeposited shares, 1,000 board-retention shares, 202,395,813 shares held by Vicat and 12,064 other blocked shares. Non-public block = 202,395,813 + 269,280 = 202,665,093 shares = 77.71%. Check: 58,147,384 + 202,665,093 = 260,812,477; 22.29% + 77.71% = 100.00%. Reliance Cement SAE and related parties' 16,148,050 shares are inside the free float; do not use the 58,416,664-share (22.40%) draft MTO size as free float. No treasury shares."
+      },
+      "ownership_check": {
+        "free_float_shares": 58147384,
+        "non_public_shares": 202665093,
+        "total_shares": 260812477,
+        "non_public_pct": 77.71,
+        "controlling_holder_shares": 202395813,
+        "controlling_holder_pct": 77.6,
+        "rounding_pp": 0.01
+      },
+      "listing_check": {
+        "status": "Listed and trading on EGX (SCEM); no suspension, delisting notice or active takeover offer found; EGX Listing Committee fine only",
+        "as_of": "2026-12-26",
+        "source": "https://www.egx.com.eg/en/NewsDetails.aspx?NewsID=298602",
+        "note": "EGX News 298602 (Listing Committee session 24 November 2026, published 26 November 2026) imposes an EGP 20,000 (EGP 20 thousand) financial obligation on Sinai Cement for repeated breaches of Article 46 of the Listing Rules and Article 64 of the executive procedures, payable within 15 days; it is a fine, with no suspension or delisting. The EGX daily bulletin for 24 December 2026 (p.18) shows Sinai Cement trading at EGP 81.60 per ordinary share. The shareholder-structure disclosure form for 30 September 2026 reports Vicat at 77.60%. EGX News 273556 dated 23 July 2025 says a draft mandatory takeover offer by Vicat for up to 58,416,664 shares (22.40%) at EGP 41 per share was under study by the FRA; Vicat's 6 November 2026 earnings call says the minority buy-out process had not yet been approved by the market authority, and no approval or offer opening was found through 26 December 2026. The draft offer is not active."
+      },
+      "thesis": "Sinai Cement is an Egyptian cement producer with a plant at El Arish in North Sinai; 9M 2026 consolidated revenue rose 16.1% to EGP 7.75 billion and net profit after tax reached EGP 2.81 billion, while Vicat holds 77.60% of ordinary shares and free float is 22.29% of ordinary shares; a draft Vicat mandatory takeover offer for 22.40% at EGP 41 per ordinary share remains unapproved, so the listing check is fine-only and no active offer exists.",
+      "kill_criteria": [
+        "A Vicat mandatory takeover offer is approved or opens at EGP 41 per ordinary share and removes the free float or changes the minority's exit terms.",
+        "Egyptian cement demand or prices weaken and Sinai's 9M 2026 net profit of EGP 2.81 billion or its margin reverses; or FX gains of EGP 398.7 million in 9M 2026 do not repeat and profit falls below the FY2025 standalone result.",
+        "Repeated EGX listing-rule breaches lead to suspension, delisting or a larger fine, or the 9M 2026 consolidated and FY2025 standalone accounts remain unreconciled and hide a balance-sheet or related-party risk."
+      ],
+      "assets": [
+        "sinai-cement-el-arish-plant"
+      ],
+      "not_verified": "No single holder other than Vicat is disclosed; the disclosure form states Reliance group 6.17% but the arithmetic on 16,148,050 / 260,812,477 shares is 6.19%. The El Arish plant note gives the site and governorate but no street address or coordinates, so the asset is recorded without coordinates and not geocoded. FY2025 standalone figures and the 31 December 2025 comparatives in the 9M 2026 consolidated statements differ and are not reconciled; the 9M 2026 consolidated statements are unaudited. Whether Vicat's draft mandatory offer will be approved or opened after 26 December 2026 is not known. Plant-level production, capacity and capex are not disclosed in the filings read. EGX News and Arabic-bulletin links return anti-bot pages to scripted fetches; the English scanned PDF and saved PDF copies were read.",
+      "pdf_citations": [
+        {
+          "url": "https://egx.com.eg/get_pdf.aspx?Lang=ENG&ID=1022",
+          "page": 18,
+          "pdf_page": 18,
+          "snippet": "33 Sinai Cement EGP 82.190 82.8 81.31 113 53 81.600 -0.72 30,954,544 0.8% 377,824 655 260,812,477 21,282,298,123 2,608,124,770"
+        }
+      ]
     }
   ]
 }

@@ -4077,6 +4077,194 @@
           "snippet": "27.5 MW waste heat recovery facility"
         }
       ]
+    },
+    {
+      "id": "E86",
+      "company_id": "sinai-cement",
+      "event_type": "Listing check, ownership disclosure and offer status: SCEM listed and trading, no suspension, no delisting, no active offer; Vicat 77.60%; free float 58,147,384 shares (22.29%); draft Vicat MTO not active; EGP 20,000 listing fine",
+      "category": "Listing and ownership",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-26",
+      "date_as_of": "EGX Listing Committee decision published 2026-11-26; disclosure form period ended 2026-09-30 and dated 2026-10-25; draft MTO release dated 2025-07-23; Vicat call dated 2026-11-06; checked through 2026-12-26",
+      "filing_date": "2026-11-26",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "شركة أسمنت سيناء (Sinai Cement Company) - EGX Listing Committee decision, shareholder-structure disclosure form for 30 September 2026, FRA release on a draft mandatory takeover offer, and Vicat Q3 2026 earnings call",
+      "summary_en": "Listing check first: Sinai Cement Company (EGX: SCEM) is listed and trading. The EGX Listing Committee, at its session on 24 November 2026 (published 26 November 2026), imposed a fine of EGP 20,000 (EGP 20 thousand) for repeated breaches of Article 46 of the Listing Rules and Article 64 of the executive procedures; the decision is a fine, with no suspension or delisting. The shareholder-structure disclosure form for the period ended 30 September 2026 (EGX News 296472, dated 25 October 2026) reports Vicat Egypt Cement Manufacturing Company S.A.E. holding 202,395,813 ordinary shares (77.60%), Reliance Cement SAE and related parties holding 16,148,050 shares inside the public block (6.19% by arithmetic on 260,812,477 total shares; the form states 6.17%), total blocked and other non-public shares of 202,665,093 (77.71%), and free float of 58,147,384 ordinary shares (22.29%) out of 260,812,477 ordinary shares. No treasury shares are reported. An EGX News release dated 23 July 2025 says a draft mandatory takeover offer by Vicat for up to 58,416,664 shares (22.40%) at EGP 41 per ordinary share was under study by the FRA; Vicat's 6 November 2026 earnings call says the minority buy-out process had not yet been approved by the market authority, and no approval or offer opening was found through 26 December 2026. The draft offer is therefore not active.",
+      "magnitude_text": "Listed and trading; Vicat 202,395,813 ordinary shares (77.60%); free float 58,147,384 ordinary shares (22.29%); non-public block 202,665,093 ordinary shares (77.71%); no active offer; FRA draft MTO up to 58,416,664 shares (22.40%) at EGP 41 per ordinary share was under study; EGP 20,000 (EGP 20 thousand) fine on 24 November 2026.",
+      "magnitude_pct": 77.6,
+      "magnitude_basis": "Vicat 202,395,813 shares / 260,812,477 total shares = 77.60% (stated in the disclosure form)",
+      "magnitude_derived": false,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "EGX News 298602 (Listing Committee decision published 26 November 2026) read; EGX shareholder disclosure form for the quarter ended 30 September 2026 (EGX News 296472 dated 25 October 2026; scanned and read by OCR) read; EGX News 273556 (FRA release dated 23 July 2025) read; Vicat Q3 2026 earnings call transcript dated 6 November 2026 read. The FRA release describes a draft offer; the Vicat call says the process is not yet approved; no FRA or EGX approval or offer opening was found through 26 December 2026. The form's own total for Reliance states 6.17% but 16,148,050 / 260,812,477 = 6.19%; the arithmetic value is used in the text and the form's stated value is retained in structured fields. No suspension, delisting notice or active offer for Sinai Cement was found.",
+      "thesis_effect": "watch",
+      "source_url": "https://www.egx.com.eg/en/NewsDetails.aspx?NewsID=298602",
+      "source_type": "EGX News listing decision (HTML) with shareholder disclosure form (PDF), FRA release and Vicat earnings call",
+      "extra_sources": [
+        {
+          "label": "EGX shareholder-structure disclosure form for the quarter ended 30 September 2026 (PDF, scanned; EGX News 296472 dated 25 October 2026)",
+          "url": "https://egx.com.eg/downloads/Bulletins/346119_1.pdf",
+          "date": "2026-10-25"
+        },
+        {
+          "label": "EGX News 273556: FRA release dated 23 July 2025 on a draft mandatory takeover offer (HTML)",
+          "url": "https://www.egx.com.eg/en/NewsDetails.aspx?NewsID=273556",
+          "date": "2025-07-23"
+        },
+        {
+          "label": "Vicat Q3 2026 earnings call transcript dated 6 November 2026",
+          "url": "https://stockanalysis.com/quote/epa/VCT/transcripts/665608-q3-2026-tu/",
+          "date": "2026-11-06"
+        }
+      ],
+      "structured_fields": {
+        "listing_committee_date": "2026-11-24",
+        "listing_publish_date": "2026-11-26",
+        "fine_egp": 20000,
+        "fine_egp_thousand": 20,
+        "listing_rule_article": 46,
+        "executive_procedure_article": 64,
+        "period_end_date": "2026-09-30",
+        "disclosure_date": "2026-10-25",
+        "disclosure_news_id": 296472,
+        "controlling_holder_shares": 202395813,
+        "controlling_holder_pct": 77.6,
+        "reliance_group_shares": 16148050,
+        "reliance_group_pct": 6.19,
+        "reliance_group_stated_pct": 6.17,
+        "total_shares": 260812477,
+        "non_public_shares": 202665093,
+        "non_public_pct": 77.71,
+        "free_float_shares": 58147384,
+        "free_float_pct": 22.29,
+        "mto_release_date": "2025-07-23",
+        "mto_shares": 58416664,
+        "mto_pct": 22.4,
+        "mto_price_egp": 41,
+        "vicat_call_date": "2026-11-06",
+        "listing_check_date": "2026-12-26"
+      },
+      "pdf_citations": []
+    },
+    {
+      "id": "E87",
+      "company_id": "sinai-cement",
+      "event_type": "9M 2026 consolidated results: revenue EGP 7.75bn, net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share",
+      "category": "Financial results",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-11-16",
+      "date_as_of": "EGX News 297897 and FoudaLens filing dated 2026-11-16; period ended 2026-09-30",
+      "filing_date": "2026-11-16",
+      "fiscal_year_end": "2026-12-31",
+      "period_end_date": "2026-09-30",
+      "title_original": "شركة أسمنت سيناء - القوائم المالية المجمعة للفترة المنتهية في 30 سبتمبر 2026 (Sinai Cement Company - Consolidated financial statements for the period ended 30 September 2026)",
+      "summary_en": "Sinai Cement's consolidated financial statements for the nine months ended 30 September 2026 report revenue of EGP 7,752,257,660 (EGP 7.75 billion) versus EGP 6,679,910,686 in 9M 2025, gross profit of EGP 3,770,701,277, operating profit of EGP 3,109,249,874 and net profit after tax of EGP 2,811,714,869 (EGP 2.81 billion) versus EGP 1,532,552,043 in 9M 2025. Profit attributable to shareholders of the parent company was EGP 2,811,712,037 (EGP 2.81 billion) versus EGP 1,532,547,841, and basic earnings per ordinary share was EGP 10.78 versus EGP 3.55. At 30 September 2026 total assets were EGP 11,228,442,566 (EGP 11.23 billion), total equity EGP 8,815,855,682 (EGP 8.82 billion), and cash and cash equivalents EGP 6,935,833,722 (EGP 6.94 billion), with issued and paid-in capital of EGP 2,608,124,770 (EGP 2.61 billion) divided into 260,812,477 ordinary shares of EGP 10 each. The period includes a foreign-exchange gain of EGP 398,676,084 and interest income of EGP 173,571,840.",
+      "magnitude_text": "9M 2026 (period ended 30 September 2026): revenue EGP 7.75bn (+16.1% vs 9M 2025), net profit after tax EGP 2.81bn, basic EPS EGP 10.78 per ordinary share; total equity EGP 8.82bn and cash EGP 6.94bn at 30 September 2026.",
+      "magnitude_pct": 16.1,
+      "magnitude_basis": "9M 2026 revenue EGP 7,752,257,660 vs 9M 2025 EGP 6,679,910,686 = +16.1% (derived); net margin 36.3%",
+      "magnitude_derived": true,
+      "materiality": "high",
+      "confidence": "High",
+      "confidence_note": "Consolidated interim financial statements for the nine months ended 30 September 2026 read: English scanned PDF filed through FoudaLens (EGX News 297897 dated 16 November 2026), the FoudaLens news page, and the EGX Arabic bulletin link (the scripted fetch of the EGX bulletin returned an anti-bot page). Text read by OCR. Amounts are EGP unless stated. Revenue, gross profit, operating profit, net profit after tax, parent-attributable profit, EPS, total assets, equity, cash, share capital and EPS were cross-checked across the income statement, balance sheet, share capital note 16 and the Arabic filing summary; one OCR render of the last digit of net profit after tax differed by one digit, so the official summary value EGP 2,811,714,869 is used and the parent-attributable amount EGP 2,811,712,037 is separately stated. The 9M 2026 consolidated statement is unaudited. FY2025 standalone comparatives differ from the 31 December 2025 comparatives shown in this consolidated statement (total assets EGP 8,294,717,672 vs EGP 8,288,455,038; equity EGP 6,020,338,736 vs EGP 6,004,140,810; net profit EGP 2,284,539,004 vs EGP 2,298,240,917), so the standalone and consolidated bases are not reconciled here.",
+      "thesis_effect": "confirms",
+      "source_url": "https://foudalens.com/disclosures/SCEM.CA/financial_statement/2026-11-16_297897_5.pdf",
+      "source_type": "Consolidated interim financial statements for 9M 2026 (English scanned PDF) with official Arabic bulletin link and FoudaLens news page",
+      "extra_sources": [
+        {
+          "label": "EGX Arabic bulletin link for the 9M 2026 consolidated statements (PDF; anti-bot response to scripted fetch)",
+          "url": "https://egx.com.eg/downloads/Bulletins/347451_1.pdf",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "FoudaLens news page for the 9M 2026 results (EGX News 297897)",
+          "url": "https://foudalens.com/en/news/297897",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "EGX News 297897: Sinai Cement financial results (HTML)",
+          "url": "https://www.egx.com.eg/en/NewsDetails.aspx?NewsID=297897",
+          "date": "2026-11-16"
+        }
+      ],
+      "structured_fields": {
+        "fiscal_year": 2026,
+        "prior_year": 2025,
+        "period_months": 9,
+        "period_end_date": "2026-09-30",
+        "revenue_egp": 7752257660,
+        "revenue_egp_bn": 7.75,
+        "prior_revenue_egp": 6679910686,
+        "revenue_growth_pct": 16.1,
+        "gross_profit_egp": 3770701277,
+        "operating_profit_egp": 3109249874,
+        "net_profit_egp": 2811714869,
+        "net_profit_egp_bn": 2.81,
+        "prior_net_profit_egp": 1532552043,
+        "parent_net_profit_egp": 2811712037,
+        "parent_net_profit_egp_bn": 2.81,
+        "prior_parent_net_profit_egp": 1532547841,
+        "eps_egp": 10.78,
+        "prior_eps_egp": 3.55,
+        "total_assets_egp": 11228442566,
+        "total_assets_egp_bn": 11.23,
+        "total_equity_egp": 8815855682,
+        "total_equity_egp_bn": 8.82,
+        "cash_egp": 6935833722,
+        "cash_egp_bn": 6.94,
+        "issued_capital_egp": 2608124770,
+        "issued_capital_egp_bn": 2.61,
+        "total_shares": 260812477,
+        "par_value_egp": 10,
+        "fx_gain_egp": 398676084,
+        "interest_income_egp": 173571840
+      },
+      "pdf_citations": []
+    },
+    {
+      "id": "E88",
+      "company_id": "sinai-cement",
+      "event_type": "FY2025 standalone results: sales EGP 9.09bn, net profit EGP 2.28bn, basic EPS EGP 10.29; El Arish plant in North Sinai Governorate",
+      "category": "Financial results and assets",
+      "decisions": [
+        "Hold"
+      ],
+      "date": "2026-03-09",
+      "date_as_of": "Standalone financial statements PDF creation date 2026-03-09; year ended 2025-12-31",
+      "filing_date": "2026-03-09",
+      "fiscal_year_end": "2025-12-31",
+      "period_end_date": "2025-12-31",
+      "title_original": "شركة أسمنت سيناء - القوائم المالية للسنة المنتهية في 31 ديسمبر 2025 (Sinai Cement Company - Financial statements for the year ended 31 December 2025)",
+      "summary_en": "Sinai Cement's standalone financial statements for the year ended 31 December 2025 report sales of EGP 9,089,149,688 (EGP 9.09 billion), net profit of EGP 2,284,539,004 (EGP 2.28 billion), basic and diluted earnings per ordinary share of EGP 10.29, total assets of EGP 8,294,717,672 (EGP 8.29 billion) and total equity of EGP 6,020,338,736 (EGP 6.02 billion) at 31 December 2025. The property, plant and equipment note identifies the 'Plant in EL Arish - North Sinai Governorate'; it gives no coordinates or street address, so the plant is recorded without coordinates and not geocoded.",
+      "magnitude_text": "FY2025 (year ended 31 December 2025, standalone): sales EGP 9.09bn, net profit EGP 2.28bn, basic and diluted EPS EGP 10.29 per ordinary share; total assets EGP 8.29bn and total equity EGP 6.02bn; plant site El Arish, North Sinai Governorate.",
+      "magnitude_pct": 25.13,
+      "magnitude_basis": "Net profit EGP 2,284,539,004 / sales EGP 9,089,149,688 = 25.13% net margin (derived); standalone statements",
+      "magnitude_derived": true,
+      "materiality": "medium",
+      "confidence": "High",
+      "confidence_note": "Standalone financial statements for the year ended 31 December 2025 (scanned PDF; read by OCR) read, including the property, plant and equipment note for the El Arish plant. Amounts are EGP unless stated. The statements are standalone; the 9M 2026 consolidated statements show different 31 December 2025 comparatives (total assets EGP 8,288,455,038; equity EGP 6,004,140,810; net profit EGP 2,298,240,917), so the two bases are not reconciled. The plant note says 'Plant in EL Arish - North Sinai Governorate' and gives no street address or coordinates.",
+      "thesis_effect": "watch",
+      "source_url": "https://sinaicement.com/wp-content/uploads/2026/06/SCC-AFS-E-1225.pdf",
+      "source_type": "Standalone financial statements for FY2025 (scanned PDF)",
+      "extra_sources": [],
+      "structured_fields": {
+        "fiscal_year": 2025,
+        "period_end_date": "2025-12-31",
+        "sales_egp": 9089149688,
+        "sales_egp_bn": 9.09,
+        "net_profit_egp": 2284539004,
+        "net_profit_egp_bn": 2.28,
+        "eps_egp": 10.29,
+        "total_assets_egp": 8294717672,
+        "total_assets_egp_bn": 8.29,
+        "total_equity_egp": 6020338736,
+        "total_equity_egp_bn": 6.02
+      },
+      "pdf_citations": []
     }
   ]
 }
